@@ -2,6 +2,11 @@
 
 ## OpenAMRobot 2.0 — current development target
 
+> [!TIP]
+> **Join the team.** This repository is part of the OpenAMRobot track **Electronics and mechanical design**. The mobile base itself: chassis, lift mounting, docking, enclosures, wiring, harness and the purchasable BOM. Most tasks start in simulation, no hardware needed. Take a [good first issue](https://github.com/search?q=org%3AopenAMRobot+label%3A%22good+first+issue%22+state%3Aopen&type=issues), open a draft pull request, and grow from one issue to owning a module. A maintainer answers within two working days, and contributors are credited on the [Team page](https://botshare.ai/team).
+>
+> **[See all ten tracks →](https://botshare.ai/contribute)** · **[Contributing guide →](CONTRIBUTING.md)**
+
 **Status: design and integration; not a released fabrication or wiring package.** The 2.0 mobile base uses Jetson Orin NX 8 GB, STM32H723, ZLTECH hub motors and one ZLAC8015D dual-axis driver on CAN1. The exact supplier configuration, power distribution, safety circuit and mechanical fit must follow the approved engineering baseline.
 
 Start with the [decision register](https://github.com/openAMRobot/.github/blob/main/decisions.yaml), [2.0 hardware architecture](https://github.com/openAMRobot/openamrobot-docs/blob/main/docs/reference/openamrobot-2/hardware-architecture.md) and [current CAD work](https://github.com/openAMRobot/openamr-platform-hw/pull/46). The CAD PR is work in progress, not fabrication authorization. Do not use the previous-platform wiring or BOM below to assemble 2.0.
