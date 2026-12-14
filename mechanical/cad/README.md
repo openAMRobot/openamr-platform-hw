@@ -6,6 +6,10 @@ This repository contains a variety of CAD drawings and 3D models in multiple for
 
 ## Folder descriptions
 
+### `OpenAMRobot_2.0_rev23`
+
+Mechanical release of OpenAMRobot 2.0 at model revision rev23 (package rev 3.0, issue 2, 14 Dec 2026): full assembly STEP of both compute variants, sheet metal STEP, drawings and DXF, printed parts, mechanical BOM and the assembly guide. Start with its `README.md`. Status: CAD and documents, nothing built or tested on hardware yet.
+
 ### `Full_assembly_STEP`
 
 This folder includes the full assembly as a zipped STEP file, `MMP.00.00.00.000_full_assembly.STEP.zip` (the STEP is 139 MB, over GitHub's 100 MB file limit; unzip it before opening). It represents the complete design or construction tree.

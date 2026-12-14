@@ -1,0 +1,55 @@
+canonical_id,working_id,severity,component,status_in_rev23,what_was_done,files_or_evidence,open_with
+CL-SAF-001,SAF-001,P0,"Stop chain, whole robot",OPEN-EXTERNAL,Guide and QA list cite the approved stop circuit and test QA-ST-01; powered work gated (G1). The circuit itself is not issued.,08 guide checklists; 11_QA/QA-ST-01 template,electrical lead
+CG-SAF-002,SAF-002,P0,Insulation test,DONE,The 500 V line is removed; insulation tests only to the matrix QA-EL-01 of the electrical lead.,08 guide; 11_QA/QA-EL-01; T10,-
+CL-ASM-001,ASM-001,P1,Jetson AGX Thor in cradle THB-01 under bridge ELB-01,PARTIAL,"LiDAR support removed, front of the Thor open. With 135 mm under the bridge the Thor still cannot pass a fitted bridge: it is fitted before the bridge; service needs the bridge lifted (6 screws). Procedure written and consistent with the model.",guide step 9; 10_Service section 4; 13_Calculations,owner: accept or open the bay in the next cycle
+CL-ASM-002,ASM-002,P1,"Mounting of purchased electrical components (driver, contactors, fuse blocks, DIN parts, BMS, buttons, hub)",OPEN,No hole patterns added for purchased components of the rear tower.,-,"mechanical, after the tower layout"
+CL-BOM-001,BOM-001,P1,Battery pack (two 4S trays),OPEN-EXTERNAL,No pack outline. Trays released as they are.,-,pack assembler
+CL-CFG-001,CFG-001,P1,Main compute: Jetson AGX Thor with DDR-240B-24; J401 carrier,DONE,"Two STEP files, body manifest, BOM columns, guide and cable lists per variant. A primary, B option.","01, 06, 08, 12; T04",exact Orin SKU: electrical lead
+CG-CFG-004,CFG-004,P1,Variant assembly instructions,DONE,Guide step 9 is option B only; cartridge step and checklists name the variant. No page fits both computers.,08 guide,-
+CG-CFG-005,CFG-005,P1,Compute host data interfaces,PARTIAL,Draft host interface map per variant; Thor port allocation is a proposal.,12_Electrical_drafts,electrical and software lead
+CL-ELE-001,ELE-001,P1,Mean Well DDR-240B-24 on DDH-01,PARTIAL,"DDR-240B-24 upright on a horizontal DIN rail on the lower panel, 44 mm from the Thor. 6.8 mm above the unit: wire entry to check on the unit. Supplier states no clearances.",model B; 13_Calculations section 1,check on the unit; thermal run
+CL-ELE-004,ELE-004,P1,"Fuse block FB-A (SafetyHub 150), Thor fuse 15 A",DONE,"One compute fuse position, 10 A / 15 A by variant, one feed cable C14 to J-CMP. Ratings marked proposed.",12 fuse schedule; model harness,electrical lead confirms ratings
+CL-FW-001,FW-001,P1,Lift controller CTL-017 (NUCLEO-G474RE) firmware,OPEN-EXTERNAL,openamr-upperbody-fw still without source.,-,electrical lead
+CL-HAR-001,HAR-001,P1,"C02, C03, C04b at rear tower; TW-02 rev D; MMP.05 support",DONE,"C02, C03, C04b re-routed; whole-model check shows no harness to part contact.",h23/spec.py; T01,-
+CL-HAR-002,HAR-002,P1,"Cable identifiers C43, C44, C36a/b; whole cable list",PARTIAL,"rev22 numbers kept; C14a, C43, C44 marked as mechanical additions with electrical number pending.",12_Electrical_drafts cable list,electrical lead: schedule C00 to C52
+CL-HAR-003,HAR-003,P1,"C27 head camera, screen supply to the moving upper body",OPEN-EXTERNAL,No path defined for the head camera and screen supply to the moving upper body.,guide open points,electrical lead
+CL-HAR-004,HAR-004,P1,"Connectors R-PWR, R-SIG, J-ARM-L, J-ARM-R, cartridge plugs",OPEN-EXTERNAL,Connectors remain envelopes with type open; J-CMP added as envelope.,model; BOM,electrical lead
+CL-MFG-001,MFG-001,P1,"All 18 sheet metal drawings, set PDF, RFQ",DONE,"All drawings and lists state DC01 (EN 10130, 1.0330) or SPCC.",07; T10,-
+CL-PRC-001,PRC-001,P1,"Rivet nuts, heat-set inserts, thumb screws, star knob, T-slot nuts for the lift, fasteners",PARTIAL,Property class and finish for every fastener row. Rivet nut series and insert part numbers remain a proposal without part numbers.,06 BOM,procurement with the sheet shop
+CG-QA-002,QA-002,P1,First power-on procedure,DONE,"No hand check, no hot plug in the guide; thermocouple run of 30 min.",guide; T10,thermal run
+CL-ROS-001,ROS-001,P1,"URDF, xacro, roadmap 3D model",S9,URDF and xacro follow from the rev23 data pack in the repository session.,data pack,repository session
+CG-SAF-003,SAF-003,P1,Upper module retention and handling,PARTIAL,"Joint changed to 4 x ISO 4762 M8 x 25 with Nord-Lock NL8, 18 Nm proposed; hex key seats in LFS-01-A rev B. Mass and centre of mass of the upper module not computed: purchased assemblies carry no mass data.","model; guide steps 30, 31; 13_Calculations section 5",first build: weigh; joint test
+CG-SAF-004,SAF-004,P1,Battery restraint,OPEN,Battery restraint unchanged (strap). Guide marks it provisional. No design work in rev23.,guide step 15,"mechanical, with the pack outline"
+CG-SAF-005,SAF-005,P1,First power-on stop acceptance,OPEN-EXTERNAL,First power-on list refers to QA-ST-01; template issued. Content waits for the stop circuit.,guide; 11_QA,electrical lead
+CL-ASM-003,ASM-003,P2,Torque and thread locker values,PARTIAL,Torque column marked as proposed values.,guide,joint tests
+CL-ASM-004,ASM-004,P2,THB-02 clamp bar screws; Thor connectors,DONE,40 mm in front of the Thor I/O face free of parts.,13_Calculations; clearances.json,-
+CL-ASM-005,ASM-005,P2,Guide detail pages (5 exploded views and sections),OPEN,Detail views unchanged.,-,documentation
+CG-ASM-007,ASM-007,P2,Lift box mounting,OPEN,Foam tape unchanged; guide marks it provisional.,guide step 23,mechanical
+CG-ASM-008,ASM-008,P2,Lift box lid fasteners,DONE,"Guide prose corrected to 4 screws and 4 inserts per lid, equal to table, BOM and model.",guide step 23,-
+CL-DOC-001,DOC-001,P2,rev22_change_note.md in Drive folder Rev_change,OPEN,Drive still holds rev22. Publishing waits for the owner.,-,owner
+CL-ELE-002,ELE-002,P2,"Thor supply path C43, C44, 15 A fuse",OPEN-EXTERNAL,Micro-Fit pinout and mating part not documented. Guide: connect de-energized.,12 host map,electrical lead
+CL-ELE-003,ELE-003,P2,Chassis bonding and coated surfaces,OPEN-EXTERNAL,No bonding concept.,-,electrical lead
+CL-ELE-005,ELE-005,P2,Power budget and fuse coordination,DONE,Power calculation per variant with sources; no sum of fuse ratings.,12 power calculation,-
+CL-HAR-005,HAR-005,P2,Bend radii; lift box channel,OPEN,Bend radius still checked against 6 x OD only; 101 corners tighter than the rule at breakouts. No supplier table collected.,guide open points,harness
+CL-MEC-001,MEC-001,P2,"Moving parts: lift stroke 350, energy chain, arms, wheels",PARTIAL,Lift sweep repeated on rev23. Arm sweep not done.,T02,manipulation simulation
+CL-MEC-002,MEC-002,P2,"WHB-01 R9 in 1.2 mm, WHB-03, ELB-01, arm post joint, arch top",PARTIAL,"Hand calculations for the bridge legs, LiDAR tongue, lift base joint. Wheel bracket, arch top and stability not done.",13_Calculations,structures; proof tests
+CL-MEC-003,MEC-003,P2,Chassis: 2 drive wheels plus 4 rigid castors,DONE,Castor contact and shim step added to guide step 1.,guide step 1,-
+CL-PRT-001,PRT-001,P2,THB-01 Thor cradle rev A,DONE,THB-01 and DDH-01 replaced by LWP-01 in two halves; every printed part within 244 mm.,02; T07,-
+CL-PRT-002,PRT-002,P2,"ARM-012-1, BT-R, ELP-L, UPR-J02 print files",PARTIAL,All meshes closed (no open edges). Three parts keep edges shared by four faces.,T07,"CAD clean-up of ARM-012-1, UPR-J02, ELP-L"
+CL-PRT-003,PRT-003,P2,"All printed parts: orientation, supports, mass, time",PARTIAL,"Orientation rule stated; LWP-01 forced floor down. No slicer run, no part by part review.",printing guide,slicer run by the owner
+CL-PRT-004,PRT-004,P2,Printed part drawings (41),DONE,Hole table from the model on every printed part drawing.,02 Drawings,-
+CL-PRT-005,PRT-005,P2,"PETG cradle THB-01, DDH-01 near Thor and converter",DONE,Material note for LWP-01 in the printing guide.,printing guide,thermal run
+CL-QA-001,QA-001,P2,Acceptance tests,DONE,Acceptance test list with IDs and limits.,11_QA,-
+CL-ROS-002,ROS-002,P2,Frames in combined_robot.urdf against CAD rev22,S9,Same.,data pack,repository session
+CL-SHT-001,SHT-001,P2,"ELB-01, ARCH-01, BASE-01, TW-01 flats",OPEN,Holes near bends unchanged; listed per part in T06 (ELB-01: 2 holes 0.9 mm from a bend line).,T06,"sheet metal, with the shop"
+CL-SHT-002,SHT-002,P2,All sheet drawings,DONE,"Datums A, B, C on every sheet drawing; hole coordinates from B and C.",07,-
+CL-SVC-001,SVC-001,P2,"Spare parts, service instructions, packaging",DONE,"Spare parts list, replacement instructions with screw counts, packing list.",10_Service,-
+CL-ASM-006,ASM-006,P3,Guide step pages: fastener tables,PARTIAL,"Fastener tables 6.0 pt up to 11 rows, 5.2 and 4.6 pt above. 7 pt not reached.",guide,documentation
+CL-CAD-001,CAD-001,P3,Collision check method,DONE,Method of the interference check stated in the release review.,release review,-
+CL-CFG-002,CFG-002,P3,Corner supports MMP.05.00.00.001 / 002,DONE,Corner supports carry rev A in the body names.,model,"LFS-01-B, LFS-02, LFS-03 still without revision in the name"
+CL-CFG-003,CFG-003,P3,Historical reference values in the audit brief,DONE,Table of current values in the README.,README,-
+CL-CNC-001,CNC-001,P3,"MEC-003, MEC-004, MEC-019, MEC-022, PT-01 drawings",DONE,"Plates, arm post and PT-01 redrawn with the rev23 title block; EN AW-6082-T6; PT-01 FR4 4 mm as modelled.",07,-
+CL-DOC-002,DOC-002,P3,"Change note claim ""no generic names""",DONE,Naming claim limited to own parts.,change note; T09,-
+CL-DOC-003,DOC-003,P3,OpenAMRobot_2.0_toolkit_2026-12-13.zip,PARTIAL,requirements.txt and README in the toolkit; absolute paths remain.,toolkit,configuration
+CL-SHT-003,SHT-003,P3,ELB-01 rev J bend count,DONE,Bend lines counted per drawing; change note uses the drawing count.,change note,-
+CL-AI-001,AI-001,P4,"Head camera, chest camera, light, tablet",OPEN,"No envelopes added for head camera, light and tablet.",-,manipulation
