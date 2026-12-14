@@ -4,6 +4,12 @@ All notable changes to this repository are documented here. Dates are ISO-8601.
 
 ## [Unreleased]
 
+### Added
+- `mechanical/cad/OpenAMRobot_2.0_rev23/`: mechanical release of OpenAMRobot 2.0 at model revision rev23
+  (package rev 3.0, issue 2, 14 Dec 2026): full assembly STEP of both compute variants, sheet metal STEP,
+  drawings and DXF, printed parts, mechanical BOM rev 3.0, assembly guide rev 3.0. CAD and documents only;
+  nothing is built or tested on hardware.
+
 ### Changed
 - BOM Issue 7.14 replaces Issue 7.7 as the cited BOM in the near-field, IMU, product-architecture
   and mechanical BOM pages. The 2.0 IMU board is the TDK EV_ICM-42688-P (was MIKROE-4237).

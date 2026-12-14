@@ -17,3 +17,5 @@
 *.zip    binary
 *.dwg    binary
 *.xlsx   binary
+*.3mf    binary
+*.3MF    binary
