@@ -74,7 +74,7 @@ note there about a stale 0.046533 m value that was a CAD artifact).
 
 **Internal layout (cover removed):**
 
-![Top view of the base with the cover removed — the two drive wheels (top and bottom), the central electronics bracket, the RPLIDAR on the right, the E-stop, and the reserved zones for the electronics modules and the optional wireless charger](assets/images/AMR_open_top_view.jpg)
+![Top view of the base with the cover removed — the two drive wheels (top and bottom), the central electronics bracket, the RPLIDAR on the right, the E-stop, and the reserved zones for the electronics modules](assets/images/AMR_open_top_view.jpg)
 
 More views, renders and the full CAD are in [`mechanical/`](mechanical/).
 

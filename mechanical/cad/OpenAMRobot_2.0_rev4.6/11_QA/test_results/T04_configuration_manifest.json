@@ -1,0 +1,42 @@
+{
+ "result": "PASS",
+ "summary": {
+  "bodies": {
+   "A1": 3601,
+   "B1": 3604
+  },
+  "classes": {
+   "common": 3421,
+   "B1 only": 183,
+   "A1 only": 180
+  },
+  "units": {
+   "A1": {
+    "orin": 1,
+    "thor": 0,
+    "rsd": 0,
+    "ddr": 0
+   },
+   "B1": {
+    "orin": 0,
+    "thor": 1,
+    "rsd": 1,
+    "ddr": 0
+   }
+  }
+ },
+ "expected": {
+  "A1": {
+   "orin": 1,
+   "thor": 0,
+   "rsd": 0,
+   "ddr": 0
+  },
+  "B1": {
+   "orin": 0,
+   "thor": 1,
+   "rsd": 1,
+   "ddr": 0
+  }
+ }
+}

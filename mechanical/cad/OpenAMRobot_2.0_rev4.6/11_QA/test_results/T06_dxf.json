@@ -1,0 +1,337 @@
+{
+ "result": "PASS",
+ "summary": {
+  "files": 25,
+  "open_contours": 0,
+  "duplicates": 0,
+  "shortest_segment_mm": 0.081
+ },
+ "files": [
+  {
+   "file": "ELB-01_rev_R",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 0.14
+  },
+  {
+   "file": "HSB-01_rev_C",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_DOWN",
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 0.624
+  },
+  {
+   "file": "HSP-01_rev_B",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 1.026
+  },
+  {
+   "file": "MEC-004_rev_L_adapter_plate",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": null
+  },
+  {
+   "file": "MEC-019_rev_G_lift_base_plate",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": null
+  },
+  {
+   "file": "MEC-022_rev_E_arch_backing_plate",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": null
+  },
+  {
+   "file": "MMP-FRONT-PANEL_rev_M",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_DOWN",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 0.349
+  },
+  {
+   "file": "MMP-REAR-PANEL_rev_N",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 0.668
+  },
+  {
+   "file": "MMP.00.00.00.003_rev_F",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 1.242
+  },
+  {
+   "file": "MMP.01.00.00.002_rev_E",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 0.081
+  },
+  {
+   "file": "MMP.05.00.00.001_rev_E",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_DOWN",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 0.6
+  },
+  {
+   "file": "MMP.05.00.00.002_rev_E",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 0.419
+  },
+  {
+   "file": "OAMR2-ARCH-01_rev_R9",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_DOWN",
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 0.349
+  },
+  {
+   "file": "OAMR2-BASE-01_rev_R13",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_DOWN",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 0.105
+  },
+  {
+   "file": "OAMR2-COV-01_rev_R9",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_DOWN",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 1.237
+  },
+  {
+   "file": "OAMR2-LDR-04_rev_R4",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 70.0
+  },
+  {
+   "file": "OAMR2-WHB-01_rev_R13",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 10.247
+  },
+  {
+   "file": "OAMR2-WHB-02_rev_R8",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_DOWN",
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 4.4
+  },
+  {
+   "file": "OAMR2-WHB-03_rev_R12",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_DOWN",
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 1.499
+  },
+  {
+   "file": "PT-01_rev_E_insulating_plate",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": null
+  },
+  {
+   "file": "QB-01_rev_B",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 0.419
+  },
+  {
+   "file": "TW-01_rev_J",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_DOWN",
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 1.499
+  },
+  {
+   "file": "TW-02_rev_K",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_DOWN",
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 1.306
+  },
+  {
+   "file": "XB-01_rev_D",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 1.35
+  },
+  {
+   "file": "ZB-01_rev_K",
+   "units": 4,
+   "open_contours": 0,
+   "duplicate_circles": 0,
+   "layers": [
+    "BEND_DOWN",
+    "BEND_UP",
+    "INFO",
+    "INNER",
+    "OUTER"
+   ],
+   "shortest_segment": 1.002
+  }
+ ]
+}

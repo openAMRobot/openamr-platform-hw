@@ -19,7 +19,7 @@ The ZD drivetrain belongs to the previous platform. OpenAMRobot 2.0 selects the 
 | [`ZLTech/drivers/`](ZLTech/drivers/) | ZLAC8015D / ZLAC8030L industrial drivers | ZLAC8015D selected for 2.0 on CAN1; ZLAC8030L reference only |
 | [`ZLTech/wheel_ZLLG80ASM250/`](ZLTech/wheel_ZLLG80ASM250/) | ZLLG80ASM250-L-B2 V1.01 hub motor | Selected 2.0 drivetrain |
 | [`TZBot/battery_BMS/`](TZBot/battery_BMS/) | 24 V 20 Ah battery + BMS (serial protocol) | Reference only; consult current controlled BOM |
-| [`TZBot/charger/`](TZBot/charger/) | TZBOT WCM-500-24 wireless charger (2.0 and release 001 charging path) | Yes, the 2.0 design (register CHARGING) |
+| [`TZBot/charger/`](TZBot/charger/) | Wireless charger of the earlier design (record) | No. Removed from the design: OpenAMRobot 2.0 is charged manually only (owner ruling of 27 Dec 2026) |
 
 See [product-architecture.md](../product-architecture.md) for how the base and the options fit
 together.

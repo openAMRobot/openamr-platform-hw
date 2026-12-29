@@ -1,0 +1,13 @@
+{
+ "alternative_board": "issue 5 and later (decision K46-52): the approval of NUCLEO-G474RE as an alternative board is superseded; a file that names it outside the exact sentence I5_G474_SUP of doc24/pkgfacts45.py, the history files of the skip list and the reply row of issue 4 is listed under \"NUCLEO-G474RE outside the sentence I5_G474_SUP, the skip list and the reply row of issue 4\"",
+ "note": "Not searched: the change notes rev23 to rev24 up to rev 4.4 to rev 4.5 and the change list against rev 3.0 with its csv and pdf, the revision table (they name superseded parts and rev 3.0 by purpose), fact sheet, role reviews, plate drawings and QA templates.",
+ "result": "PASS",
+ "old_revisions_of_rev45": "85 tokens read from the list of old names of this round (team file of the model author)",
+ "old_revisions_of_rev46": "12 tokens read from rev46/model/old_names46.json (list of the model engineer)",
+ "summary": {
+  "files_searched": 340,
+  "strings_count": 143,
+  "hits": {}
+ },
+ "hits": {}
+}

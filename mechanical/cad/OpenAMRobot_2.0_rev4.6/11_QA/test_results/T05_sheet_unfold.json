@@ -1,0 +1,1455 @@
+{
+ "result": "PASS",
+ "summary": {
+  "parts": 21,
+  "ratio_min": 0.998,
+  "ratio_max": 1.0,
+  "note": "ratio = DXF net area x thickness / (solid volume + volume of the countersinks), limit 0.6 percent; ratio_unfolded_face = raw value of the drawing run (unfolded skin face x thickness / solid volume; a countersunk hole counts there with its countersink diameter); flat_area = DXF net area minus the flat area expected from the solid (drawing run check, rev 4.4)",
+  "ratio_unfolded_face_min": 0.9931,
+  "ratio_unfolded_face_max": 1.0,
+  "raw_outside_limit": [
+   {
+    "pn": "HSB-01",
+    "rev": "C",
+    "ratio_unfolded_face": 0.9931,
+    "ratio": 0.998
+   }
+  ],
+  "unfolded_face": {
+   "note": "DXF net area minus unfolded face minus countersink rings of side A",
+   "limit_mm2": 10.0,
+   "largest_mm2": 4.4,
+   "not_judged": []
+  },
+  "flat_area": {
+   "result": "PASS",
+   "limit_mm2": 15.0,
+   "parts": 21,
+   "failures": [],
+   "known_differences": [],
+   "largest_other_mm2": 0.9
+  },
+  "countersink_sides": {
+   "note": "side of every countersink, hole by hole: unfolded face of the viewed side against the DXF, cones of the solid, index entry csk and the csk marks of the coordinate sheet (r7/t05_ext.py)",
+   "parts": 7,
+   "failed": []
+  }
+ },
+ "parts": [
+  {
+   "pn": "OAMR2-COV-01",
+   "rev": "R9",
+   "ratio": 0.9994,
+   "ratio_unfolded_face": 0.9994,
+   "dxf_net_area_mm2": 367901.4,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": -0.6,
+   "blank": [
+    642.9,
+    661.5
+   ],
+   "bends": 9
+  },
+  {
+   "pn": "MMP.01.00.00.002",
+   "rev": "E",
+   "ratio": 0.9984,
+   "ratio_unfolded_face": 0.9984,
+   "dxf_net_area_mm2": 63781.0,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": 0.0,
+   "blank": [
+    602.9,
+    119.1
+   ],
+   "bends": 8
+  },
+  {
+   "pn": "OAMR2-BASE-01",
+   "rev": "R13",
+   "ratio": 0.9994,
+   "ratio_unfolded_face": 0.998,
+   "dxf_net_area_mm2": 441255.1,
+   "countersink_volume_mm3": 249.2,
+   "dxf_minus_unfolded_face_mm2": -1.5,
+   "blank": [
+    808.9,
+    612.9
+   ],
+   "bends": 10
+  },
+  {
+   "pn": "MMP.05.00.00.001",
+   "rev": "E",
+   "ratio": 0.9989,
+   "ratio_unfolded_face": 0.9989,
+   "dxf_net_area_mm2": 16919.7,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": -0.3,
+   "blank": [
+    104.3,
+    275.7
+   ],
+   "bends": 4
+  },
+  {
+   "pn": "MMP.05.00.00.002",
+   "rev": "E",
+   "ratio": 0.9989,
+   "ratio_unfolded_face": 0.9989,
+   "dxf_net_area_mm2": 16919.7,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": -0.3,
+   "blank": [
+    275.7,
+    104.3
+   ],
+   "bends": 4
+  },
+  {
+   "pn": "MMP.00.00.00.003",
+   "rev": "F",
+   "ratio": 0.9994,
+   "ratio_unfolded_face": 0.9994,
+   "dxf_net_area_mm2": 179980.8,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": -0.2,
+   "blank": [
+    926.3,
+    200.2
+   ],
+   "bends": 8
+  },
+  {
+   "pn": "OAMR2-WHB-03",
+   "rev": "R12",
+   "ratio": 0.9995,
+   "ratio_unfolded_face": 0.9995,
+   "dxf_net_area_mm2": 39371.8,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": 0.8,
+   "blank": [
+    499.6,
+    138.2
+   ],
+   "bends": 6
+  },
+  {
+   "pn": "OAMR2-WHB-01",
+   "rev": "R13",
+   "ratio": 0.9992,
+   "ratio_unfolded_face": 0.9995,
+   "dxf_net_area_mm2": 55429.2,
+   "countersink_volume_mm3": 37.7,
+   "dxf_minus_unfolded_face_mm2": 0.2,
+   "blank": [
+    233.1,
+    240.0
+   ],
+   "bends": 2
+  },
+  {
+   "pn": "OAMR2-WHB-02",
+   "rev": "R8",
+   "ratio": 0.9988,
+   "ratio_unfolded_face": 0.9974,
+   "dxf_net_area_mm2": 32339.0,
+   "countersink_volume_mm3": 46.6,
+   "dxf_minus_unfolded_face_mm2": 0.4,
+   "blank": [
+    121.0,
+    283.5
+   ],
+   "bends": 3
+  },
+  {
+   "pn": "OAMR2-ARCH-01",
+   "rev": "R9",
+   "ratio": 0.9986,
+   "ratio_unfolded_face": 0.9983,
+   "dxf_net_area_mm2": 197085.8,
+   "countersink_volume_mm3": 139.9,
+   "dxf_minus_unfolded_face_mm2": -4.4,
+   "blank": [
+    604.9,
+    741.3
+   ],
+   "bends": 12
+  },
+  {
+   "pn": "OAMR2-LDR-04",
+   "rev": "R4",
+   "ratio": 1.0,
+   "ratio_unfolded_face": 1.0,
+   "dxf_net_area_mm2": 5643.0,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": 0.0,
+   "blank": [
+    81.9,
+    70.0
+   ],
+   "bends": 0
+  },
+  {
+   "pn": "TW-02",
+   "rev": "K",
+   "ratio": 0.9993,
+   "ratio_unfolded_face": 0.9993,
+   "dxf_net_area_mm2": 56321.0,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": 0.0,
+   "blank": [
+    368.1,
+    196.0
+   ],
+   "bends": 6
+  },
+  {
+   "pn": "TW-01",
+   "rev": "J",
+   "ratio": 0.9986,
+   "ratio_unfolded_face": 0.9986,
+   "dxf_net_area_mm2": 45545.8,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": -0.2,
+   "blank": [
+    515.8,
+    196.7
+   ],
+   "bends": 6
+  },
+  {
+   "pn": "MMP-FRONT-PANEL",
+   "rev": "M",
+   "ratio": 0.9986,
+   "ratio_unfolded_face": 0.9986,
+   "dxf_net_area_mm2": 72810.3,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": -0.7,
+   "blank": [
+    197.9,
+    417.7
+   ],
+   "bends": 4
+  },
+  {
+   "pn": "MMP-REAR-PANEL",
+   "rev": "N",
+   "ratio": 0.9987,
+   "ratio_unfolded_face": 0.9987,
+   "dxf_net_area_mm2": 73706.3,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": -0.7,
+   "blank": [
+    197.9,
+    417.7
+   ],
+   "bends": 4
+  },
+  {
+   "pn": "ELB-01",
+   "rev": "R",
+   "ratio": 0.9992,
+   "ratio_unfolded_face": 0.9992,
+   "dxf_net_area_mm2": 142732.2,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": 0.2,
+   "blank": [
+    777.8,
+    315.9
+   ],
+   "bends": 8
+  },
+  {
+   "pn": "ZB-01",
+   "rev": "K",
+   "ratio": 0.9989,
+   "ratio_unfolded_face": 0.9989,
+   "dxf_net_area_mm2": 31642.2,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": 0.2,
+   "blank": [
+    179.2,
+    261.8
+   ],
+   "bends": 7
+  },
+  {
+   "pn": "HSB-01",
+   "rev": "C",
+   "ratio": 0.998,
+   "ratio_unfolded_face": 0.9931,
+   "dxf_net_area_mm2": 10026.6,
+   "countersink_volume_mm3": 20.2,
+   "dxf_minus_unfolded_face_mm2": -0.2,
+   "blank": [
+    97.8,
+    104.0
+   ],
+   "bends": 2
+  },
+  {
+   "pn": "HSP-01",
+   "rev": "B",
+   "ratio": 1.0,
+   "ratio_unfolded_face": 0.9974,
+   "dxf_net_area_mm2": 9892.1,
+   "countersink_volume_mm3": 175.7,
+   "dxf_minus_unfolded_face_mm2": -0.2,
+   "blank": [
+    158.5,
+    64.0
+   ],
+   "bends": 0
+  },
+  {
+   "pn": "XB-01",
+   "rev": "D",
+   "ratio": 0.9994,
+   "ratio_unfolded_face": 0.9997,
+   "dxf_net_area_mm2": 33428.0,
+   "countersink_volume_mm3": 18.9,
+   "dxf_minus_unfolded_face_mm2": 0.0,
+   "blank": [
+    350.1,
+    162.0
+   ],
+   "bends": 2
+  },
+  {
+   "pn": "QB-01",
+   "rev": "B",
+   "ratio": 0.9994,
+   "ratio_unfolded_face": 0.9994,
+   "dxf_net_area_mm2": 20217.1,
+   "countersink_volume_mm3": 0.0,
+   "dxf_minus_unfolded_face_mm2": 0.1,
+   "blank": [
+    226.0,
+    89.8
+   ],
+   "bends": 1
+  }
+ ],
+ "countersink_sides": [
+  {
+   "pn": "OAMR2-BASE-01",
+   "result": "PASS",
+   "viewed_side": "A",
+   "failures": [],
+   "counts": {
+    "6.1 / 7.5": {
+     "cones": 26,
+     "on_A": 26,
+     "on_B": 0,
+     "index": {
+      "n": 26,
+      "A": 26,
+      "B": 0
+     }
+    },
+    "9.1 / 10.5": {
+     "cones": 16,
+     "on_A": 16,
+     "on_B": 0,
+     "index": {
+      "n": 16,
+      "A": 16,
+      "B": 0
+     }
+    }
+   },
+   "steps_in_holes_not_judged": {},
+   "holes_marked_on_coordinate_sheet": 42,
+   "holes_judged_one_by_one": 129,
+   "rows_on_coordinate_sheet": 129,
+   "other_side_measured": true,
+   "holes": [
+    {
+     "label": "H75",
+     "x": 782.446,
+     "y": 511.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H74",
+     "x": 782.446,
+     "y": 396.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H73",
+     "x": 782.446,
+     "y": 306.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H72",
+     "x": 782.446,
+     "y": 216.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H71",
+     "x": 782.446,
+     "y": 101.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H70",
+     "x": 705.446,
+     "y": 586.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H69",
+     "x": 705.446,
+     "y": 26.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H127",
+     "x": 701.946,
+     "y": 113.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H129",
+     "x": 701.946,
+     "y": 543.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H128",
+     "x": 701.946,
+     "y": 498.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H126",
+     "x": 701.946,
+     "y": 68.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H125",
+     "x": 656.946,
+     "y": 543.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H124",
+     "x": 656.946,
+     "y": 498.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H123",
+     "x": 656.946,
+     "y": 113.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H122",
+     "x": 656.946,
+     "y": 68.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H67",
+     "x": 619.446,
+     "y": 26.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H68",
+     "x": 619.446,
+     "y": 586.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H66",
+     "x": 533.446,
+     "y": 586.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H65",
+     "x": 533.446,
+     "y": 26.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H64",
+     "x": 447.446,
+     "y": 586.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H63",
+     "x": 447.446,
+     "y": 26.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H62",
+     "x": 361.446,
+     "y": 586.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H61",
+     "x": 361.446,
+     "y": 26.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H60",
+     "x": 275.446,
+     "y": 586.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H59",
+     "x": 275.446,
+     "y": 26.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H57",
+     "x": 189.446,
+     "y": 26.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H58",
+     "x": 189.446,
+     "y": 586.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H120",
+     "x": 151.946,
+     "y": 498.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H121",
+     "x": 151.946,
+     "y": 543.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H119",
+     "x": 151.946,
+     "y": 113.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H118",
+     "x": 151.946,
+     "y": 68.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H115",
+     "x": 106.946,
+     "y": 113.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H117",
+     "x": 106.946,
+     "y": 543.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H116",
+     "x": 106.946,
+     "y": 498.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H114",
+     "x": 106.946,
+     "y": 68.946,
+     "dxf": 9.1,
+     "face": 10.5,
+     "face_other": 9.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H56",
+     "x": 103.446,
+     "y": 586.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H55",
+     "x": 103.446,
+     "y": 26.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H50",
+     "x": 26.446,
+     "y": 101.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H54",
+     "x": 26.446,
+     "y": 511.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H53",
+     "x": 26.446,
+     "y": 396.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H52",
+     "x": 26.446,
+     "y": 306.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H51",
+     "x": 26.446,
+     "y": 216.446,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    }
+   ],
+   "unfolded_face_area_mm2": 440522.9,
+   "other_side_note": null
+  },
+  {
+   "pn": "OAMR2-WHB-01",
+   "result": "PASS",
+   "viewed_side": "A",
+   "failures": [],
+   "counts": {
+    "6.1 / 7.5": {
+     "cones": 4,
+     "on_A": 0,
+     "on_B": 4,
+     "index": {
+      "n": 4,
+      "A": 0,
+      "B": 4
+     }
+    },
+    "7.1 / 8.5": {
+     "cones": 3,
+     "on_A": 0,
+     "on_B": 3,
+     "index": {
+      "n": 3,
+      "A": 0,
+      "B": 3
+     }
+    }
+   },
+   "steps_in_holes_not_judged": {},
+   "holes_marked_on_coordinate_sheet": 7,
+   "holes_judged_one_by_one": 10,
+   "rows_on_coordinate_sheet": 10,
+   "other_side_measured": true,
+   "holes": [
+    {
+     "label": "H5",
+     "x": 220.593,
+     "y": 14.0,
+     "dxf": 7.1,
+     "face": 7.1,
+     "face_other": 8.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H6",
+     "x": 220.593,
+     "y": 120.0,
+     "dxf": 7.1,
+     "face": 7.1,
+     "face_other": 8.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H7",
+     "x": 220.593,
+     "y": 226.0,
+     "dxf": 7.1,
+     "face": 7.1,
+     "face_other": 8.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H1",
+     "x": 9.0,
+     "y": 11.0,
+     "dxf": 6.1,
+     "face": 6.1,
+     "face_other": 7.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H2",
+     "x": 9.0,
+     "y": 77.0,
+     "dxf": 6.1,
+     "face": 6.1,
+     "face_other": 7.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H3",
+     "x": 9.0,
+     "y": 163.0,
+     "dxf": 6.1,
+     "face": 6.1,
+     "face_other": 7.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H4",
+     "x": 9.0,
+     "y": 229.0,
+     "dxf": 6.1,
+     "face": 6.1,
+     "face_other": 7.5,
+     "true": "B",
+     "mark": "B"
+    }
+   ],
+   "unfolded_face_area_mm2": 55429.2,
+   "other_side_note": null
+  },
+  {
+   "pn": "OAMR2-WHB-02",
+   "result": "PASS",
+   "viewed_side": "A",
+   "failures": [],
+   "counts": {
+    "7.1 / 8.5": {
+     "cones": 8,
+     "on_A": 4,
+     "on_B": 4,
+     "index": {
+      "n": 8,
+      "A": 4,
+      "B": 4
+     }
+    }
+   },
+   "steps_in_holes_not_judged": {},
+   "holes_marked_on_coordinate_sheet": 8,
+   "holes_judged_one_by_one": 11,
+   "rows_on_coordinate_sheet": 11,
+   "other_side_measured": true,
+   "holes": [
+    {
+     "label": "H8",
+     "x": 110.546,
+     "y": 46.746,
+     "dxf": 7.1,
+     "face": 8.5,
+     "face_other": 7.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H9",
+     "x": 110.546,
+     "y": 76.746,
+     "dxf": 7.1,
+     "face": 8.5,
+     "face_other": 7.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H10",
+     "x": 110.546,
+     "y": 206.746,
+     "dxf": 7.1,
+     "face": 8.5,
+     "face_other": 7.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H11",
+     "x": 110.546,
+     "y": 236.746,
+     "dxf": 7.1,
+     "face": 8.5,
+     "face_other": 7.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H7",
+     "x": 26.0,
+     "y": 272.493,
+     "dxf": 7.1,
+     "face": 7.1,
+     "face_other": 8.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H6",
+     "x": 26.0,
+     "y": 11.0,
+     "dxf": 7.1,
+     "face": 7.1,
+     "face_other": 8.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H5",
+     "x": 11.0,
+     "y": 272.493,
+     "dxf": 7.1,
+     "face": 7.1,
+     "face_other": 8.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H4",
+     "x": 11.0,
+     "y": 11.0,
+     "dxf": 7.1,
+     "face": 7.1,
+     "face_other": 8.5,
+     "true": "B",
+     "mark": "B"
+    }
+   ],
+   "unfolded_face_area_mm2": 32270.4,
+   "other_side_note": null
+  },
+  {
+   "pn": "OAMR2-ARCH-01",
+   "result": "PASS",
+   "viewed_side": "A",
+   "failures": [],
+   "counts": {
+    "3.4 / 6.3": {
+     "cones": 4,
+     "on_A": 0,
+     "on_B": 4,
+     "index": {
+      "n": 4,
+      "A": 0,
+      "B": 4
+     }
+    },
+    "7.1 / 8.5": {
+     "cones": 8,
+     "on_A": 8,
+     "on_B": 0,
+     "index": {
+      "n": 8,
+      "A": 8,
+      "B": 0
+     }
+    },
+    "11.1 / 12.5": {
+     "cones": 4,
+     "on_A": 0,
+     "on_B": 4,
+     "index": {
+      "n": 4,
+      "A": 0,
+      "B": 4
+     }
+    }
+   },
+   "steps_in_holes_not_judged": {},
+   "holes_marked_on_coordinate_sheet": 16,
+   "holes_judged_one_by_one": 128,
+   "rows_on_coordinate_sheet": 128,
+   "other_side_measured": true,
+   "holes": [
+    {
+     "label": "H110",
+     "x": 457.433,
+     "y": 733.331,
+     "dxf": 7.1,
+     "face": 8.5,
+     "face_other": 7.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H109",
+     "x": 457.433,
+     "y": 8.0,
+     "dxf": 7.1,
+     "face": 8.5,
+     "face_other": 7.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H121",
+     "x": 452.433,
+     "y": 275.665,
+     "dxf": 11.1,
+     "face": 11.1,
+     "face_other": 12.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H122",
+     "x": 452.433,
+     "y": 465.665,
+     "dxf": 11.1,
+     "face": 11.1,
+     "face_other": 12.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H108",
+     "x": 407.433,
+     "y": 733.331,
+     "dxf": 7.1,
+     "face": 8.5,
+     "face_other": 7.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H107",
+     "x": 407.433,
+     "y": 8.0,
+     "dxf": 7.1,
+     "face": 8.5,
+     "face_other": 7.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H4",
+     "x": 362.433,
+     "y": 450.665,
+     "dxf": 3.4,
+     "face": 3.4,
+     "face_other": 6.3,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H3",
+     "x": 362.433,
+     "y": 290.665,
+     "dxf": 3.4,
+     "face": 3.4,
+     "face_other": 6.3,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H2",
+     "x": 242.433,
+     "y": 450.665,
+     "dxf": 3.4,
+     "face": 3.4,
+     "face_other": 6.3,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H1",
+     "x": 242.433,
+     "y": 290.665,
+     "dxf": 3.4,
+     "face": 3.4,
+     "face_other": 6.3,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H106",
+     "x": 197.433,
+     "y": 733.331,
+     "dxf": 7.1,
+     "face": 8.5,
+     "face_other": 7.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H105",
+     "x": 197.433,
+     "y": 8.0,
+     "dxf": 7.1,
+     "face": 8.5,
+     "face_other": 7.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H116",
+     "x": 152.433,
+     "y": 465.665,
+     "dxf": 11.1,
+     "face": 11.1,
+     "face_other": 12.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H115",
+     "x": 152.433,
+     "y": 275.665,
+     "dxf": 11.1,
+     "face": 11.1,
+     "face_other": 12.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H104",
+     "x": 147.433,
+     "y": 733.331,
+     "dxf": 7.1,
+     "face": 8.5,
+     "face_other": 7.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H103",
+     "x": 147.433,
+     "y": 8.0,
+     "dxf": 7.1,
+     "face": 8.5,
+     "face_other": 7.1,
+     "true": "A",
+     "mark": "A"
+    }
+   ],
+   "unfolded_face_area_mm2": 196952.8,
+   "other_side_note": null
+  },
+  {
+   "pn": "HSB-01",
+   "result": "PASS",
+   "viewed_side": "A",
+   "failures": [],
+   "counts": {
+    "6.1 / 7.5": {
+     "cones": 4,
+     "on_A": 4,
+     "on_B": 0,
+     "index": {
+      "n": 4,
+      "A": 4,
+      "B": 0
+     }
+    }
+   },
+   "steps_in_holes_not_judged": {},
+   "holes_marked_on_coordinate_sheet": 4,
+   "holes_judged_one_by_one": 7,
+   "rows_on_coordinate_sheet": 7,
+   "other_side_measured": true,
+   "holes": [
+    {
+     "label": "H6",
+     "x": 50.0,
+     "y": 34.5,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H7",
+     "x": 50.0,
+     "y": 69.5,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H4",
+     "x": 13.0,
+     "y": 34.5,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H5",
+     "x": 13.0,
+     "y": 69.5,
+     "dxf": 6.1,
+     "face": 7.5,
+     "face_other": 6.1,
+     "true": "A",
+     "mark": "A"
+    }
+   ],
+   "unfolded_face_area_mm2": 9967.0,
+   "other_side_note": null
+  },
+  {
+   "pn": "HSP-01",
+   "result": "PASS",
+   "viewed_side": "B",
+   "failures": [],
+   "counts": {
+    "3.4 / 6.9": {
+     "cones": 8,
+     "on_B": 4,
+     "on_A": 4,
+     "index": {
+      "n": 8,
+      "B": 4,
+      "A": 4
+     }
+    }
+   },
+   "steps_in_holes_not_judged": {},
+   "holes_marked_on_coordinate_sheet": 8,
+   "holes_judged_one_by_one": 8,
+   "rows_on_coordinate_sheet": 8,
+   "other_side_measured": true,
+   "holes": [
+    {
+     "label": "H4",
+     "x": 41.0,
+     "y": 54.0,
+     "dxf": 3.4,
+     "face": 3.4,
+     "face_other": 6.9,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H5",
+     "x": 117.0,
+     "y": 54.0,
+     "dxf": 3.4,
+     "face": 3.4,
+     "face_other": 6.9,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H3",
+     "x": 30.0,
+     "y": 43.0,
+     "dxf": 3.4,
+     "face": 6.9,
+     "face_other": 3.4,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H8",
+     "x": 130.0,
+     "y": 43.0,
+     "dxf": 3.4,
+     "face": 6.9,
+     "face_other": 3.4,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H2",
+     "x": 30.0,
+     "y": 25.0,
+     "dxf": 3.4,
+     "face": 6.9,
+     "face_other": 3.4,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H7",
+     "x": 130.0,
+     "y": 25.0,
+     "dxf": 3.4,
+     "face": 6.9,
+     "face_other": 3.4,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H1",
+     "x": 25.0,
+     "y": 10.0,
+     "dxf": 3.4,
+     "face": 3.4,
+     "face_other": 6.9,
+     "true": "A",
+     "mark": "A"
+    },
+    {
+     "label": "H6",
+     "x": 123.5,
+     "y": 10.0,
+     "dxf": 3.4,
+     "face": 3.4,
+     "face_other": 6.9,
+     "true": "A",
+     "mark": "A"
+    }
+   ],
+   "unfolded_face_area_mm2": 9779.1,
+   "other_side_note": null
+  },
+  {
+   "pn": "XB-01",
+   "result": "PASS",
+   "viewed_side": "A",
+   "failures": [],
+   "counts": {
+    "6.2 / 7.5": {
+     "cones": 4,
+     "on_A": 0,
+     "on_B": 4,
+     "index": {
+      "n": 4,
+      "A": 0,
+      "B": 4
+     }
+    }
+   },
+   "steps_in_holes_not_judged": {},
+   "holes_marked_on_coordinate_sheet": 4,
+   "holes_judged_one_by_one": 8,
+   "rows_on_coordinate_sheet": 8,
+   "other_side_measured": true,
+   "holes": [
+    {
+     "label": "H4",
+     "x": 225.033,
+     "y": 84.0,
+     "dxf": 6.15,
+     "face": 6.15,
+     "face_other": 7.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H3",
+     "x": 220.033,
+     "y": 144.0,
+     "dxf": 6.15,
+     "face": 6.15,
+     "face_other": 7.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H2",
+     "x": 130.033,
+     "y": 144.0,
+     "dxf": 6.15,
+     "face": 6.15,
+     "face_other": 7.5,
+     "true": "B",
+     "mark": "B"
+    },
+    {
+     "label": "H1",
+     "x": 125.033,
+     "y": 84.0,
+     "dxf": 6.15,
+     "face": 6.15,
+     "face_other": 7.5,
+     "true": "B",
+     "mark": "B"
+    }
+   ],
+   "unfolded_face_area_mm2": 33428.1,
+   "other_side_note": null
+  }
+ ]
+}

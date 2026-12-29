@@ -1,0 +1,81 @@
+1. Inputs A0 to A3 (PA0, PA1, PA4, PB0; all TT_a, DS13122 Table 12)
+   low side with the trim: 10k || 6.49k = 3935.7 Ohm; source resistance at the pin = 3631.6 Ohm
+   low side with the trim open: 10k; source resistance at the pin = 8245.6 Ohm
+   bus 24.0 V (nominal, schematic v2 sheet 6 "24 V")
+     normal:            1.854 V at the pin
+     (a) trim open:     4.211 V at the pin (open circuit), limit 4.0 V absolute, 3.55 V operating (ADC active)
+         current the divider can push into a node held at 4.0 V (absolute maximum):  0.026 mA
+         current the divider can push into a node held at 3.55 V (VREF+ + 0.3 V):    0.080 mA
+         current the divider can push into a node held at 3.3 V:                     0.110 mA
+         with a BAT85 to 3.3 V (not in the decision): 0.072 to 0.081 mA, pin at 3.54 to 3.62 V (operating limit 3.55 V)
+   bus 29.2 V (BOM v5.4 line 6.05 note "2.24 V at 29.2 V"; validation plan V-09a)
+     normal:            2.256 V at the pin
+     (a) trim open:     5.123 V at the pin (open circuit), limit 4.0 V absolute, 3.55 V operating (ADC active)
+         current the divider can push into a node held at 4.0 V (absolute maximum):  0.136 mA
+         current the divider can push into a node held at 3.55 V (VREF+ + 0.3 V):    0.191 mA
+         current the divider can push into a node held at 3.3 V:                     0.221 mA
+         with a BAT85 to 3.3 V (not in the decision): 0.182 to 0.192 mA, pin at 3.54 to 3.62 V (operating limit 3.55 V)
+   bus 32.0 V (validation plan V-09a: "the decided 32 V peak")
+     normal:            2.473 V at the pin
+     (a) trim open:     5.614 V at the pin (open circuit), limit 4.0 V absolute, 3.55 V operating (ADC active)
+         current the divider can push into a node held at 4.0 V (absolute maximum):  0.196 mA
+         current the divider can push into a node held at 3.55 V (VREF+ + 0.3 V):    0.250 mA
+         current the divider can push into a node held at 3.3 V:                     0.281 mA
+         with a BAT85 to 3.3 V (not in the decision): 0.242 to 0.252 mA, pin at 3.54 to 3.62 V (operating limit 3.55 V)
+   bus 35.7 V (validation plan V-09a: upper test point of the bench supply)
+     normal:            2.758 V at the pin
+     (a) trim open:     6.263 V at the pin (open circuit), limit 4.0 V absolute, 3.55 V operating (ADC active)
+         current the divider can push into a node held at 4.0 V (absolute maximum):  0.274 mA
+         current the divider can push into a node held at 3.55 V (VREF+ + 0.3 V):    0.329 mA
+         current the divider can push into a node held at 3.3 V:                     0.359 mA
+         with a BAT85 to 3.3 V (not in the decision): 0.321 to 0.330 mA, pin at 3.54 to 3.62 V (operating limit 3.55 V)
+   bus voltage at which the open-trim pin voltage reaches 4.0 V: 22.8 V; reaches 3.55 V: 20.2 V (3.6 V: 20.5 V)
+
+2. (b) Lost analog GND of the block that carries the four trims (feed wire of the PTFIX BK open)
+   The four trims then meet at a floating node. Worst case: all four inputs at the same level:
+   no current in the trims, every pin as in (a): 5.123 V at 29.2 V, 4.211 V at 24.0 V, on four pins at once.
+   sum of the four currents into nodes held at 4.0 V, bus 29.2 V: 0.545 mA
+   sum of the four currents into nodes held at 3.55 V, bus 29.2 V: 0.763 mA
+   Example, bus 29.2 V on A0 and the three phases at 0 V: A0 pin 2.973 V (normal 2.256 V), floating node 1.281 V,
+   phase pins 0.717 V (normal 0 V). No limit is exceeded in this state, but all four readings are wrong.
+
+3. Input A4 (PC1, TT_a): current sense node with 1 kOhm to analog GND and two BAT85
+   Not on record: the IS resistor on the shield and how many IS outputs are joined on A4 (to confirm by the electrical lead).
+   Pin voltage with the upper BAT85 conducting = 3.3 V + VF (Vishay 85513, maximum VF):
+     clamp current   0.1 mA: VF <= 0.240 V, pin <= 3.54 V  (below 4.0 V absolute; within 3.55 V operating, by -0.01 V)
+     clamp current   1.0 mA: VF <= 0.320 V, pin <= 3.62 V  (below 4.0 V absolute; above 3.55 V operating, by 0.07 V)
+     clamp current  10.0 mA: VF <= 0.400 V, pin <= 3.70 V  (below 4.0 V absolute; above 3.55 V operating, by 0.15 V)
+     clamp current  30.0 mA: VF <= 0.500 V, pin <= 3.80 V  (below 4.0 V absolute; above 3.55 V operating, by 0.25 V)
+     clamp current 100.0 mA: VF <= 0.800 V, pin <= 4.10 V  (ABOVE 4.0 V absolute; above 3.55 V operating, by 0.55 V)
+   Lower BAT85 (anode GND, cathode A4): pin >= -VF: -0.24 V at 0.1 mA, -0.32 V at 1 mA, -0.40 V at 10 mA;
+   limit VSS - 0.3 V (Table 14) and -5 mA injected (Table 15): the diode keeps the pin inside the limit up to about 0.5 mA of
+   clamp current by the maximum VF figures; above that the pin itself shares the current (allowed up to 5 mA).
+
+3b. A4 with the IFX007T data (Infineon IFX007T Data Sheet Rev. 1.0, Table 11): IIS(lim) 4.1 / 5 / 6.1 mA per half bridge,
+    dkILIS 15 / 19.5 / 24 x 1000, IIS(offset) 30 / 170 / 385 uA. Lift motor 8 A max (schematic v2 sheet 6).
+    1 IS output(s) in fault, IIS(lim) max = 6.1 mA:
+      only the external 1 kOhm at the node:                      clamp current <= 2.4 mA, pin <= 3.70 V
+      1 kOhm on the shield in parallel with the external 1 kOhm: node 3.05 V, clamp does not conduct
+      external 1 kOhm open or its GND lost, no other resistor:   clamp current <= 6.1 mA, pin <= 3.70 V
+    3 IS output(s) in fault, IIS(lim) max = 18.3 mA:
+      only the external 1 kOhm at the node:                      clamp current <= 14.6 mA, pin <= 3.80 V
+      1 kOhm on the shield in parallel with the external 1 kOhm: clamp current <= 10.9 mA, pin <= 3.80 V
+      external 1 kOhm open or its GND lost, no other resistor:   clamp current <= 18.3 mA, pin <= 3.80 V
+    normal operation at 8 A, typical sense current 0.580 mA: 0.580 V on 1 kOhm, 0.290 V on 500 Ohm
+    normal operation at 8 A, highest sense current 0.918 mA: 0.918 V on 1 kOhm, 0.459 V on 500 Ohm
+
+4. Pull-down of 4.7 kOhm against the internal pull-up of PB4 (NJTRST) after reset, DS13122 Table 53 RPU 25 / 40 / 55 kOhm
+   VDD 3.3 V, RPU 25 kOhm: PB4 = 0.522 V
+   VDD 3.3 V, RPU 40 kOhm: PB4 = 0.347 V
+   VDD 3.3 V, RPU 55 kOhm: PB4 = 0.260 V
+   VDD 3.6 V, RPU 25 kOhm: PB4 = 0.570 V
+   VDD 3.6 V, RPU 40 kOhm: PB4 = 0.379 V
+   VDD 3.6 V, RPU 55 kOhm: PB4 = 0.283 V
+   (the pull-up goes to VDD, not to VREF+: this part does not change with VREF+ = 3.25 V)
+
+5. Added 2026-12-20 18:22: proposal 1 of liftbox_B.md section 3.2 (two 13 kOhm in parallel per input) against 3.55 V
+   bus 29.2 V: both fitted 2.258 V; one of the two open 3.135 V (below 3.55 V operating, below 4.0 V absolute)
+   bus 32.0 V: both fitted 2.475 V; one of the two open 3.435 V (below 3.55 V operating, below 4.0 V absolute)
+   bus 35.7 V: both fitted 2.761 V; one of the two open 3.832 V (ABOVE 3.55 V operating, below 4.0 V absolute)
+   bus voltage at which "one of the two open" reaches 3.55 V: 33.1 V
+   ADC full scale: VREF+ 3.25 V = 42.1 V at the bus with the trim (42.2 V with 3.258 V); a reading saturates above that

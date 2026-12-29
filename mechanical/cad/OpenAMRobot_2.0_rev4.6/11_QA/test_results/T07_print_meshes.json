@@ -1,0 +1,601 @@
+{
+ "result": "PASS",
+ "summary": {
+  "files": 49,
+  "with_open_edges": [],
+  "with_edges_shared_by_four_faces": [
+   "ARM-012-1_rev_D_camera_light_housing.stl"
+  ],
+  "not_fitting": []
+ },
+ "files": [
+  {
+   "file": "ARM-011-1_rev_H_camera_yoke.stl",
+   "size": [
+    172.7,
+    87.6,
+    114.5
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "ARM-011-2_rev_F_camera_cradle.stl",
+   "size": [
+    151.1,
+    52.0,
+    41.9
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "ARM-011-3_rev_E_camera_rear_frame.stl",
+   "size": [
+    141.1,
+    48.8,
+    5.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "ARM-012-1_rev_D_camera_light_housing.stl",
+   "size": [
+    65.4,
+    121.4,
+    170.6
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 2,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "ARM-012-2_rev_B_gate.stl",
+   "size": [
+    46.8,
+    40.5,
+    159.9
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "BMS-C01_rev_C_BMS_front_cap.stl",
+   "size": [
+    98.0,
+    26.0,
+    12.5
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "BMS-C02_rev_B_BMS_cap_clips.stl",
+   "size": [
+    17.0,
+    20.0,
+    14.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "BT-L_rev_C_left.stl",
+   "size": [
+    148.0,
+    163.0,
+    75.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "BT-R_rev_G_right.stl",
+   "size": [
+    185.4,
+    140.0,
+    148.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "CAR-01_rev_D_compute_carrier.stl",
+   "size": [
+    140.0,
+    244.0,
+    15.8
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "CBC-01_rev_A_CAN_board_carrier.stl",
+   "size": [
+    19.0,
+    50.0,
+    3.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "CS-01_rev_C_cable_saddle.stl",
+   "size": [
+    12.0,
+    22.0,
+    11.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "ELP-R_rev_10_control_cartridge.stl",
+   "size": [
+    212.0,
+    49.0,
+    173.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "LFS-01-A_rev_C_quarter_shell_A.stl",
+   "size": [
+    244.0,
+    94.0,
+    79.8
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "LFS-01-B_rev_B_quarter_shell_B.stl",
+   "size": [
+    236.0,
+    86.0,
+    79.8
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "LFS-02_rev_A_seam_cap.stl",
+   "size": [
+    38.0,
+    16.2,
+    41.5
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "LFS-03_rev_A_front_plug.stl",
+   "size": [
+    53.1,
+    109.0,
+    19.5
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "LS-01_rev_D_lane_yoke_x-120.stl",
+   "size": [
+    14.0,
+    161.0,
+    28.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "LS-01_rev_D_lane_yoke_x-5.stl",
+   "size": [
+    14.0,
+    161.0,
+    28.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "LS-01_rev_D_lane_yoke_x100.stl",
+   "size": [
+    14.0,
+    161.0,
+    28.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "MEC-009_rev_C_base_camera_bracket.stl",
+   "size": [
+    18.3,
+    23.8,
+    142.8
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "MEC-013_rev_K_chain_fixed_end_bracket.stl",
+   "size": [
+    160.0,
+    90.3,
+    98.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "MEC-024-A_rev_L_lift_box_lid.stl",
+   "size": [
+    97.8,
+    175.0,
+    3.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "MEC-024-A_rev_T_lift_box_body.stl",
+   "size": [
+    101.0,
+    175.0,
+    50.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "MEC-024-B_rev_N_lift_box_lid.stl",
+   "size": [
+    113.7,
+    175.0,
+    17.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "MEC-024-B_rev_S_lift_box_body.stl",
+   "size": [
+    117.0,
+    175.0,
+    50.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "MEC-024-C_rev_A_shield_retainer.stl",
+   "size": [
+    53.6,
+    106.0,
+    5.9
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "MEC-024-D_rev_A_terminal_frame.stl",
+   "size": [
+    80.0,
+    34.0,
+    3.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "NAV-H01_rev_D_NAV-003_holder.stl",
+   "size": [
+    36.0,
+    44.0,
+    5.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "RD-01_rev_E_riser_duct.stl",
+   "size": [
+    82.0,
+    201.0,
+    38.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "SNS-F01-A_rev_K_front_panel_insert_left.stl",
+   "size": [
+    205.0,
+    139.7,
+    34.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "SNS-F01-B_rev_K_front_panel_insert_right.stl",
+   "size": [
+    131.0,
+    139.7,
+    34.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "SNS-R01-A_rev_S_rear_panel_insert_left.stl",
+   "size": [
+    205.0,
+    139.7,
+    62.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "SNS-R01-B_rev_S_rear_panel_insert_right.stl",
+   "size": [
+    131.0,
+    139.7,
+    32.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "STR-02_rev_C_Thor_clamp_bar.stl",
+   "size": [
+    137.6,
+    67.9,
+    34.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UI-003-L_rev_H_screen_pocket_left.stl",
+   "size": [
+    140.9,
+    132.4,
+    32.4
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UI-003-R_rev_H_screen_pocket_right.stl",
+   "size": [
+    140.9,
+    132.4,
+    32.4
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UI-004-L_rev_C_portrait_jaw_left.stl",
+   "size": [
+    32.1,
+    27.3,
+    99.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UI-004-R_rev_C_portrait_jaw_right.stl",
+   "size": [
+    32.1,
+    27.3,
+    99.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UPR-F01_rev_H_chest_cover.stl",
+   "size": [
+    52.0,
+    124.0,
+    218.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UPR-J01-F_rev_A_lift-top_enclosure_front_module.stl",
+   "size": [
+    163.5,
+    116.0,
+    75.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UPR-J01-LID-F_rev_A_lift-top_enclosure_front_lid.stl",
+   "size": [
+    161.0,
+    116.0,
+    19.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UPR-J01-LID-R_rev_A_lift-top_enclosure_rear_lid.stl",
+   "size": [
+    157.0,
+    116.0,
+    5.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UPR-J01-R_rev_A_lift-top_enclosure_rear_module.stl",
+   "size": [
+    177.7,
+    116.0,
+    75.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UPR-J02_rev_N_chain_bracket_with_duct.stl",
+   "size": [
+    91.5,
+    104.0,
+    154.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UPR-J03-2_rev_F_duct_cover.stl",
+   "size": [
+    149.0,
+    83.0,
+    34.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UPR-J04-1_rev_B_post_duct_upper.stl",
+   "size": [
+    60.0,
+    121.5,
+    15.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UPR-J04-2_rev_B_post_duct_lower.stl",
+   "size": [
+    60.0,
+    158.0,
+    15.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "UPR-J04-3_rev_B_post_duct_cover.stl",
+   "size": [
+    60.0,
+    157.5,
+    4.5
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  }
+ ]
+}

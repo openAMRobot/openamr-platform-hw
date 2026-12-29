@@ -26,6 +26,22 @@ electrical docs remain the property of their respective owners and are cited for
 identification only. Do not add third-party design files, datasheets, or assets unless their
 license permits redistribution and it is clearly documented here.
 
+### Purchased components in `mechanical/cad/OpenAMRobot_2.0_rev4.6`
+
+The full assembly STEP files of hardware rev 4.6 issue 7 contain bodies of purchased components (castors,
+lift column, hub motors and drives, computers, DIN rail devices, connectors, fasteners). They are there
+so that the assembly can be checked for fit; they are not OpenAMRobot design files and are not relicensed.
+Maker names and part numbers are cited for identification only. The maker or distributor page of each
+item is linked in the BOM exports in `06_BOM` of that folder. No data sheet of a maker is redistributed
+in that folder.
+
+Makers of components shown in the model: ABB, ARCOL / Ohmite, Blickle, Blue Sea Systems, Coolgear, Daly,
+DFRobot, DOLD, Eaton (Bussmann series), Finder, igus, KamamiLabs, L-com, Mean Well, Mersen, MISUMI, Molex,
+Nord-Lock, NVIDIA, Panduit, Phoenix Contact, Pilz, Seeed Studio, Siemens, StarTech, WAGO, Weidmueller.
+
+The redistribution terms of these component bodies were not checked one by one for this interim release.
+A rights holder who objects can write to info@botshare.ai; the body is then replaced by a plain envelope.
+
 ## Related repositories
 
 - `openamr-platform-fw` — Teensy motor-control firmware.

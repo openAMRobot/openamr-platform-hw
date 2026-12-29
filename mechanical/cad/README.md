@@ -6,9 +6,9 @@ This repository contains a variety of CAD drawings and 3D models in multiple for
 
 ## Folder descriptions
 
-### `OpenAMRobot_2.0_rev23`
+### `OpenAMRobot_2.0_rev4.6`
 
-Mechanical release of OpenAMRobot 2.0 at model revision rev23 (package rev 3.0, issue 2, 14 Dec 2026): full assembly STEP of both compute variants, sheet metal STEP, drawings and DXF, printed parts, mechanical BOM and the assembly guide. Start with its `README.md`. Status: CAD and documents, nothing built or tested on hardware yet.
+Hardware release of OpenAMRobot 2.0, rev 4.6 issue 7 (model revision rev24, package of 28 Dec 2026): interim release, PRELIMINARY, not for build. Full assembly STEP of configurations A1 and B1, STEP per made part, drawings and DXF, print files, plates set, BOM (no prices), guides, check documents, change lists and the electrical documents in [`OpenAMRobot_2.0_rev4.6/12_Electrical_drafts/Electronics_and_wiring`](OpenAMRobot_2.0_rev4.6/12_Electrical_drafts/Electronics_and_wiring/). Start with its [`RELEASE.md`](OpenAMRobot_2.0_rev4.6/RELEASE.md); the state of every file (released, interim, preliminary, hold) is in its `INDEX.csv`. The CAN board carrier CBC-01 is PRELIMINARY and is not printed before the delivered board is measured; the Thor option kit is on HOLD. Status: CAD and documents, nothing built, measured or powered. It replaces the folder `OpenAMRobot_2.0_rev23` (package rev 3.0 issue 2), which stays in the git history.
 
 ### `Full_assembly_STEP`
 

@@ -5,12 +5,53 @@ All notable changes to this repository are documented here. Dates are ISO-8601.
 ## [Unreleased]
 
 ### Added
-- `mechanical/cad/OpenAMRobot_2.0_rev23/`: mechanical release of OpenAMRobot 2.0 at model revision rev23
-  (package rev 3.0, issue 2, 14 Dec 2026): full assembly STEP of both compute variants, sheet metal STEP,
-  drawings and DXF, printed parts, mechanical BOM rev 3.0, assembly guide rev 3.0. CAD and documents only;
-  nothing is built or tested on hardware.
+- `mechanical/cad/OpenAMRobot_2.0_rev4.6/`: hardware release of OpenAMRobot 2.0, rev 4.6 issue 7
+  (model revision rev24, package of 28 Dec 2026): interim release, PRELIMINARY, not for build. Full assembly
+  STEP of configurations A1 and B1, STEP per made part, drawings and DXF, print files (STL, 3MF), plates set,
+  BOM (no prices; xlsx, csv), fastener list, PRELIMINARY harness cable and route lists, assembly and
+  printing guides, commissioning, battery specification, measurement sheets, fit check, rear cable passage
+  check, change lists, and new in issue 7 the electrical documents in
+  `12_Electrical_drafts/Electronics_and_wiring/`.
+  Start with `RELEASE.md` in that folder; the state of every file is in its `INDEX.csv`. CAD and documents
+  only: nothing was built, measured or powered by the design team.
+- Hardware rev 4.6 by issue, from the change lists of the package:
+  - Issue 7 (28 Dec 2026, interim release, PRELIMINARY, not for build): owner rulings of 27 and 28 Dec 2026.
+    MEC-004 rev L (six screws M8 x 35 into the lift top; a made rev K plate is reworked by two holes). The
+    plate is released. Its joint to the lift is not confirmed until the maker of the lift has answered six
+    questions (OP-503 to OP-508). ELP-R rev 10 and MEC-024-A rev T carry the places of the CAN board carrier
+    CBC-01 rev A (new, PRELIMINARY: not printed before the delivered CAN board is measured and the files are
+    confirmed, OP-502); a part printed from the files of an earlier revision is not used, it is printed again.
+    CAN boards KAmod CAN TJA1051. Host link Ethernet (cable C106 in A1); leads C25, C27 and C49 removed.
+    Charging is manual only through the SB50 inlet; wireless charging was removed; base sheet BASE-01 rev R13
+    unchanged. Cut lengths PRELIMINARY. Payload limits: A1 8.2 kg, B1 6.2 kg, B1 with the Thor option kit 4.6
+    kg, to be confirmed by weighing; computed with 120 kg per pair of motor wheels, a statement of the owner
+    (OP-217, open). The Thor option kit stays on HOLD: the right arm touches its rear panel (OP-497), the
+    antenna lead has no route and no lead that fits, the kit cables do not fit the shared trunk, lane and
+    riser, so the kit cannot be built as modelled, and the drawing of ABB-01 was not checked by a second
+    person. Each arm touches the lift column in the model at two end positions of joint 2: the robotics
+    engineer decides before an arm is moved (OP-509). Sheet metal request issue 17 carries the drawings, DXF
+    and STEP files of issue 16 unchanged.
+  - Issue 6 (26 Dec 2026, interim): electrical design frozen at the state of issue 5. MEC-003 rev D arm
+    post: hold lifted by calculation, physical validation on the first build still open. ELP-R rev 9:
+    four M3 holes 3.4 to 3.8 mm, two M4 holes 4.6 to 5.6 mm. Harness routes changed, service loop of
+    cable C07 40 mm instead of 50 mm. Thor option kit renamed, stays on HOLD. Sheet metal request issue 16
+    is an unchanged carry of issue 15.
+  - Issue 5 (25 Dec 2026): rear cable passage and harness. Electrical inputs of the electrical lead of
+    24 Dec 2026 (lift controller NUCLEO-G491RE, contactors K1 and K2, contact fuse of the safety relay,
+    BMS settings). Safety review by an AI role that wrote none of the work. Thor option kit added as an option.
+  - Issue 4 (24 Dec 2026): decisions of the design owner of 23 and 24 Dec 2026, values of the motor wheel
+    pair, fit check of the whole assembly, mass and centre of gravity, new documents.
+  - Issue 3 (22 Dec 2026): decisions of the design owner of 21 and 22 Dec 2026, first issue sent with the
+    sheet metal request (issue 13), parts put on hold until delivered items are measured.
+
+### Removed
+- `mechanical/cad/OpenAMRobot_2.0_rev23/` (package rev 3.0 issue 2, 14 Dec 2026): superseded by rev 4.6.
+  The files stay in the git history.
 
 ### Changed
+- Charging pages follow the owner ruling of 27 Dec 2026: OpenAMRobot 2.0 is charged manually only and wireless
+  charging was removed (`product-architecture.md`, `datasheets/README.md`, `datasheets/TZBot/charger/readme.md`,
+  picture text in `README.md`).
 - BOM Issue 7.14 replaces Issue 7.7 as the cited BOM in the near-field, IMU, product-architecture
   and mechanical BOM pages. The 2.0 IMU board is the TDK EV_ICM-42688-P (was MIKROE-4237).
   `manufacturing/bom/README.md` states the component availability rule (P-03 rev20.2 item 26).

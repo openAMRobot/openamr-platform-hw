@@ -1,0 +1,67 @@
+{
+ "result": "PASS",
+ "note": "Released STEP of the package: result of the naming step, of its self-test and of the independent STEP check (text parse of the STEP, names against the document indexes and the BOM, read back with STEPCAFControl_Reader). OPEN = data the independent check cannot judge, listed in its report. Digital check only.",
+ "summary": {
+  "A1": {
+   "released_file": "MMP_00_00_00_000_full_assembly_rev24_A1.step",
+   "released_sha256": "5017466acae205db00207557fa32a83a71cb4c8dce8a65af70bcd6978cf48799",
+   "naming_step": "RESULT OK r7/released/MMP_00_00_00_000_full_ass",
+   "author_self_test": "RESULT SELF-TEST PASSED",
+   "independent_check": {
+    "text": "OPEN",
+    "names": "OPEN",
+    "xcaf": "OPEN"
+   },
+   "open_items": {
+    "text": [
+     "T11"
+    ],
+    "names": [
+     "N7",
+     "N12",
+     "N8"
+    ],
+    "xcaf": [
+     "X2",
+     "X4",
+     "X8"
+    ]
+   },
+   "listing": {
+    "file": "01_Full_assembly/STEP_contents_A1.csv",
+    "rows": 21866
+   }
+  },
+  "B1": {
+   "released_file": "MMP_00_00_00_000_full_assembly_rev24_B1.step",
+   "released_sha256": "267e2383145dce2ac5c48ae3e961728fe0997ff9e70bc4027ad0ba3387a03bc3",
+   "naming_step": "RESULT OK r7/released/MMP_00_00_00_000_full_ass",
+   "author_self_test": "RESULT SELF-TEST PASSED",
+   "independent_check": {
+    "text": "OPEN",
+    "names": "OPEN",
+    "xcaf": "OPEN"
+   },
+   "open_items": {
+    "text": [
+     "T11"
+    ],
+    "names": [
+     "N7",
+     "N12",
+     "N8"
+    ],
+    "xcaf": [
+     "X2",
+     "X4",
+     "X8"
+    ]
+   },
+   "listing": {
+    "file": "01_Full_assembly/STEP_contents_B1.csv",
+    "rows": 21842
+   }
+  }
+ },
+ "failures": []
+}

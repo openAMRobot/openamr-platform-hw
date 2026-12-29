@@ -1,0 +1,15 @@
+{
+ "result": "PASS",
+ "summary": {
+  "model": {
+   "A1": 1013,
+   "B1": 1021
+  },
+  "bom": {
+   "A1": 1013,
+   "B1": 1021
+  },
+  "model_vs_bom_differences": 0
+ },
+ "differences": []
+}

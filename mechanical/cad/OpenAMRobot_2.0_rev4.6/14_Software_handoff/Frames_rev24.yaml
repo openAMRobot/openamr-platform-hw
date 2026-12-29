@@ -1,0 +1,97 @@
+# OpenAMRobot 2.0 hardware rev24: frames and envelopes for the platform software
+# Source: full assembly STEP rev24, configurations A1 and B1, package rev 4.6, 28 Dec 2026. Design data read from CAD bounding boxes.
+# Not measured on a robot. Not a contract: values enter the description only through a contract change request.
+# CAD frame: X forward, Y up, Z right, mm, floor at Y = 0. base_link: x forward, y left, z up, m;
+# base_link origin 98.05 mm above the floor on the robot centre line (derived from lidar_link z 0.1247 at scan plane 222.75 mm).
+hardware_revision: rev24
+status: design data, not measured
+base_link_origin_above_floor_mm: 98.05
+
+lidar:
+  model: RPLIDAR S3
+  scan_plane_above_floor_mm: 222.75
+  body_cad_bbox_mm: [293.1, 192.1, -28.1, 348.9, 233.5, 27.7]
+  body_centre_base_link_m: [0.321, 0.0002, 0.1147]
+  lidar_link_base_link_m: [0.330, 0.0, 0.1247]   # unchanged from rev23
+  mount: plate OAMR2-LDR-04 rev R4 on 4 hex standoffs M4 x 25 on the tongue of bridge ELB-01 rev R
+
+imu:
+  part: EV_ICM-42688-P on the control cartridge ELP-R
+  board_cad_bbox_mm: [131.0, 174.2, 59.0, 161.0, 181.7, 89.0]
+  board_centre_base_link_m: [0.146, -0.074, 0.0799]
+  note: board bounding box centre; the chip centre on the board is not modelled. Deck content is 25 mm lower than in rev23.
+
+deck:
+  top_above_floor_mm: 165.2
+  underside_above_floor_mm: 164.0
+  rule: nothing on the deck above 215 mm (scan plane 222.75 mm)
+
+compute:
+  A1:
+    unit: Seeed reComputer Robotics J4011 (Jetson Orin NX)
+    cad_bbox_mm: [140.0, 67.5, -195.5, 270.0, 133.5, -74.5]
+    base_link_box_m: {'min': [0.14, 0.0745, -0.0306], 'max': [0.27, 0.1955, 0.0355]}
+    top_above_floor_mm: 133.5   # below the deck and below the scan plane
+  B1:
+    unit: NVIDIA Jetson AGX Thor developer kit
+    cad_bbox_mm: [155.0, 67.5, -258.0, 267.4, 124.4, -14.8]
+    base_link_box_m: {'min': [0.155, 0.0148, -0.0305], 'max': [0.2674, 0.258, 0.0263]}
+    top_above_floor_mm: 124.4   # below the deck and below the scan plane
+
+power_units:
+  A1:
+    none: {}
+  B1:
+    rsd_300b_24: {cad_bbox_mm: [144.0, 166.6, -236.0, 240.5, 206.6, -20.0], base_link_box_m: {'min': [0.144, 0.02, 0.0685], 'max': [0.2405, 0.236, 0.1085]}, top_above_floor_mm: 206.6}
+
+bodies_crossing_the_scan_plane:
+  # bounding boxes that span 222.75 mm +/- 6 mm within 450 mm of the LiDAR axis; bearing in lidar_link is to be measured in simulation and on the first unit
+  A1:
+    - {body: "MMP.05.00.00.001 Support rev E (corner reliefs as cut by the DXF, 2 ho", nearest_mm: 169, bearing_base_link_deg: 86, height_mm: [54.0, 294.0]}
+    - {body: "MMP.05.00.00.002 Support rev E, mirrored (corner reliefs as cut by the", nearest_mm: 169, bearing_base_link_deg: -86, height_mm: [54.0, 294.0]}
+    - {body: "OAMR2-ARCH-01 R9 center bracket (arch)", nearest_mm: 186, bearing_base_link_deg: -180, height_mm: [54.0, 294.0]}
+    - {body: "OAMR2-WHB-03 tyre guard R12, steel 1.2, inside radius 1.5", nearest_mm: 260, bearing_base_link_deg: -148, height_mm: [54.6, 238.3]}
+    - {body: "OAMR2-WHB-03 tyre guard R12, steel 1.2, inside radius 1.5", nearest_mm: 260, bearing_base_link_deg: 148, height_mm: [54.6, 238.3]}
+    - {body: "XB-01 rev D bracket for the DIN rail of the distribution block -X1 (st", nearest_mm: 307, bearing_base_link_deg: -180, height_mm: [64.0, 226.0]}
+    - {body: "J-FS angled plug with harness, pluggable terminal block 17 poles pitch", nearest_mm: 127, bearing_base_link_deg: -164, height_mm: [208.2, 223.2]}
+    - {body: "J-CAN1 angled plug with harness, pluggable terminal block 7 poles pitc", nearest_mm: 93, bearing_base_link_deg: -156, height_mm: [208.2, 223.2]}
+    - {body: "J-IO fixed half, pluggable terminal block 7 poles pitch 3.81 [envelope", nearest_mm: 133, bearing_base_link_deg: -156, height_mm: [208.2, 220.2]}
+    - {body: "J-IO angled plug with harness, pluggable terminal block 7 poles pitch ", nearest_mm: 134, bearing_base_link_deg: -156, height_mm: [220.2, 235.2]}
+    - {body: "RD-01 riser duct rev E (back wall window 30 x 18 for the power outputs", nearest_mm: 432, bearing_base_link_deg: -175, height_mm: [86.0, 287.0]}
+    - {body: "Cable C06 power traction feed pair K2 terminal 2 to motor driver, 2 x ", nearest_mm: 386, bearing_base_link_deg: 180, height_mm: [170.7, 242.7]}
+    - {body: "Cable C07 power arm L pair K2 terminal 4 to J-ARM-L, 2 x igus CF300.UL", nearest_mm: 441, bearing_base_link_deg: 179, height_mm: [169.0, 240.0]}
+    - {body: "Cable C09 power arm R pair Q19 breaker 13 A to J-ARM-R, 2 x igus CF300", nearest_mm: 445, bearing_base_link_deg: 175, height_mm: [141.5, 232.0]}
+    - {body: "Harness bundle: C16 C31 C32 (segment 63, H7 upper harness, d 12)", nearest_mm: 405, bearing_base_link_deg: 176, height_mm: [141.5, 327.5]}
+    - {body: "Cable C19 emergency stop lid stop to J-STOP-R, igus CF10.UL.05.04 (seg", nearest_mm: 417, bearing_base_link_deg: -174, height_mm: [64.6, 349.0]}
+    - {body: "Cable C22 CAN 1 J-CAN1 to motor driver, CAN cable shielded (segment 78", nearest_mm: 97, bearing_base_link_deg: -170, height_mm: [197.2, 250.9]}
+    - {body: "Cable C22 CAN 1 J-CAN1 to motor driver, CAN cable shielded (segment 83", nearest_mm: 390, bearing_base_link_deg: -172, height_mm: [66.2, 232.8]}
+    - {body: "Harness bundle: C24 C40 C45 C46 (segment 85, H7 upper harness, d 15)", nearest_mm: 399, bearing_base_link_deg: -174, height_mm: [57.9, 349.0]}
+    - {body: "Harness bundle: C29f C106 (segment 98, H2 signal spine and front signa", nearest_mm: 133, bearing_base_link_deg: -179, height_mm: [194.7, 252.7]}
+    - {body: "Cable C29f sensor front insert J-FI to J-FS, 14 x 0.25 shielded (segme", nearest_mm: 133, bearing_base_link_deg: -168, height_mm: [224.2, 250.2]}
+    - {body: "Cable C37 power 5 V rail 5 V supply to J-5V, 2 x 1.5 mm2 single wire (", nearest_mm: 100, bearing_base_link_deg: -115, height_mm: [186.2, 220.2]}
+    - {body: "Cable C70 power brake supply K1 auxiliary contact to motor driver J3, ", nearest_mm: 381, bearing_base_link_deg: 172, height_mm: [183.0, 224.7]}
+    - {body: "Cable C106 signal Ethernet host link computer RJ45 to controller RJ45 ", nearest_mm: 137, bearing_base_link_deg: -137, height_mm: [186.4, 251.4]}
+  B1:
+    - {body: "MMP.05.00.00.001 Support rev E (corner reliefs as cut by the DXF, 2 ho", nearest_mm: 169, bearing_base_link_deg: 86, height_mm: [54.0, 294.0]}
+    - {body: "MMP.05.00.00.002 Support rev E, mirrored (corner reliefs as cut by the", nearest_mm: 169, bearing_base_link_deg: -86, height_mm: [54.0, 294.0]}
+    - {body: "OAMR2-ARCH-01 R9 center bracket (arch)", nearest_mm: 186, bearing_base_link_deg: -180, height_mm: [54.0, 294.0]}
+    - {body: "OAMR2-WHB-03 tyre guard R12, steel 1.2, inside radius 1.5", nearest_mm: 260, bearing_base_link_deg: -148, height_mm: [54.6, 238.3]}
+    - {body: "OAMR2-WHB-03 tyre guard R12, steel 1.2, inside radius 1.5", nearest_mm: 260, bearing_base_link_deg: 148, height_mm: [54.6, 238.3]}
+    - {body: "0002_231", nearest_mm: 0, bearing_base_link_deg: 0, height_mm: [210.7, 233.5]}
+    - {body: "XB-01 rev D bracket for the DIN rail of the distribution block -X1 (st", nearest_mm: 307, bearing_base_link_deg: -180, height_mm: [64.0, 226.0]}
+    - {body: "J-FS angled plug with harness, pluggable terminal block 17 poles pitch", nearest_mm: 127, bearing_base_link_deg: -164, height_mm: [208.2, 223.2]}
+    - {body: "J-CAN1 angled plug with harness, pluggable terminal block 7 poles pitc", nearest_mm: 93, bearing_base_link_deg: -156, height_mm: [208.2, 223.2]}
+    - {body: "J-IO fixed half, pluggable terminal block 7 poles pitch 3.81 [envelope", nearest_mm: 133, bearing_base_link_deg: -156, height_mm: [208.2, 220.2]}
+    - {body: "J-IO angled plug with harness, pluggable terminal block 7 poles pitch ", nearest_mm: 134, bearing_base_link_deg: -156, height_mm: [220.2, 235.2]}
+    - {body: "RD-01 riser duct rev E (back wall window 30 x 18 for the power outputs", nearest_mm: 432, bearing_base_link_deg: -175, height_mm: [86.0, 287.0]}
+    - {body: "Cable C06 power traction feed pair K2 terminal 2 to motor driver, 2 x ", nearest_mm: 386, bearing_base_link_deg: 180, height_mm: [170.7, 242.7]}
+    - {body: "Cable C07 power arm L pair K2 terminal 4 to J-ARM-L, 2 x igus CF300.UL", nearest_mm: 441, bearing_base_link_deg: 179, height_mm: [169.0, 240.0]}
+    - {body: "Cable C09 power arm R pair Q19 breaker 13 A to J-ARM-R, 2 x igus CF300", nearest_mm: 445, bearing_base_link_deg: 175, height_mm: [141.5, 232.0]}
+    - {body: "Harness bundle: C16 C31 C32 (segment 62, H7 upper harness, d 12)", nearest_mm: 405, bearing_base_link_deg: 176, height_mm: [141.5, 327.5]}
+    - {body: "Cable C19 emergency stop lid stop to J-STOP-R, igus CF10.UL.05.04 (seg", nearest_mm: 417, bearing_base_link_deg: -174, height_mm: [64.6, 349.0]}
+    - {body: "Cable C22 CAN 1 J-CAN1 to motor driver, CAN cable shielded (segment 77", nearest_mm: 97, bearing_base_link_deg: -170, height_mm: [197.2, 250.9]}
+    - {body: "Cable C22 CAN 1 J-CAN1 to motor driver, CAN cable shielded (segment 82", nearest_mm: 390, bearing_base_link_deg: -172, height_mm: [66.2, 232.8]}
+    - {body: "Harness bundle: C24 C40 C45 C46 (segment 84, H7 upper harness, d 15)", nearest_mm: 399, bearing_base_link_deg: -174, height_mm: [57.9, 349.0]}
+    - {body: "Cable C29f sensor front insert J-FI to J-FS, 14 x 0.25 shielded (segme", nearest_mm: 133, bearing_base_link_deg: -172, height_mm: [194.7, 250.8]}
+    - {body: "Cable C37 power 5 V rail 5 V supply to J-5V, 2 x 1.5 mm2 single wire (", nearest_mm: 100, bearing_base_link_deg: -115, height_mm: [186.2, 220.2]}
+    - {body: "Cable C70 power brake supply K1 auxiliary contact to motor driver J3, ", nearest_mm: 381, bearing_base_link_deg: 172, height_mm: [183.0, 224.7]}

@@ -1,0 +1,20 @@
+{
+ "result": "PASS",
+ "summary": {
+  "entries": 82,
+  "missing": [],
+  "work_pack_files": {
+   "WP-01_Laser_cutting": 65,
+   "WP-02_Bending": 44,
+   "WP-03_Rivet_nuts": 23,
+   "WP-04_Powder_coating": 24,
+   "WP-05_3D_printing": 150,
+   "WP-06_Mechanical_assembly": 4,
+   "WP-07_Electrical_assembly": 5
+  },
+  "files_of_rev46_work_packages": {
+   "listed": 44,
+   "missing": []
+  }
+ }
+}

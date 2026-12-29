@@ -1,0 +1,37 @@
+{
+ "result": "PASS",
+ "old_names_of_rev45": "148 names read from the list of old names of this round (team file of the model author)",
+ "old_names_of_rev46": "70 names and 24 texts read from rev46/model/old_names46.json (list of the model engineer)",
+ "summary": {
+  "A1": {
+   "bodies": 3608,
+   "without_revision": 0,
+   "unnamed": 0,
+   "old_revision_names": 0
+  },
+  "B1": {
+   "bodies": 3611,
+   "without_revision": 0,
+   "unnamed": 0,
+   "old_revision_names": 0
+  }
+ },
+ "detail": {
+  "A1": {
+   "bodies": 3608,
+   "own_part_bodies": 86,
+   "own_parts_without_revision_in_name": [],
+   "empty_bodies": 7,
+   "unnamed": 0,
+   "old_revision_names": []
+  },
+  "B1": {
+   "bodies": 3611,
+   "own_part_bodies": 88,
+   "own_parts_without_revision_in_name": [],
+   "empty_bodies": 7,
+   "unnamed": 0,
+   "old_revision_names": []
+  }
+ }
+}
