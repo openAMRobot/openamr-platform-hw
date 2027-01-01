@@ -1,7 +1,7 @@
 {
  "result": "PASS",
  "summary": {
-  "files": 25,
+  "files": 24,
   "open_contours": 0,
   "duplicates": 0,
   "shortest_segment_mm": 0.081
@@ -33,18 +33,6 @@
     "OUTER"
    ],
    "shortest_segment": 0.624
-  },
-  {
-   "file": "HSP-01_rev_B",
-   "units": 4,
-   "open_contours": 0,
-   "duplicate_circles": 0,
-   "layers": [
-    "INFO",
-    "INNER",
-    "OUTER"
-   ],
-   "shortest_segment": 1.026
   },
   {
    "file": "MEC-004_rev_L_adapter_plate",
@@ -266,12 +254,12 @@
    "shortest_segment": null
   },
   {
-   "file": "QB-01_rev_B",
+   "file": "QB-01_rev_C",
    "units": 4,
    "open_contours": 0,
    "duplicate_circles": 0,
    "layers": [
-    "BEND_UP",
+    "BEND_DOWN",
     "INFO",
     "INNER",
     "OUTER"
@@ -320,7 +308,7 @@
    "shortest_segment": 1.35
   },
   {
-   "file": "ZB-01_rev_K",
+   "file": "ZB-01_rev_L",
    "units": 4,
    "open_contours": 0,
    "duplicate_circles": 0,

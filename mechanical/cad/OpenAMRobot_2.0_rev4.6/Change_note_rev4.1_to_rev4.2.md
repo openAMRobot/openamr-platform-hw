@@ -1,10 +1,10 @@
 # Change note: package rev 4.1 (16 Dec 2026) to package rev 4.2 (16 Dec 2026)
 
 Model: rev24. Sheet metal RFQ: issue 6 (replaces issue 5, which was not sent).
-This note covers the documents and their generators. The model changes (new revisions, holes, reliefs, rear tower bodies) are listed by the model owner in rev24/REV_TABLE_rev4.2.md and in the model part of this note. Every document below reads the model at run time: revision letters, hole counts and countersinks on the drawings follow the model run of rev 4.2.
+This note covers the documents and their generators. The model changes (new revisions, holes, reliefs, rear tower bodies) are listed by the model owner in the revision table of the model (project record) and in the model part of this note. Every document below reads the model at run time: revision letters, hole counts and countersinks on the drawings follow the model run of rev 4.2.
 All changes are digital. Nothing was built, printed, bent or powered.
 
-## 1. Sheet metal drawings (doc24/sheet24.py, doc24/dimx.py, new doc24/proc42.py)
+## 1. Sheet metal drawings
 | Change | Reason |
 |---|---|
 | GESIPA heads 7.1 / 8.1 / 10.1 / 12.1 x 0.70 in the rivet nut table, the caveats and every note (rev 4.1 used reviewer values, now replaced) | Fix list D15, decision 1: catalogue values |
@@ -20,7 +20,7 @@ All changes are digital. Nothing was built, printed, bent or powered.
 | Date and issue stamp "package rev 4.2, RFQ issue 6"; status "RELEASE pkg 4.2"; output folder selectable (DOC_OUT) for test runs | Revision |
 | Backups: every changed generator kept as *_rev41.py / *_rev41.sh | Rule of the round |
 
-## 2. Plate drawings (doc24/platedwg23.py)
+## 2. Plate drawings
 | Change | Reason |
 |---|---|
 | Drawings of MEC-004, MEC-019, MEC-022, MEC-003 and PT-01 are now made from the rev24 documentation dump (were the rev23 sheets) | Fix list D16, C14 |
@@ -29,10 +29,10 @@ All changes are digital. Nothing was built, printed, bent or powered.
 | DXF made from the mid-plane section of the STEP (OUTER, INNER, INFO); the table, the DXF and the STEP come from the same body | Class C3 |
 | Merged or cut holes in the model are reported on the drawing as a CHECK note and block the release | Fix list D01 (F1) |
 | Smallest web between holes (countersink rims included) and smallest edge distance printed on the drawing | Class C1 |
-| Aluminium plates accept EN AW-6082-T6 and EN AW-6061-T6 | Promise to the customer team |
+| Aluminium plates accept EN AW-6082-T6 and EN AW-6061-T6 | Promise to the build team |
 | PT-01 rev D assembly hint on the drawing (studs locked by thin nuts) | rt42 section 7 |
 
-## 3. Sheet metal set and RFQ (doc24/sheetset24.py, doc24/rfq24.py, doc24/verify_sheet24.py)
+## 3. Sheet metal set and RFQ
 | Change | Reason |
 |---|---|
 | RFQ issue 6: new folder OpenAMRobot_2.0_RFQ_sheet_metal_rev24_issue6_2026-12-16; change list against issue 5 from the DXF files; revision table of the model owner added when present | Task |
@@ -40,7 +40,7 @@ All changes are digital. Nothing was built, printed, bent or powered.
 | Parts list: new sheet "Process per part" (tooling, shortest flange, special tooling, countersinks with sides, part notes, process texts) | Task 2 |
 | Coating plan page: pre-treatment, thickness, colours (decision 15), masking, hang points, packing | Task 2 |
 
-## 4. BOM (bom24/bom24.py), output OpenAMRobot_2.0_mechanical_BOM_rev4.2.xlsx
+## 4. BOM, output OpenAMRobot_2.0_mechanical_BOM_rev4.2.xlsx
 | Change | Reason |
 |---|---|
 | GESIPA heads 7.1 / 8.1 / 10.1 / 12.1 x 0.70 | D15 |
@@ -54,7 +54,7 @@ All changes are digital. Nothing was built, printed, bent or powered.
 | Cables: C27 now hub to head ZED Mini, upper body only; C49 USB-C at the computer; C40 back face; C42 front port | Decision 10 |
 | USB hub row: hub check of decision 11; fallback Coolgear USBG-4U3MLR2 row | Decision 11 |
 
-## 5. Assembly guide (guide24/steps24.py, guide24/guide24.py), output rev 4.2
+## 5. Assembly guide, output rev 4.2
 | Change | Reason |
 |---|---|
 | 43 steps (was 39). New: breaker block in the front bay (PRELIMINARY placement, fixing to be detailed later); PT-01 rev D studs for F0 on the bench; TW-02 cartridge on the bench (rails R1 and R2, PNOZ s3, K1, K2, fuse holders, overvoltage cut-off, terminals); TW-02 cartridge into the tower; lift boxes split into a bench step (inserts, modules, flashing) and a fitting step | Architecture E, rt42 sections 3 and 7, lb42 section 3 |
@@ -70,7 +70,7 @@ All changes are digital. Nothing was built, printed, bent or powered.
 | Step references by key ({s:key}) so that numbers follow the step list; general pages renumbered | Consistency |
 | Pictures: re-rendered by the coordinator after the final model run (run41.sh) | Ownership |
 
-## 6. Printing guide (pguide24/pguide24.py) and printed part files (doc24/print24.py)
+## 6. Printing guide and printed part files
 | Change | Reason |
 |---|---|
 | Heat-set inserts step by step (check, temperature 230 to 240 C, set, cool, side, torque, rules, mistakes) | Task 3 |
@@ -80,13 +80,13 @@ All changes are digital. Nothing was built, printed, bent or powered.
 | File names: no revision twice, no word cut inside the description (for example UPR-J01-LID_rev_<new rev>_junction_box_lid) | D29 |
 | "Changed" marks against the released package rev 4.1 | Revision |
 
-## 7. Electrical drafts (rel24/pkg42/12_Electrical_drafts)
+## 7. Electrical drafts
 | Change | Reason |
 |---|---|
 | New: Wiring_step_by_step_rev4.2.md (rear tower bench and robot, lift boxes A and B, UPR-J01 with the emergency stop and the hub, front bay and computer ports), cable by cable with route, surface, fixing, connector, crimp or ferrule, cross-section and test; unknowns marked | Task 5 |
 | Rewritten for Architecture E: Wiring_step_by_step_rev4.2.md zone A (rails R1 and R2), zone D (breaker block), checks and unknowns. New Protection_schedule_rev4.2_DRAFT.md replaces the rev24 fuse schedule draft (withdrawn). The other rev24 drafts carry an Architecture E notice at the top and their fuse position names are replaced by the breakers | Architecture E |
 
-## 8. Model (rev24/REV_TABLE_rev4.2.md, rev24/MODEL_FIX_REPORT_rev4.2.md)
+## 8. Model
 One line per changed part is in the revision table of the model owner; the release report lists them again against rev 4.1 and rev 3.0. Architecture E in the model: GX11CAB (superseded by ABB AF26-30-00-11), timer, soft-start resistor, GX terminals, 3RH2 and breaker block 2 removed; rail R1: PNOZ s3, K1, K2; rail R2: terminals, fuse holders, overvoltage cut-off, distribution block; breaker block in the front bay right half. No sheet metal change for Architecture E.
 
 ## 9. Coordinator decisions written into this package

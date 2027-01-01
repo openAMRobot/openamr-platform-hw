@@ -1,7 +1,7 @@
 {
  "result": "PASS",
  "summary": {
-  "parts": 21,
+  "parts": 20,
   "ratio_min": 0.998,
   "ratio_max": 1.0,
   "note": "ratio = DXF net area x thickness / (solid volume + volume of the countersinks), limit 0.6 percent; ratio_unfolded_face = raw value of the drawing run (unfolded skin face x thickness / solid volume; a countersunk hole counts there with its countersink diameter); flat_area = DXF net area minus the flat area expected from the solid (drawing run check, rev 4.4)",
@@ -24,14 +24,14 @@
   "flat_area": {
    "result": "PASS",
    "limit_mm2": 15.0,
-   "parts": 21,
+   "parts": 20,
    "failures": [],
    "known_differences": [],
    "largest_other_mm2": 0.9
   },
   "countersink_sides": {
    "note": "side of every countersink, hole by hole: unfolded face of the viewed side against the DXF, cones of the solid, index entry csk and the csk marks of the coordinate sheet (r7/t05_ext.py)",
-   "parts": 7,
+   "parts": 6,
    "failed": []
   }
  },
@@ -262,12 +262,12 @@
   },
   {
    "pn": "ZB-01",
-   "rev": "K",
+   "rev": "L",
    "ratio": 0.9989,
    "ratio_unfolded_face": 0.9989,
-   "dxf_net_area_mm2": 31642.2,
+   "dxf_net_area_mm2": 31601.3,
    "countersink_volume_mm3": 0.0,
-   "dxf_minus_unfolded_face_mm2": 0.2,
+   "dxf_minus_unfolded_face_mm2": 0.3,
    "blank": [
     179.2,
     261.8
@@ -289,20 +289,6 @@
    "bends": 2
   },
   {
-   "pn": "HSP-01",
-   "rev": "B",
-   "ratio": 1.0,
-   "ratio_unfolded_face": 0.9974,
-   "dxf_net_area_mm2": 9892.1,
-   "countersink_volume_mm3": 175.7,
-   "dxf_minus_unfolded_face_mm2": -0.2,
-   "blank": [
-    158.5,
-    64.0
-   ],
-   "bends": 0
-  },
-  {
    "pn": "XB-01",
    "rev": "D",
    "ratio": 0.9994,
@@ -318,15 +304,15 @@
   },
   {
    "pn": "QB-01",
-   "rev": "B",
+   "rev": "C",
    "ratio": 0.9994,
    "ratio_unfolded_face": 0.9994,
-   "dxf_net_area_mm2": 20217.1,
+   "dxf_net_area_mm2": 20916.5,
    "countersink_volume_mm3": 0.0,
-   "dxf_minus_unfolded_face_mm2": 0.1,
+   "dxf_minus_unfolded_face_mm2": -0.5,
    "blank": [
-    226.0,
-    89.8
+    208.0,
+    123.3
    ],
    "bends": 1
   }
@@ -1275,113 +1261,6 @@
     }
    ],
    "unfolded_face_area_mm2": 9967.0,
-   "other_side_note": null
-  },
-  {
-   "pn": "HSP-01",
-   "result": "PASS",
-   "viewed_side": "B",
-   "failures": [],
-   "counts": {
-    "3.4 / 6.9": {
-     "cones": 8,
-     "on_B": 4,
-     "on_A": 4,
-     "index": {
-      "n": 8,
-      "B": 4,
-      "A": 4
-     }
-    }
-   },
-   "steps_in_holes_not_judged": {},
-   "holes_marked_on_coordinate_sheet": 8,
-   "holes_judged_one_by_one": 8,
-   "rows_on_coordinate_sheet": 8,
-   "other_side_measured": true,
-   "holes": [
-    {
-     "label": "H4",
-     "x": 41.0,
-     "y": 54.0,
-     "dxf": 3.4,
-     "face": 3.4,
-     "face_other": 6.9,
-     "true": "A",
-     "mark": "A"
-    },
-    {
-     "label": "H5",
-     "x": 117.0,
-     "y": 54.0,
-     "dxf": 3.4,
-     "face": 3.4,
-     "face_other": 6.9,
-     "true": "A",
-     "mark": "A"
-    },
-    {
-     "label": "H3",
-     "x": 30.0,
-     "y": 43.0,
-     "dxf": 3.4,
-     "face": 6.9,
-     "face_other": 3.4,
-     "true": "B",
-     "mark": "B"
-    },
-    {
-     "label": "H8",
-     "x": 130.0,
-     "y": 43.0,
-     "dxf": 3.4,
-     "face": 6.9,
-     "face_other": 3.4,
-     "true": "B",
-     "mark": "B"
-    },
-    {
-     "label": "H2",
-     "x": 30.0,
-     "y": 25.0,
-     "dxf": 3.4,
-     "face": 6.9,
-     "face_other": 3.4,
-     "true": "B",
-     "mark": "B"
-    },
-    {
-     "label": "H7",
-     "x": 130.0,
-     "y": 25.0,
-     "dxf": 3.4,
-     "face": 6.9,
-     "face_other": 3.4,
-     "true": "B",
-     "mark": "B"
-    },
-    {
-     "label": "H1",
-     "x": 25.0,
-     "y": 10.0,
-     "dxf": 3.4,
-     "face": 3.4,
-     "face_other": 6.9,
-     "true": "A",
-     "mark": "A"
-    },
-    {
-     "label": "H6",
-     "x": 123.5,
-     "y": 10.0,
-     "dxf": 3.4,
-     "face": 3.4,
-     "face_other": 6.9,
-     "true": "A",
-     "mark": "A"
-    }
-   ],
-   "unfolded_face_area_mm2": 9779.1,
    "other_side_note": null
   },
   {

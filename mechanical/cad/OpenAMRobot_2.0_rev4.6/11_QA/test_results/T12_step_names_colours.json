@@ -4,7 +4,7 @@
  "summary": {
   "A1": {
    "released_file": "MMP_00_00_00_000_full_assembly_rev24_A1.step",
-   "released_sha256": "5017466acae205db00207557fa32a83a71cb4c8dce8a65af70bcd6978cf48799",
+   "released_sha256": "9e8f43bd7932a9e8d67295d08e58dea6b0923ab459e3360e3d2033d7a72c775f",
    "naming_step": "RESULT OK r7/released/MMP_00_00_00_000_full_ass",
    "author_self_test": "RESULT SELF-TEST PASSED",
    "independent_check": {
@@ -29,12 +29,12 @@
    },
    "listing": {
     "file": "01_Full_assembly/STEP_contents_A1.csv",
-    "rows": 21866
+    "rows": 22248
    }
   },
   "B1": {
    "released_file": "MMP_00_00_00_000_full_assembly_rev24_B1.step",
-   "released_sha256": "267e2383145dce2ac5c48ae3e961728fe0997ff9e70bc4027ad0ba3387a03bc3",
+   "released_sha256": "8501d9cbf47faf3d1c495c92786a11ca725c7cbea74b710827b179d2011e6cdc",
    "naming_step": "RESULT OK r7/released/MMP_00_00_00_000_full_ass",
    "author_self_test": "RESULT SELF-TEST PASSED",
    "independent_check": {
@@ -59,7 +59,7 @@
    },
    "listing": {
     "file": "01_Full_assembly/STEP_contents_B1.csv",
-    "rows": 21842
+    "rows": 22250
    }
   }
  },

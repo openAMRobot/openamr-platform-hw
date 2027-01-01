@@ -2,6 +2,14 @@
 
 Date: 28 December 2026. Status: rev 4.6 issue 7, PRELIMINARY. Working documents, not for building or wiring.
 
+> **Not updated for issue 8.** Since the hardware release rev 4.6 issue 8 (30 December 2026) this folder is kept as the
+> record of issue 7. Where it differs from the issue 8 papers in `12_Electrical_drafts`, from the wire list or from the
+> BOM exports in `06_BOM`, those papers hold. Known differences: the USB hub is the EXSYS EX-1274HMV (issue 7: StarTech
+> ST7300USBME); the screw shield of lift box B is the DFRobot DFR0060 (issue 7: DFR0131); breaker -Q20 is the
+> 5SY4110-7 (C10, 10 A) with cable C16 as two single wires of 0.75 mm2; new cables C99 (fuse F0 to breaker -Q17,
+> 25 mm2) and C114 (-X1 to -Q16, 25 mm2, PRELIMINARY); the chassis fan and cable C33 are removed; C27 is the lead from
+> the USB hub to the head camera. See `RELEASE.md` of the release folder.
+
 The safety chain is shown as the sources give it and is decided by the electrical lead. Nothing here was built, wired,
 powered or measured by the design team.
 

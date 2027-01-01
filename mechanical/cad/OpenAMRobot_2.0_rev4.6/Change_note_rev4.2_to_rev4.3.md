@@ -40,4 +40,4 @@ No sheet metal part changed: the 17 sheet metal DXF files are identical to RFQ i
 | BOM: Pololu screws matched correctly; open order wording; cable end names per the breaker block | Procurement review |
 | Assembly guide: notes without withdrawn orders or removed parts; cable list end names per the electrical BOM | Assembly review |
 | Role reviews of rev 4.3 (laser, bending, rivet nuts, coating, printing, assembly, wiring, procurement, product owner) | Release read-through |
-| Change list against rev 3.0 updated to rev 4.3 | Customer team |
+| Change list against rev 3.0 updated to rev 4.3 | Build team |

@@ -1,14 +1,16 @@
 {
  "result": "PASS",
  "summary": {
+  "files_of_parts_on_hold_in_work_packs": [],
+  "files_that_left_the_package_and_are_there": [],
   "entries": 82,
   "missing": [],
   "work_pack_files": {
-   "WP-01_Laser_cutting": 65,
-   "WP-02_Bending": 44,
-   "WP-03_Rivet_nuts": 23,
-   "WP-04_Powder_coating": 24,
-   "WP-05_3D_printing": 150,
+   "WP-01_Laser_cutting": 59,
+   "WP-02_Bending": 40,
+   "WP-03_Rivet_nuts": 21,
+   "WP-04_Powder_coating": 22,
+   "WP-05_3D_printing": 156,
    "WP-06_Mechanical_assembly": 4,
    "WP-07_Electrical_assembly": 5
   },

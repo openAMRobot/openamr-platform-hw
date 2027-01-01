@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461396.260451389
+2461405.5156712965
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461396.260451389
+2461405.5156712965
   9
 $TDUUPDATE
  40
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{E42FD2AA-DAFA-4C8F-82AF-FC49E8A6BC6D}
+{51D952C3-CBA3-411E-9D49-D0FD88D66161}
   9
 $VERSIONGUID
   2
-{793395F4-EBD9-4CA6-B655-EA90300A782D}
+{E76423FF-D12A-43DF-9593-450587CB5E5C}
   9
 $EXTNAMES
 290
@@ -1323,9 +1323,9 @@ ISM
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -1339,9 +1339,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -5305,7 +5305,7 @@ AcDbText
  40
 4.0
   1
-ELB-01 rev R | HC260LA (EN 10268), EN 10204 3.1 certificate required | t=1.2 | qty 1 | view on side A, UP = towards the viewer | K 0.47 R1.5
+ELB-01 rev R | HC260LA (EN 10268), SPFC390 or SPFC440 (JIS G3135), choice among these three grades not critical, EN 10204 3.1 certificate required | t=1.2 | qty 1 | view on side A, UP = towards the viewer | K 0.47 R1.5
  11
 0.0
  21
@@ -6317,7 +6317,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-21T05:15:03.399303+00:00
+1.4.5 @ 2026-12-30T11:22:34.604773+00:00
   0
 DICTIONARYVAR
   5
@@ -6329,7 +6329,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-21T05:15:03.458274+00:00
+1.4.5 @ 2026-12-30T11:22:34.736193+00:00
   0
 ENDSEC
   0

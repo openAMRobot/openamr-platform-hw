@@ -1,7 +1,7 @@
 {
  "result": "PASS",
  "summary": {
-  "files": 49,
+  "files": 51,
   "with_open_edges": [],
   "with_edges_shared_by_four_faces": [
    "ARM-012-1_rev_D_camera_light_housing.stl"
@@ -214,6 +214,30 @@
    "has_3mf": true
   },
   {
+   "file": "LFS-04_rev_A_plug_seat.stl",
+   "size": [
+    97.5,
+    78.0,
+    38.0
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
+   "file": "LFS-05_rev_A_lead_bar.stl",
+   "size": [
+    96.0,
+    38.0,
+    6.5
+   ],
+   "open_edges": 0,
+   "edges_shared_by_more_than_two_faces": 0,
+   "fits_244": true,
+   "has_3mf": true
+  },
+  {
    "file": "LS-01_rev_D_lane_yoke_x-120.stl",
    "size": [
     14.0,
@@ -310,9 +334,9 @@
    "has_3mf": true
   },
   {
-   "file": "MEC-024-B_rev_S_lift_box_body.stl",
+   "file": "MEC-024-B_rev_T_lift_box_body.stl",
    "size": [
-    117.0,
+    120.0,
     175.0,
     50.0
    ],
@@ -322,11 +346,11 @@
    "has_3mf": true
   },
   {
-   "file": "MEC-024-C_rev_A_shield_retainer.stl",
+   "file": "MEC-024-C_rev_B_shield_retainer.stl",
    "size": [
-    53.6,
+    63.8,
     106.0,
-    5.9
+    18.5
    ],
    "open_edges": 0,
    "edges_shared_by_more_than_two_faces": 0,
@@ -514,10 +538,10 @@
    "has_3mf": true
   },
   {
-   "file": "UPR-J01-LID-R_rev_A_lift-top_enclosure_rear_lid.stl",
+   "file": "UPR-J01-LID-R_rev_B_lift-top_enclosure_rear_lid.stl",
    "size": [
     157.0,
-    116.0,
+    161.0,
     5.0
    ],
    "open_edges": 0,
@@ -526,10 +550,10 @@
    "has_3mf": true
   },
   {
-   "file": "UPR-J01-R_rev_A_lift-top_enclosure_rear_module.stl",
+   "file": "UPR-J01-R_rev_B_lift-top_enclosure_rear_module.stl",
    "size": [
     177.7,
-    116.0,
+    161.0,
     75.0
    ],
    "open_edges": 0,

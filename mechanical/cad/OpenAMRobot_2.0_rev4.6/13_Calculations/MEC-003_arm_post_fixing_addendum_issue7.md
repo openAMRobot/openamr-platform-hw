@@ -46,11 +46,11 @@ Bounds of the friction where no maker value would be used: 0.08 and 0.16.
 
 At friction 0.16 the joint would need 19.4 Nm (forward) and 23.3 Nm (diagonal) to stay closed, while the strength rows allow at most 17.6 Nm (forward) and 17.1 Nm (diagonal) at friction 0.08. No single torque covers both bounds at 180 Nm.
 
-## 2. Fallback, only if the owner of the design chooses the bounds
+## 2. Fallback with the bounds (record of issue 7, not applied)
 
 Usage limit at 17 Nm in place of 180 Nm: 134.6 Nm for a load fore-aft plus sideways (89.7 Nm static), 95.2 Nm for a load about a diagonal (63.4 Nm static); this is 0.75 of 180 Nm for the first case. In the gripper at 0.8 m reach this is 3.0 kg (fore-aft) and 1.3 kg (diagonal) per gripper (computed 3.072 kg and 1.397 kg, rounded down). Strength rows at the limit (needed 1.5): thread 2.67, screw 1.90, head 1.68, plate 1.58 (6061-T6) and 1.67 (6082-T6). A torque of 17.80 Nm would give the best limit of 149.7 Nm; 18 Nm gives 121.0 Nm. The fallback would change the note on drawing MEC-003. It is not applied.
 
-Question to the owner of the design: accept the maker value 0.10 (verdict of section 0), or choose the bounds with the usage limit of this section.
+Decision of the owner of the design, 29 December 2026: the maker gives the friction value of LOXEAL 55-03 (about 0.10), so the bounds of section 1 do not apply. The result of section 0 stands: 17 Nm and no usage limit. The first-assembly check X16 stays. The figures of this section are kept as a record only.
 
 ## 3. Joint of the top plate MEC-004 to the lift, six screws
 
@@ -116,6 +116,8 @@ The paper Check_at_rated_load_and_support_conditions_of_the_wheel_mounts.md adds
 
 The limits of issue 7 are 8.2 kg (A1), 6.2 kg (B1) and 4.6 kg (B1 with the Thor option kit). The rule of the mass budget alone would give 4.7 kg with the kit; the limit is set one step lower, because the dust cover of the charge inlet is not in the budget and would leave no room in the less favourable case. The limits are figures of the mass budget, of which 47.98 kg (A1) and 48.98 kg (B1) are assumed rows, and they are set again when the first complete robot of a configuration is weighed (register entry OP-334). The limit with the kit is confirmed only by weighing with the kit fitted, before it is used. The mass rows of configurations A1 and B1 were compared with the assembled model of issue 7: the changed parts agree within 0.0002 kg, no changed part is missing in the table, and the limits stand. The kit bracket ABB-01 is not in that model because the kit is on hold; its mass is the volume of the single part. The room in B1 is small: 0.039 kg more mass lowers the limit of B1 to 6.1 kg, 0.125 kg more lowers the limit with the kit to 4.5 kg. These rooms are those of the rows in the table; with the masses read from the assembled model they are 0.039 kg and 0.124 kg.
 
+State of package rev 4.6 issue 8 (30 December 2026): the masses and limits of this section are those of issue 7. With the mass changes of issue 8 the limits are 8.2 kg (A1), 5.8 kg (B1) and 4.3 kg (B1 with the Thor option kit); the limit of B1 stands in Check_at_rated_load_and_support_conditions_of_the_wheel_mounts.md, section 3. The limits of issue 8 are the ones to use.
+
 Four items have no mass on record: the CAN boards, the cable C40, the longer antenna cables of the kit, and the dust cover of the charge inlet with its warning label. They can use up the room of 0.039 kg (B1) and of 0.125 kg (B1 with the kit). No mass is counted for them in the table. Whether the cover and the label belong to the electrical allowance of 4.0 kg is to be confirmed by the electrical lead. With an assumed 0.0086 kg for the cover the room is 0.030 kg (B1) and 0.116 kg (B1 with the kit). **6.2 kg and 4.6 kg are therefore to be confirmed by weighing the built robot.** With less favourable assumptions for the small parts and screws that are counted, the room falls to 0.023 kg and 0.109 kg, and with the assumed cover as well to 0.015 kg and 0.100 kg; the two limits still hold in that case.
 
 Static tipping margins of B1 at the limits (method, poses and support rectangle of issue 6):
@@ -130,9 +132,9 @@ The smallest tipping angle is 22.0 degrees in issue 6 and 22.1 degrees in issue 
 
 ## 5. Rating of the motor wheel pair
 
-The 120 kg per pair used for the limits is the statement of the owner of the design of 24 Dec 2026 (addendum 1 to package rev 4.6 issue 4). It names a maker drawing of 24 Nov 2026 that is not on record and was not seen by the design team. The maker drawing on record, ZLLG80ASM250-L-B2_V1.01_double_shaft (V1.00, dated 9 Oct 2026), prints "Maximum Load (KG/2sets)" 100 and does not say static or in motion. This addendum prints 120 kg as the owner's statement and not as a maker value.
+The motor wheel pair is rated 120 kg per pair, confirmed in writing by the maker ZLTECH on 24 November 2026 (e-mail of a sales engineer to the owner of the design). The maker drawing V1.00 of 9 October 2026 prints another value, which the maker names an error. The payload limits are computed with 120 kg per pair and with the castors counted as carrying nothing.
 
-With 100 kg per pair and the castors counted as carrying nothing, all three payload limits would be 0 kg: the robot without payload is above 100 kg by 11.41 kg (A1), 13.76 kg (B1) and 15.27 kg (B1 with the kit). Which value holds is open with the owner of the design and the maker (register entry OP-217). The hold point of guide step 35 stays: no weight is added before the maker document for the pair rating is on record.
+State of 30 December 2026: the text of issue 7 on a lower rating is left out, because the maker has answered the question. The hold point of guide step 35 stays, word for word: no weight is added before the answer of the electrical lead on the rating of the hub motor pair is on record.
 
 ## 6. Screw seats on the printed control cartridge ELP-R rev 10
 

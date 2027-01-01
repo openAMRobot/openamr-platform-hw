@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-29T01:36:20.891145</dc:date>
+    <dc:date>2026-12-31T03:53:11.953445</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -35,504 +35,554 @@ L 1176.377953 827.716535
 L 1176.377953 14.173228 
 L 14.173228 14.173228 
 L 14.173228 827.716535 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
-    <path d="M 120.472441 45.354331 
-L 169.945613 45.354331 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #303030; stroke-width: 2.1"/>
-    <path d="M 120.472441 45.354331 
-L 169.945613 45.354331 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #d91414; stroke-width: 1.2"/>
+    <path d="M 70.866142 45.354331 
+L 158.297306 45.354331 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #303030; stroke-width: 2.1"/>
+    <path d="M 70.866142 45.354331 
+L 158.297306 45.354331 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #d91414; stroke-width: 1.2"/>
    </g>
    <g id="line2d_3">
-    <path d="M 266.323566 45.354331 
-L 381.769299 45.354331 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #303030; stroke-width: 2.1"/>
-    <path d="M 266.323566 45.354331 
-L 381.769299 45.354331 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #d91414; stroke-width: 1.2"/>
+    <path d="M 304.281558 45.354331 
+L 423.855261 45.354331 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #303030; stroke-width: 2.1"/>
+    <path d="M 304.281558 45.354331 
+L 423.855261 45.354331 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #d91414; stroke-width: 1.2"/>
    </g>
    <g id="line2d_4">
     <path d="M 70.866142 87.874016 
 L 559.546658 87.874016 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #303030; stroke-width: 2.1"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #303030; stroke-width: 2.1"/>
     <path d="M 70.866142 87.874016 
 L 559.546658 87.874016 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #d91414; stroke-width: 1.2"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #d91414; stroke-width: 1.2"/>
    </g>
    <g id="line2d_5">
     <path d="M 674.645669 31.748031 
 L 1162.204724 31.748031 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_6">
     <path d="M 674.645669 39.543307 
 L 1162.204724 39.543307 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
    </g>
    <g id="line2d_7">
     <path d="M 674.645669 47.338583 
 L 1162.204724 47.338583 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_8">
     <path d="M 674.645669 55.133858 
 L 1162.204724 55.133858 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_9">
-    <path d="M 674.645669 62.929134 
-L 1162.204724 62.929134 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
+    <path d="M 674.645669 67.03937 
+L 1162.204724 67.03937 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_10">
-    <path d="M 674.645669 70.724409 
-L 1162.204724 70.724409 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
+    <path d="M 674.645669 74.834646 
+L 1162.204724 74.834646 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
    </g>
    <g id="line2d_11">
     <path d="M 674.645669 82.629921 
 L 1162.204724 82.629921 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_12">
     <path d="M 674.645669 90.425197 
 L 1162.204724 90.425197 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_13">
     <path d="M 674.645669 98.220472 
 L 1162.204724 98.220472 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_14">
     <path d="M 674.645669 106.015748 
 L 1162.204724 106.015748 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_15">
-    <path d="M 674.645669 113.811024 
-L 1162.204724 113.811024 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
+    <path d="M 674.645669 117.92126 
+L 1162.204724 117.92126 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_16">
     <path d="M 674.645669 125.716535 
 L 1162.204724 125.716535 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
    </g>
    <g id="line2d_17">
     <path d="M 674.645669 133.511811 
 L 1162.204724 133.511811 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_18">
     <path d="M 674.645669 141.307087 
 L 1162.204724 141.307087 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_19">
     <path d="M 674.645669 149.102362 
 L 1162.204724 149.102362 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_20">
-    <path d="M 674.645669 166.677165 
-L 697.322835 166.677165 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #303030; stroke-width: 2.8; stroke-linecap: square"/>
-    <path d="M 674.645669 166.677165 
-L 697.322835 166.677165 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #d91414; stroke-width: 1.9; stroke-linecap: square"/>
+    <path d="M 674.645669 161.007874 
+L 1162.204724 161.007874 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_21">
-    <path d="M 674.645669 174.897638 
-L 697.322835 174.897638 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #303030; stroke-width: 2.8; stroke-linecap: square"/>
-    <path d="M 674.645669 174.897638 
-L 697.322835 174.897638 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #0f0f0f; stroke-width: 1.9; stroke-linecap: square"/>
+    <path d="M 674.645669 168.80315 
+L 1162.204724 168.80315 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
    </g>
    <g id="line2d_22">
-    <path d="M 674.645669 183.11811 
-L 697.322835 183.11811 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #303030; stroke-width: 2.8; stroke-linecap: square"/>
-    <path d="M 674.645669 183.11811 
-L 697.322835 183.11811 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #ff8c00; stroke-width: 1.9; stroke-linecap: square"/>
+    <path d="M 674.645669 176.598425 
+L 1162.204724 176.598425 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_23">
-    <path d="M 674.645669 191.338583 
-L 697.322835 191.338583 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #303030; stroke-width: 2.8; stroke-linecap: square"/>
-    <path d="M 674.645669 191.338583 
-L 697.322835 191.338583 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #f2d91a; stroke-width: 1.9; stroke-linecap: square"/>
+    <path d="M 674.645669 184.393701 
+L 1162.204724 184.393701 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #b0b0b0; stroke-width: 0.25; stroke-linecap: square"/>
    </g>
    <g id="line2d_24">
-    <path d="M 674.645669 199.559055 
-L 697.322835 199.559055 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #303030; stroke-width: 2.8; stroke-linecap: square"/>
-    <path d="M 674.645669 199.559055 
-L 697.322835 199.559055 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #1a59d9; stroke-width: 1.9; stroke-linecap: square"/>
+    <path d="M 674.645669 201.968504 
+L 697.322835 201.968504 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #303030; stroke-width: 2.8; stroke-linecap: square"/>
+    <path d="M 674.645669 201.968504 
+L 697.322835 201.968504 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #d91414; stroke-width: 1.9; stroke-linecap: square"/>
    </g>
    <g id="line2d_25">
-    <path d="M 674.645669 207.779528 
-L 697.322835 207.779528 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #303030; stroke-width: 2.8; stroke-linecap: square"/>
-    <path d="M 674.645669 207.779528 
-L 697.322835 207.779528 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #808085; stroke-width: 1.9; stroke-linecap: square"/>
+    <path d="M 674.645669 210.188976 
+L 697.322835 210.188976 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #303030; stroke-width: 2.8; stroke-linecap: square"/>
+    <path d="M 674.645669 210.188976 
+L 697.322835 210.188976 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #0f0f0f; stroke-width: 1.9; stroke-linecap: square"/>
    </g>
    <g id="line2d_26">
+    <path d="M 674.645669 218.409449 
+L 697.322835 218.409449 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #303030; stroke-width: 2.8; stroke-linecap: square"/>
+    <path d="M 674.645669 218.409449 
+L 697.322835 218.409449 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #ff8c00; stroke-width: 1.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 674.645669 226.629921 
+L 697.322835 226.629921 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #303030; stroke-width: 2.8; stroke-linecap: square"/>
+    <path d="M 674.645669 226.629921 
+L 697.322835 226.629921 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #f2d91a; stroke-width: 1.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 674.645669 234.850394 
+L 697.322835 234.850394 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #303030; stroke-width: 2.8; stroke-linecap: square"/>
+    <path d="M 674.645669 234.850394 
+L 697.322835 234.850394 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #1a59d9; stroke-width: 1.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 674.645669 243.070866 
+L 697.322835 243.070866 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #303030; stroke-width: 2.8; stroke-linecap: square"/>
+    <path d="M 674.645669 243.070866 
+L 697.322835 243.070866 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #808085; stroke-width: 1.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_30">
     <path d="M 28.346457 813.543307 
 L 1162.204724 813.543307 
 L 1162.204724 751.181102 
 L 28.346457 751.181102 
 L 28.346457 813.543307 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
-   <g id="line2d_27">
+   <g id="line2d_31">
     <path d="M 428.598425 813.543307 
 L 428.598425 751.181102 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
    </g>
-   <g id="line2d_28">
+   <g id="line2d_32">
     <path d="M 833.385827 813.543307 
 L 833.385827 751.181102 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.4; stroke-linecap: square"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 5.102362px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="26.2705" transform="rotate(-0 674.645669 26.2705)">Ends (numbers in the circles). The label is the same at both ends of a cable.</text>
+    <text style="font-weight: 700; font-size: 5.102362px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="26.2705" transform="rotate(-0 674.645669 26.2705)">DO NOT CUT FROM THIS SHEET. Cables with a warning on the cut length (words of the wire list, all lengths PRELIMINARY).</text>
    </g>
    <g id="text_2">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="36.93427" transform="rotate(-0 676.346457 36.93427)">No</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="36.934464" transform="rotate(-0 676.346457 36.934464)">Cable</text>
    </g>
    <g id="text_3">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="693.75928" y="36.934464" transform="rotate(-0 693.75928 36.934464)">Cable</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="704.206974" y="36.934464" transform="rotate(-0 704.206974 36.934464)">Cut length, mm</text>
    </g>
    <g id="text_4">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="721.619798" y="36.934464" transform="rotate(-0 721.619798 36.934464)">End</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="780.823397" y="36.934464" transform="rotate(-0 780.823397 36.934464)">What to do</text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="745.99775" y="36.934464" transform="rotate(-0 745.99775 36.934464)">Device</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="44.729546" transform="rotate(-0 676.346457 44.729546)">C05</text>
    </g>
    <g id="text_6">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="885.300337" y="36.93427" transform="rotate(-0 885.300337 36.93427)">Connector</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="704.206974" y="44.729546" transform="rotate(-0 704.206974 44.729546)">420</text>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="989.777278" y="36.934464" transform="rotate(-0 989.777278 36.934464)">Label text</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="780.823397" y="44.72974" transform="rotate(-0 780.823397 44.72974)">almost no spare length in the model: measure on robot 1 before cutting</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="44.729546" transform="rotate(-0 676.346457 44.729546)">1</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="52.524822" transform="rotate(-0 676.346457 52.524822)">C06</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="693.75928" y="44.729546" transform="rotate(-0 693.75928 44.729546)">C06</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="704.206974" y="52.524822" transform="rotate(-0 704.206974 52.524822)">220</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="721.619798" y="44.729546" transform="rotate(-0 721.619798 44.729546)">to</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="780.823397" y="52.525015" transform="rotate(-0 780.823397 52.525015)">almost no spare length in the model: measure on robot 1 before cutting</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="745.99775" y="44.729546" transform="rotate(-0 745.99775 44.729546)">-U1 ZLAC8015D</text>
+    <text style="font-weight: 700; font-size: 5.102362px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="61.561838" transform="rotate(-0 674.645669 61.561838)">Ends (numbers in the circles). The label is the same at both ends of a cable.</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="885.300337" y="44.729546" transform="rotate(-0 885.300337 44.729546)">DC+ / GND</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="72.225609" transform="rotate(-0 676.346457 72.225609)">No</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="989.777278" y="44.72974" transform="rotate(-0 989.777278 44.72974)">C06 (end names to confirm by the electrical lead)</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="693.75928" y="72.225803" transform="rotate(-0 693.75928 72.225803)">Cable</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="52.524822" transform="rotate(-0 676.346457 52.524822)">2</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="721.619798" y="72.225803" transform="rotate(-0 721.619798 72.225803)">End</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="693.75928" y="52.524822" transform="rotate(-0 693.75928 52.524822)">C05</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="745.99775" y="72.225803" transform="rotate(-0 745.99775 72.225803)">Device</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="721.619798" y="52.525015" transform="rotate(-0 721.619798 52.525015)">from</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="885.300337" y="72.225609" transform="rotate(-0 885.300337 72.225609)">Connector</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="745.99775" y="52.524822" transform="rotate(-0 745.99775 52.524822)">-Q16</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="989.777278" y="72.225803" transform="rotate(-0 989.777278 72.225803)">Label text</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="885.300337" y="52.525015" transform="rotate(-0 885.300337 52.525015)">load side</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="80.020885" transform="rotate(-0 676.346457 80.020885)">1</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="989.777278" y="52.524822" transform="rotate(-0 989.777278 52.524822)">C05 -Q16 &gt; -K1</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="693.75928" y="80.020885" transform="rotate(-0 693.75928 80.020885)">C05</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="60.320097" transform="rotate(-0 676.346457 60.320097)">3</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="721.619798" y="80.021078" transform="rotate(-0 721.619798 80.021078)">from</text>
    </g>
    <g id="text_21">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="693.75928" y="60.320097" transform="rotate(-0 693.75928 60.320097)">C05</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="745.99775" y="80.020885" transform="rotate(-0 745.99775 80.020885)">-Q16</text>
    </g>
    <g id="text_22">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="721.619798" y="60.320097" transform="rotate(-0 721.619798 60.320097)">to</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="885.300337" y="80.021078" transform="rotate(-0 885.300337 80.021078)">load side</text>
    </g>
    <g id="text_23">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="745.99775" y="60.320097" transform="rotate(-0 745.99775 60.320097)">-K1</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="989.777278" y="80.020885" transform="rotate(-0 989.777278 80.020885)">C05 -Q16 &gt; -K1</text>
    </g>
    <g id="text_24">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="885.300337" y="60.320291" transform="rotate(-0 885.300337 60.320291)">main pole</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="87.81616" transform="rotate(-0 676.346457 87.81616)">2</text>
    </g>
    <g id="text_25">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="989.777278" y="60.320097" transform="rotate(-0 989.777278 60.320097)">C05 -Q16 &gt; -K1</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="693.75928" y="87.81616" transform="rotate(-0 693.75928 87.81616)">C06</text>
    </g>
    <g id="text_26">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="68.115373" transform="rotate(-0 676.346457 68.115373)">4</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="721.619798" y="87.81616" transform="rotate(-0 721.619798 87.81616)">to</text>
    </g>
    <g id="text_27">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="693.75928" y="68.115373" transform="rotate(-0 693.75928 68.115373)">C06</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="745.99775" y="87.81616" transform="rotate(-0 745.99775 87.81616)">-U1 ZLAC8015D</text>
    </g>
    <g id="text_28">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="721.619798" y="68.115567" transform="rotate(-0 721.619798 68.115567)">from</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="885.300337" y="87.81616" transform="rotate(-0 885.300337 87.81616)">DC+ / GND</text>
    </g>
    <g id="text_29">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="745.99775" y="68.115373" transform="rotate(-0 745.99775 68.115373)">-K2</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="989.777278" y="87.816354" transform="rotate(-0 989.777278 87.816354)">C06 (end names to confirm by the electrical lead)</text>
    </g>
    <g id="text_30">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="885.300337" y="68.115567" transform="rotate(-0 885.300337 68.115567)">main pole</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="95.611436" transform="rotate(-0 676.346457 95.611436)">3</text>
    </g>
    <g id="text_31">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="989.777278" y="68.115567" transform="rotate(-0 989.777278 68.115567)">C06 (end names to confirm by the electrical lead)</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="693.75928" y="95.611436" transform="rotate(-0 693.75928 95.611436)">C05</text>
    </g>
    <g id="text_32">
-    <text style="font-weight: 700; font-size: 5.102362px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="77.152389" transform="rotate(-0 674.645669 77.152389)">Segments (s = body number of the model). Length in mm; d = bundle diameter or section.</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="721.619798" y="95.611436" transform="rotate(-0 721.619798 95.611436)">to</text>
    </g>
    <g id="text_33">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="87.81616" transform="rotate(-0 676.346457 87.81616)">Seg</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="745.99775" y="95.611436" transform="rotate(-0 745.99775 95.611436)">-K1</text>
    </g>
    <g id="text_34">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="707.689539" y="87.816354" transform="rotate(-0 707.689539 87.816354)">Length</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="885.300337" y="95.61163" transform="rotate(-0 885.300337 95.61163)">main pole</text>
    </g>
    <g id="text_35">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="756.445444" y="87.816354" transform="rotate(-0 756.445444 87.816354)">d</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="989.777278" y="95.611436" transform="rotate(-0 989.777278 95.611436)">C05 -Q16 &gt; -K1</text>
    </g>
    <g id="text_36">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="826.096738" y="87.816354" transform="rotate(-0 826.096738 87.816354)">Cables</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="103.406711" transform="rotate(-0 676.346457 103.406711)">4</text>
    </g>
    <g id="text_37">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="95.611436" transform="rotate(-0 676.346457 95.611436)">s12</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="693.75928" y="103.406711" transform="rotate(-0 693.75928 103.406711)">C06</text>
    </g>
    <g id="text_38">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="707.689539" y="95.611436" transform="rotate(-0 707.689539 95.611436)">17</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="721.619798" y="103.406905" transform="rotate(-0 721.619798 103.406905)">from</text>
    </g>
    <g id="text_39">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="756.445444" y="95.611436" transform="rotate(-0 756.445444 95.611436)">5.1</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="745.99775" y="103.406711" transform="rotate(-0 745.99775 103.406711)">-K2</text>
    </g>
    <g id="text_40">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="826.096738" y="95.611436" transform="rotate(-0 826.096738 95.611436)">C05</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="885.300337" y="103.406905" transform="rotate(-0 885.300337 103.406905)">main pole</text>
    </g>
    <g id="text_41">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="103.406711" transform="rotate(-0 676.346457 103.406711)">s27</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="989.777278" y="103.406905" transform="rotate(-0 989.777278 103.406905)">C06 (end names to confirm by the electrical lead)</text>
    </g>
    <g id="text_42">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="707.689539" y="103.406711" transform="rotate(-0 707.689539 103.406711)">41</text>
+    <text style="font-weight: 700; font-size: 5.102362px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="112.443728" transform="rotate(-0 674.645669 112.443728)">Segments (s = body number of the model). Length in mm; d = bundle diameter or section.</text>
    </g>
    <g id="text_43">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="756.445444" y="103.406711" transform="rotate(-0 756.445444 103.406711)">5.1</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="123.107499" transform="rotate(-0 676.346457 123.107499)">Seg</text>
    </g>
    <g id="text_44">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="826.096738" y="103.406711" transform="rotate(-0 826.096738 103.406711)">C05</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="707.689539" y="123.107693" transform="rotate(-0 707.689539 123.107693)">Length</text>
    </g>
    <g id="text_45">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="111.201987" transform="rotate(-0 676.346457 111.201987)">s28</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="756.445444" y="123.107693" transform="rotate(-0 756.445444 123.107693)">d</text>
    </g>
    <g id="text_46">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="707.689539" y="111.201987" transform="rotate(-0 707.689539 111.201987)">172</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="826.096738" y="123.107693" transform="rotate(-0 826.096738 123.107693)">Cables</text>
    </g>
    <g id="text_47">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="756.445444" y="111.201987" transform="rotate(-0 756.445444 111.201987)">10.2</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="130.902774" transform="rotate(-0 676.346457 130.902774)">s7</text>
    </g>
    <g id="text_48">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="826.096738" y="111.201987" transform="rotate(-0 826.096738 111.201987)">C06</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="707.689539" y="130.902774" transform="rotate(-0 707.689539 130.902774)">31</text>
    </g>
    <g id="text_49">
-    <text style="font-weight: 700; font-size: 5.102362px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="120.239003" transform="rotate(-0 674.645669 120.239003)">Tie stations (tick across the segment). Red number: fixing type open.</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="756.445444" y="130.902774" transform="rotate(-0 756.445444 130.902774)">5.1</text>
    </g>
    <g id="text_50">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="130.902968" transform="rotate(-0 676.346457 130.902968)">Tie</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="826.096738" y="130.902774" transform="rotate(-0 826.096738 130.902774)">C05</text>
    </g>
    <g id="text_51">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="711.172103" y="130.902968" transform="rotate(-0 711.172103 130.902968)">Kind</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="138.69805" transform="rotate(-0 676.346457 138.69805)">s17</text>
    </g>
    <g id="text_52">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="867.887514" y="130.902774" transform="rotate(-0 867.887514 130.902774)">Part</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="707.689539" y="138.69805" transform="rotate(-0 707.689539 138.69805)">42</text>
    </g>
    <g id="text_53">
-    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="1059.428571" y="130.902774" transform="rotate(-0 1059.428571 130.902774)">Status</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="756.445444" y="138.69805" transform="rotate(-0 756.445444 138.69805)">5.1</text>
    </g>
    <g id="text_54">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="138.69805" transform="rotate(-0 676.346457 138.69805)">RD-1</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="826.096738" y="138.69805" transform="rotate(-0 826.096738 138.69805)">C05</text>
    </g>
    <g id="text_55">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="711.172103" y="138.698244" transform="rotate(-0 711.172103 138.698244)">duct</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="146.493326" transform="rotate(-0 676.346457 146.493326)">s18</text>
    </g>
    <g id="text_56">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="867.887514" y="138.69805" transform="rotate(-0 867.887514 138.69805)">-</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="707.689539" y="146.493326" transform="rotate(-0 707.689539 146.493326)">172</text>
    </g>
    <g id="text_57">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="1059.428571" y="138.698244" transform="rotate(-0 1059.428571 138.698244)">defined</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="756.445444" y="146.493326" transform="rotate(-0 756.445444 146.493326)">10.2</text>
    </g>
    <g id="text_58">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="146.493326" transform="rotate(-0 676.346457 146.493326)">RD-2</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="826.096738" y="146.493326" transform="rotate(-0 826.096738 146.493326)">C06</text>
    </g>
    <g id="text_59">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="711.172103" y="146.493519" transform="rotate(-0 711.172103 146.493519)">duct</text>
+    <text style="font-weight: 700; font-size: 5.102362px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="155.530342" transform="rotate(-0 674.645669 155.530342)">Tie stations (tick across the segment). Red number: fixing type open.</text>
    </g>
    <g id="text_60">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="867.887514" y="146.493326" transform="rotate(-0 867.887514 146.493326)">-</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="166.194307" transform="rotate(-0 676.346457 166.194307)">Tie</text>
    </g>
    <g id="text_61">
-    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="1059.428571" y="146.493519" transform="rotate(-0 1059.428571 146.493519)">defined</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="711.172103" y="166.194307" transform="rotate(-0 711.172103 166.194307)">Kind</text>
    </g>
    <g id="text_62">
-    <text style="font-weight: 700; font-size: 5.102362px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="158.931917" transform="rotate(-0 674.645669 158.931917)">Symbols</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="867.887514" y="166.194113" transform="rotate(-0 867.887514 166.194113)">Part</text>
    </g>
    <g id="text_63">
-    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="702.992126" y="167.929138" transform="rotate(-0 702.992126 167.929138)">power positive (a bundle takes the colour of its highest class)</text>
+    <text style="font-weight: 700; font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="1059.428571" y="166.194113" transform="rotate(-0 1059.428571 166.194113)">Status</text>
    </g>
    <g id="text_64">
-    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="702.992126" y="176.14961" transform="rotate(-0 702.992126 176.14961)">power negative</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="173.989389" transform="rotate(-0 676.346457 173.989389)">RD-1</text>
    </g>
    <g id="text_65">
-    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="702.992126" y="184.370082" transform="rotate(-0 702.992126 184.370082)">safety circuit</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="711.172103" y="173.989582" transform="rotate(-0 711.172103 173.989582)">duct</text>
    </g>
    <g id="text_66">
-    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="702.992126" y="192.590367" transform="rotate(-0 702.992126 192.590367)">CAN</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="867.887514" y="173.989389" transform="rotate(-0 867.887514 173.989389)">-</text>
    </g>
    <g id="text_67">
-    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="702.992126" y="200.810839" transform="rotate(-0 702.992126 200.810839)">USB</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="1059.428571" y="173.989582" transform="rotate(-0 1059.428571 173.989582)">defined</text>
    </g>
    <g id="text_68">
-    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="702.992126" y="209.0315" transform="rotate(-0 702.992126 209.0315)">signal</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="676.346457" y="181.784664" transform="rotate(-0 676.346457 181.784664)">RD-2</text>
    </g>
    <g id="text_69">
-    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="217.178327" transform="rotate(-0 674.645669 217.178327)">Filled dot: breakout. Open dot: joint of two segments without a breakout. Grey box: connector.</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="711.172103" y="181.784858" transform="rotate(-0 711.172103 181.784858)">duct</text>
    </g>
    <g id="text_70">
-    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="224.83187" transform="rotate(-0 674.645669 224.83187)">Bold number: segment length in mm (centreline of the model). Underlined: not drawn to scale.</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="867.887514" y="181.784664" transform="rotate(-0 867.887514 181.784664)">-</text>
    </g>
    <g id="text_71">
-    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="232.485413" transform="rotate(-0 674.645669 232.485413)">Two numbers a-b: the cables of the segment have different lengths, shortest and longest. X: the same breakout drawn twice.</text>
+    <text style="font-size: 4.96063px; font-family: 'DejaVu Sans'; text-anchor: start" x="1059.428571" y="181.784858" transform="rotate(-0 1059.428571 181.784858)">defined</text>
    </g>
    <g id="text_72">
-    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="240.138957" transform="rotate(-0 674.645669 240.138957)">Small circle beside a segment: service loop with its length in mm, included in the segment length.</text>
+    <text style="font-weight: 700; font-size: 5.102362px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="194.223255" transform="rotate(-0 674.645669 194.223255)">Symbols</text>
    </g>
    <g id="text_73">
-    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="247.7925" transform="rotate(-0 674.645669 247.7925)">Blue double tick: end of the energy chain. Arrow: the cables continue in the harness named. Thin grey line: leader from a mark to its text.</text>
+    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="702.992126" y="203.220476" transform="rotate(-0 702.992126 203.220476)">power positive (a bundle takes the colour of its highest class)</text>
    </g>
    <g id="text_74">
-    <text style="font-weight: 700; font-size: 10.204724px; font-family: 'DejaVu Sans'; text-anchor: start" x="34.015748" y="763.470133" transform="rotate(-0 34.015748 763.470133)">Formboard H6: drive and brake</text>
+    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="702.992126" y="211.440949" transform="rotate(-0 702.992126 211.440949)">power negative</text>
    </g>
    <g id="text_75">
-    <text style="font-size: 7.370079px; font-family: 'DejaVu Sans'; text-anchor: start" x="34.015748" y="775.20612" transform="rotate(-0 34.015748 775.20612)">OpenAMRobot 2.0, package rev 4.6, configuration B1</text>
+    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="702.992126" y="219.661421" transform="rotate(-0 702.992126 219.661421)">safety circuit</text>
    </g>
    <g id="text_76">
-    <text style="font-weight: 700; font-size: 6.80315px; font-family: 'DejaVu Sans'; text-anchor: start" x="34.015748" y="785.830482" transform="rotate(-0 34.015748 785.830482)">PRELIMINARY: harness of package rev 4.6. Not released for cutting or building.</text>
+    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="702.992126" y="227.881705" transform="rotate(-0 702.992126 227.881705)">CAN</text>
    </g>
    <g id="text_77">
-    <text style="font-size: 6.519685px; font-family: 'DejaVu Sans'; text-anchor: start" x="34.015748" y="796.811955" transform="rotate(-0 34.015748 796.811955)">Date 2026-12-28. Digital review only, not validated on hardware.</text>
+    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="702.992126" y="236.102178" transform="rotate(-0 702.992126 236.102178)">USB</text>
    </g>
    <g id="text_78">
-    <text style="font-size: 5.385827px; font-family: 'DejaVu Sans'; text-anchor: start" x="34.015748" y="807.855956" transform="rotate(-0 34.015748 807.855956)">Document: annex of the wiring document OAMR2-DOC-020. File Formboard_H6_B1. Sheet A3, 1 of 1.</text>
+    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="702.992126" y="244.322838" transform="rotate(-0 702.992126 244.322838)">signal</text>
    </g>
    <g id="text_79">
-    <text style="font-weight: 700; font-size: 7.370079px; font-family: 'DejaVu Sans'; text-anchor: start" x="434.267717" y="765.851789" transform="rotate(-0 434.267717 765.851789)">Scale 1:1 for the segment lengths. Scaled with dimensions, not a 1:1 board.</text>
+    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="252.469665" transform="rotate(-0 674.645669 252.469665)">Filled dot: breakout. Open dot: joint of two segments without a breakout. Grey box: connector.</text>
    </g>
    <g id="text_80">
-    <text style="font-size: 5.385827px; font-family: 'DejaVu Sans'; text-anchor: start" x="434.267717" y="779.509499" transform="rotate(-0 434.267717 779.509499)">Branch angles are free. All dimensions in mm, centreline lengths of the model, service loops included.</text>
+    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="260.123209" transform="rotate(-0 674.645669 260.123209)">Bold number: segment length in mm (centreline of the model). Underlined: not drawn to scale.</text>
    </g>
    <g id="text_81">
-    <text style="font-size: 5.385827px; font-family: 'DejaVu Sans'; text-anchor: start" x="434.267717" y="790.848082" transform="rotate(-0 434.267717 790.848082)">Cut lengths, terminals and pins: Wire_list_rev4.6. Labels: Label_list_B1.csv.</text>
+    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="267.776752" transform="rotate(-0 674.645669 267.776752)">Two numbers a-b: the cables of the segment have different lengths, shortest and longest. X: the same breakout drawn twice.</text>
    </g>
    <g id="text_82">
-    <text style="font-size: 5.385827px; font-family: 'DejaVu Sans'; text-anchor: start" x="434.267717" y="802.186665" transform="rotate(-0 434.267717 802.186665)">Ends marked "to confirm by the electrical lead" are not terminated before he confirms them.</text>
+    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="275.430295" transform="rotate(-0 674.645669 275.430295)">Small circle beside a segment: service loop with its length in mm, included in the segment length.</text>
    </g>
    <g id="text_83">
-    <text style="font-size: 5.385827px; font-family: 'DejaVu Sans'; text-anchor: start" x="839.055118" y="762.501625" transform="rotate(-0 839.055118 762.501625)">Cables: C05 C06</text>
+    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: start" x="674.645669" y="283.083839" transform="rotate(-0 674.645669 283.083839)">Blue double tick: end of the energy chain. Arrow: the cables continue in the harness named. Thin grey line: leader from a mark to its text.</text>
    </g>
    <g id="text_84">
-    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="839.055118" y="790.700791" transform="rotate(-0 839.055118 790.700791)">Source: cable_paths_B1.json (2026-12-28 22:53); harness_decl_B1.json (2026-12-28 22:53); segments.json (2026-12-28</text>
+    <text style="font-weight: 700; font-size: 10.204724px; font-family: 'DejaVu Sans'; text-anchor: start" x="34.015748" y="763.470133" transform="rotate(-0 34.015748 763.470133)">Formboard H6: drive and brake</text>
    </g>
    <g id="text_85">
-    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="839.055118" y="798.354146" transform="rotate(-0 839.055118 798.354146)">22:53)</text>
-   </g>
-   <g id="line2d_29">
-    <path d="M 526.948233 92.125984 
-L 526.948233 83.622047 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
-   </g>
-   <g id="line2d_30">
-    <path d="M 451.546658 92.125984 
-L 451.546658 83.622047 
-" clip-path="url(#pb15570fd95)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+    <text style="font-size: 7.370079px; font-family: 'DejaVu Sans'; text-anchor: start" x="34.015748" y="775.20612" transform="rotate(-0 34.015748 775.20612)">OpenAMRobot 2.0, package rev 4.6, configuration B1</text>
    </g>
    <g id="text_86">
-    <text style="font-weight: 700; font-size: 5.952756px; font-family: 'DejaVu Sans'; text-anchor: middle" x="145.209027" y="41.514825" transform="rotate(-0 145.209027 41.514825)">17</text>
+    <text style="font-weight: 700; font-size: 6.80315px; font-family: 'DejaVu Sans'; text-anchor: start" x="34.015748" y="785.830482" transform="rotate(-0 34.015748 785.830482)">PRELIMINARY: harness of package rev 4.6. Not released for cutting or building.</text>
    </g>
    <g id="text_87">
-    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #505050" x="145.209027" y="51.634843" transform="rotate(-0 145.209027 51.634843)">s12</text>
+    <text style="font-size: 6.519685px; font-family: 'DejaVu Sans'; text-anchor: start" x="34.015748" y="796.811955" transform="rotate(-0 34.015748 796.811955)">Date 2026-12-30. Digital review only, not validated on hardware.</text>
    </g>
    <g id="text_88">
-    <text style="font-weight: 700; font-size: 5.952756px; font-family: 'DejaVu Sans'; text-anchor: middle" x="324.046432" y="41.514825" transform="rotate(-0 324.046432 41.514825)">41</text>
+    <text style="font-size: 5.385827px; font-family: 'DejaVu Sans'; text-anchor: start" x="34.015748" y="807.855956" transform="rotate(-0 34.015748 807.855956)">Document: annex of the wiring document OAMR2-DOC-020. File Formboard_H6_B1. Sheet A3, 1 of 1.</text>
    </g>
    <g id="text_89">
-    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #505050" x="324.046432" y="51.634843" transform="rotate(-0 324.046432 51.634843)">s27</text>
+    <text style="font-weight: 700; font-size: 7.370079px; font-family: 'DejaVu Sans'; text-anchor: start" x="434.267717" y="765.851789" transform="rotate(-0 434.267717 765.851789)">Scale 1:1 for the segment lengths. Scaled with dimensions, not a 1:1 board.</text>
    </g>
    <g id="text_90">
-    <text style="font-weight: 700; font-size: 5.952756px; font-family: 'DejaVu Sans'; text-anchor: middle" x="315.2064" y="84.03451" transform="rotate(-0 315.2064 84.03451)">172</text>
+    <text style="font-size: 5.385827px; font-family: 'DejaVu Sans'; text-anchor: start" x="434.267717" y="779.509499" transform="rotate(-0 434.267717 779.509499)">Branch angles are free. All dimensions in mm, centreline lengths of the model, service loops included.</text>
    </g>
    <g id="text_91">
-    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #505050" x="315.2064" y="94.154528" transform="rotate(-0 315.2064 94.154528)">s28</text>
+    <text style="font-size: 5.385827px; font-family: 'DejaVu Sans'; text-anchor: start" x="434.267717" y="790.848082" transform="rotate(-0 434.267717 790.848082)">Cut lengths, terminals and pins: Wire_list_rev4.6. Labels: Label_list_B1.csv.</text>
    </g>
    <g id="text_92">
-    <text style="font-size: 4.110236px; font-family: 'DejaVu Sans'; text-anchor: middle" x="526.948233" y="98.579509" transform="rotate(-0 526.948233 98.579509)">RD-1</text>
+    <text style="font-size: 5.385827px; font-family: 'DejaVu Sans'; text-anchor: start" x="434.267717" y="802.186665" transform="rotate(-0 434.267717 802.186665)">Ends marked "to confirm by the electrical lead" are not terminated before he confirms them.</text>
    </g>
    <g id="text_93">
+    <text style="font-size: 5.385827px; font-family: 'DejaVu Sans'; text-anchor: start" x="839.055118" y="762.501625" transform="rotate(-0 839.055118 762.501625)">Cables: C05 C06</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="839.055118" y="790.700791" transform="rotate(-0 839.055118 790.700791)">Source: cable_paths_B1.json (2026-12-30 21:24); harness_decl_B1.json (2026-12-30 22:48); segments.json (2026-12-30</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 4.818898px; font-family: 'DejaVu Sans'; text-anchor: start" x="839.055118" y="798.354146" transform="rotate(-0 839.055118 798.354146)">21:24)</text>
+   </g>
+   <g id="line2d_33">
+    <path d="M 526.948233 92.125984 
+L 526.948233 83.622047 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 451.546658 92.125984 
+L 451.546658 83.622047 
+" clip-path="url(#p148f8742c3)" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_96">
+    <text style="font-weight: 700; font-size: 5.952756px; font-family: 'DejaVu Sans'; text-anchor: middle" x="114.581724" y="41.514825" transform="rotate(-0 114.581724 41.514825)">31</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #505050" x="114.581724" y="51.634843" transform="rotate(-0 114.581724 51.634843)">s7</text>
+   </g>
+   <g id="text_98">
+    <text style="font-weight: 700; font-size: 5.952756px; font-family: 'DejaVu Sans'; text-anchor: middle" x="364.06841" y="41.514825" transform="rotate(-0 364.06841 41.514825)">42</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #505050" x="364.06841" y="51.634843" transform="rotate(-0 364.06841 51.634843)">s17</text>
+   </g>
+   <g id="text_100">
+    <text style="font-weight: 700; font-size: 5.952756px; font-family: 'DejaVu Sans'; text-anchor: middle" x="315.2064" y="84.03451" transform="rotate(-0 315.2064 84.03451)">172</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 4.535433px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #505050" x="315.2064" y="94.154528" transform="rotate(-0 315.2064 94.154528)">s18</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 4.110236px; font-family: 'DejaVu Sans'; text-anchor: middle" x="526.948233" y="98.579509" transform="rotate(-0 526.948233 98.579509)">RD-1</text>
+   </g>
+   <g id="text_103">
     <text style="font-size: 4.110236px; font-family: 'DejaVu Sans'; text-anchor: middle" x="451.546658" y="98.579509" transform="rotate(-0 451.546658 98.579509)">RD-2</text>
    </g>
    <g id="patch_2">
-    <path d="M 116.768993 45.354331 
-Q 106.86445 45.354331 97.742531 45.354331 
-" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 101.742531 47.354331 
-L 97.742531 45.354331 
-L 101.742531 43.354331 
-" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 61.228346 53.007874 
+C 63.25809 53.007874 65.204973 52.201448 66.640219 50.766203 
+C 68.075464 49.330958 68.88189 47.384074 68.88189 45.354331 
+C 68.88189 43.324587 68.075464 41.377704 66.640219 39.942458 
+C 65.204973 38.507213 63.25809 37.700787 61.228346 37.700787 
+C 59.198603 37.700787 57.251719 38.507213 55.816474 39.942458 
+C 54.381229 41.377704 53.574803 43.324587 53.574803 45.354331 
+C 53.574803 47.384074 54.381229 49.330958 55.816474 50.766203 
+C 57.251719 52.201448 59.198603 53.007874 61.228346 53.007874 
+z
+" clip-path="url(#p148f8742c3)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 179.583409 53.007874 
-C 181.613152 53.007874 183.560036 52.201448 184.995281 50.766203 
-C 186.430526 49.330958 187.236952 47.384074 187.236952 45.354331 
-C 187.236952 43.324587 186.430526 41.377704 184.995281 39.942458 
-C 183.560036 38.507213 181.613152 37.700787 179.583409 37.700787 
-C 177.553665 37.700787 175.606781 38.507213 174.171536 39.942458 
-C 172.736291 41.377704 171.929865 43.324587 171.929865 45.354331 
-C 171.929865 47.384074 172.736291 49.330958 174.171536 50.766203 
-C 175.606781 52.201448 177.553665 53.007874 179.583409 53.007874 
-z
-" clip-path="url(#pb15570fd95)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter"/>
+    <path d="M 162.000754 45.354331 
+Q 171.905297 45.354331 181.027216 45.354331 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 177.027216 43.354331 
+L 181.027216 45.354331 
+L 177.027216 47.354331 
+" style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_4">
-    <path d="M 256.685771 53.007874 
-C 258.715514 53.007874 260.662398 52.201448 262.097643 50.766203 
-C 263.532888 49.330958 264.339314 47.384074 264.339314 45.354331 
-C 264.339314 43.324587 263.532888 41.377704 262.097643 39.942458 
-C 260.662398 38.507213 258.715514 37.700787 256.685771 37.700787 
-C 254.656027 37.700787 252.709144 38.507213 251.273898 39.942458 
-C 249.838653 41.377704 249.032227 43.324587 249.032227 45.354331 
-C 249.032227 47.384074 249.838653 49.330958 251.273898 50.766203 
-C 252.709144 52.201448 254.656027 53.007874 256.685771 53.007874 
+    <path d="M 294.643763 53.007874 
+C 296.673506 53.007874 298.62039 52.201448 300.055635 50.766203 
+C 301.49088 49.330958 302.297306 47.384074 302.297306 45.354331 
+C 302.297306 43.324587 301.49088 41.377704 300.055635 39.942458 
+C 298.62039 38.507213 296.673506 37.700787 294.643763 37.700787 
+C 292.614019 37.700787 290.667136 38.507213 289.23189 39.942458 
+C 287.796645 41.377704 286.990219 43.324587 286.990219 45.354331 
+C 286.990219 47.384074 287.796645 49.330958 289.23189 50.766203 
+C 290.667136 52.201448 292.614019 53.007874 294.643763 53.007874 
 z
-" clip-path="url(#pb15570fd95)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p148f8742c3)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 385.472747 45.354331 
-Q 395.37729 45.354331 404.499209 45.354331 
+    <path d="M 427.558709 45.354331 
+Q 437.463252 45.354331 446.585171 45.354331 
 " style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
-    <path d="M 400.499209 43.354331 
-L 404.499209 45.354331 
-L 400.499209 47.354331 
+    <path d="M 442.585171 43.354331 
+L 446.585171 45.354331 
+L 442.585171 47.354331 
 " style="fill: none; stroke: #000000; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
    <g id="patch_6">
@@ -546,7 +596,7 @@ C 54.381229 83.897389 53.574803 85.844272 53.574803 87.874016
 C 53.574803 89.903759 54.381229 91.850643 55.816474 93.285888 
 C 57.251719 94.721133 59.198603 95.527559 61.228346 95.527559 
 z
-" clip-path="url(#pb15570fd95)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p148f8742c3)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 569.184453 95.527559 
@@ -559,46 +609,46 @@ C 562.337336 83.897389 561.53091 85.844272 561.53091 87.874016
 C 561.53091 89.903759 562.337336 91.850643 563.772581 93.285888 
 C 565.207826 94.721133 567.15471 95.527559 569.184453 95.527559 
 z
-" clip-path="url(#pb15570fd95)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter"/>
+" clip-path="url(#p148f8742c3)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.7; stroke-linejoin: miter"/>
    </g>
-   <g id="text_94">
+   <g id="text_104">
+    <text style="font-weight: 700; font-size: 6.23622px; font-family: 'DejaVu Sans'; text-anchor: middle" x="61.228346" y="46.974286" transform="rotate(-0 61.228346 46.974286)">1</text>
+   </g>
+   <g id="text_105">
     <g id="patch_8">
-     <path d="M 69.142101 47.777953 
-L 92.423622 47.777953 
-L 92.423622 42.930709 
-L 69.142101 42.930709 
+     <path d="M 186.346125 47.777953 
+L 209.627645 47.777953 
+L 209.627645 42.930709 
+L 186.346125 42.930709 
 z
 " style="fill: #ffffff"/>
     </g>
-    <text style="font-size: 4.251969px; font-family: 'DejaVu Sans'; text-anchor: end" x="92.125984" y="46.458846" transform="rotate(-0 92.125984 46.458846)">to H5: C05</text>
+    <text style="font-size: 4.251969px; font-family: 'DejaVu Sans'; text-anchor: start" x="186.643763" y="46.458846" transform="rotate(-0 186.643763 46.458846)">to H5: C05</text>
    </g>
-   <g id="text_95">
-    <text style="font-weight: 700; font-size: 6.23622px; font-family: 'DejaVu Sans'; text-anchor: middle" x="179.583409" y="46.974286" transform="rotate(-0 179.583409 46.974286)">2</text>
+   <g id="text_106">
+    <text style="font-weight: 700; font-size: 6.23622px; font-family: 'DejaVu Sans'; text-anchor: middle" x="294.643763" y="46.974286" transform="rotate(-0 294.643763 46.974286)">3</text>
    </g>
-   <g id="text_96">
-    <text style="font-weight: 700; font-size: 6.23622px; font-family: 'DejaVu Sans'; text-anchor: middle" x="256.685771" y="46.974286" transform="rotate(-0 256.685771 46.974286)">3</text>
-   </g>
-   <g id="text_97">
+   <g id="text_107">
     <g id="patch_9">
-     <path d="M 409.818118 47.777953 
-L 433.099638 47.777953 
-L 433.099638 42.930709 
-L 409.818118 42.930709 
+     <path d="M 451.90408 47.777953 
+L 475.185601 47.777953 
+L 475.185601 42.930709 
+L 451.90408 42.930709 
 z
 " style="fill: #ffffff"/>
     </g>
-    <text style="font-size: 4.251969px; font-family: 'DejaVu Sans'; text-anchor: start" x="410.115756" y="46.458846" transform="rotate(-0 410.115756 46.458846)">to H5: C05</text>
+    <text style="font-size: 4.251969px; font-family: 'DejaVu Sans'; text-anchor: start" x="452.201718" y="46.458846" transform="rotate(-0 452.201718 46.458846)">to H5: C05</text>
    </g>
-   <g id="text_98">
-    <text style="font-weight: 700; font-size: 6.23622px; font-family: 'DejaVu Sans'; text-anchor: middle" x="61.228346" y="89.493971" transform="rotate(-0 61.228346 89.493971)">1</text>
+   <g id="text_108">
+    <text style="font-weight: 700; font-size: 6.23622px; font-family: 'DejaVu Sans'; text-anchor: middle" x="61.228346" y="89.493971" transform="rotate(-0 61.228346 89.493971)">2</text>
    </g>
-   <g id="text_99">
+   <g id="text_109">
     <text style="font-weight: 700; font-size: 6.23622px; font-family: 'DejaVu Sans'; text-anchor: middle" x="569.184453" y="89.493971" transform="rotate(-0 569.184453 89.493971)">4</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pb15570fd95">
+  <clipPath id="p148f8742c3">
    <rect x="0" y="0" width="1190.551181" height="841.889764"/>
   </clipPath>
  </defs>
