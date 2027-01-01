@@ -14,11 +14,12 @@ CS-01,Cable saddle,printed,C,released,CS-01_rev_C_cable_saddle.pdf,02_Printed_pa
 ELB-01,Electronics bridge,sheet metal,R,released,ELB-01_rev_R.pdf,07_Drawings_and_DXF,ELB-01_rev_R.dxf,07_Drawings_and_DXF,ELB-01_rev_R.step,03_Sheet_metal_parts
 ELP-R,control cartridge,printed,10,released,ELP-R_rev_10_control_cartridge.pdf,02_Printed_parts/Drawings,-,-,ELP-R_rev_10_control_cartridge.step,02_Printed_parts/STEP
 HSB-01,Resistor bracket,sheet metal,C,released,HSB-01_rev_C.pdf,07_Drawings_and_DXF,HSB-01_rev_C.dxf,07_Drawings_and_DXF,HSB-01_rev_C.step,03_Sheet_metal_parts
-HSP-01,Hub plate,sheet metal,B,HOLD,HSP-01_rev_B.pdf,07_Drawings_and_DXF,HSP-01_rev_B.dxf,07_Drawings_and_DXF,HSP-01_rev_B.step,03_Sheet_metal_parts
 LFS-01-A,quarter shell A,printed,C,released,LFS-01-A_rev_C_quarter_shell_A.pdf,02_Printed_parts/Drawings,-,-,LFS-01-A_rev_C_quarter_shell_A.step,02_Printed_parts/STEP
 LFS-01-B,quarter shell B,printed,B,released,LFS-01-B_rev_B_quarter_shell_B.pdf,02_Printed_parts/Drawings,-,-,LFS-01-B_rev_B_quarter_shell_B.step,02_Printed_parts/STEP
 LFS-02,seam cap,printed,A,released,LFS-02_rev_A_seam_cap.pdf,02_Printed_parts/Drawings,-,-,LFS-02_rev_A_seam_cap.step,02_Printed_parts/STEP
 LFS-03,front plug,printed,A,released,LFS-03_rev_A_front_plug.pdf,02_Printed_parts/Drawings,-,-,LFS-03_rev_A_front_plug.step,02_Printed_parts/STEP
+LFS-04,plug seat,printed,A,PRELIMINARY,LFS-04_rev_A_plug_seat.pdf,02_Printed_parts/Drawings,-,-,LFS-04_rev_A_plug_seat.step,02_Printed_parts/STEP
+LFS-05,lead bar,printed,A,PRELIMINARY,LFS-05_rev_A_lead_bar.pdf,02_Printed_parts/Drawings,-,-,LFS-05_rev_A_lead_bar.step,02_Printed_parts/STEP
 LS-01,lane yoke x100,printed,D,released,LS-01_rev_D_lane_yoke_x100.pdf,02_Printed_parts/Drawings,-,-,LS-01_rev_D_lane_yoke_x100.step,02_Printed_parts/STEP
 LS-01,lane yoke x-5,printed,D,released,LS-01_rev_D_lane_yoke_x-5.pdf,02_Printed_parts/Drawings,-,-,LS-01_rev_D_lane_yoke_x-5.step,02_Printed_parts/STEP
 LS-01,lane yoke x-120,printed,D,released,LS-01_rev_D_lane_yoke_x-120.pdf,02_Printed_parts/Drawings,-,-,LS-01_rev_D_lane_yoke_x-120.step,02_Printed_parts/STEP
@@ -30,9 +31,9 @@ MEC-019,Lift base plate,plate,G,released,MEC-019_rev_G_lift_base_plate.pdf,07_Dr
 MEC-022,Arch backing plate,plate,E,released,MEC-022_rev_E_arch_backing_plate.pdf,07_Drawings_and_DXF,MEC-022_rev_E_arch_backing_plate.dxf,07_Drawings_and_DXF,MEC-022_rev_E_arch_backing_plate.step,04_Aluminium_plates
 MEC-024-A,lift box body,printed,T,released,MEC-024-A_rev_T_lift_box_body.pdf,02_Printed_parts/Drawings,-,-,MEC-024-A_rev_T_lift_box_body.step,02_Printed_parts/STEP
 MEC-024-A,lift box lid,printed,L,released,MEC-024-A_rev_L_lift_box_lid.pdf,02_Printed_parts/Drawings,-,-,MEC-024-A_rev_L_lift_box_lid.step,02_Printed_parts/STEP
-MEC-024-B,lift box body,printed,S,PRELIMINARY,MEC-024-B_rev_S_lift_box_body.pdf,02_Printed_parts/Drawings,-,-,MEC-024-B_rev_S_lift_box_body.step,02_Printed_parts/STEP
+MEC-024-B,lift box body,printed,T,PRELIMINARY,MEC-024-B_rev_T_lift_box_body.pdf,02_Printed_parts/Drawings,-,-,MEC-024-B_rev_T_lift_box_body.step,02_Printed_parts/STEP
 MEC-024-B,lift box lid,printed,N,PRELIMINARY,MEC-024-B_rev_N_lift_box_lid.pdf,02_Printed_parts/Drawings,-,-,MEC-024-B_rev_N_lift_box_lid.step,02_Printed_parts/STEP
-MEC-024-C,shield retainer,printed,A,PRELIMINARY,MEC-024-C_rev_A_shield_retainer.pdf,02_Printed_parts/Drawings,-,-,MEC-024-C_rev_A_shield_retainer.step,02_Printed_parts/STEP
+MEC-024-C,shield retainer,printed,B,PRELIMINARY,MEC-024-C_rev_B_shield_retainer.pdf,02_Printed_parts/Drawings,-,-,MEC-024-C_rev_B_shield_retainer.step,02_Printed_parts/STEP
 MEC-024-D,terminal frame,printed,A,PRELIMINARY,MEC-024-D_rev_A_terminal_frame.pdf,02_Printed_parts/Drawings,-,-,MEC-024-D_rev_A_terminal_frame.step,02_Printed_parts/STEP
 MMP-FRONT-PANEL,Front panel,sheet metal,M,released,MMP-FRONT-PANEL_rev_M.pdf,07_Drawings_and_DXF,MMP-FRONT-PANEL_rev_M.dxf,07_Drawings_and_DXF,MMP-FRONT-PANEL_rev_M.step,03_Sheet_metal_parts
 MMP-REAR-PANEL,Rear panel,sheet metal,N,released,MMP-REAR-PANEL_rev_N.pdf,07_Drawings_and_DXF,MMP-REAR-PANEL_rev_N.dxf,07_Drawings_and_DXF,MMP-REAR-PANEL_rev_N.step,03_Sheet_metal_parts
@@ -49,7 +50,7 @@ OAMR2-WHB-01,Outboard wheel bracket,sheet metal,R13,released,OAMR2-WHB-01_rev_R1
 OAMR2-WHB-02,Inboard wheel bracket,sheet metal,R8,released,OAMR2-WHB-02_rev_R8.pdf,07_Drawings_and_DXF,OAMR2-WHB-02_rev_R8.dxf,07_Drawings_and_DXF,OAMR2-WHB-02_rev_R8.step,03_Sheet_metal_parts
 OAMR2-WHB-03,Tyre guard,sheet metal,R12,released,OAMR2-WHB-03_rev_R12.pdf,07_Drawings_and_DXF,OAMR2-WHB-03_rev_R12.dxf,07_Drawings_and_DXF,OAMR2-WHB-03_rev_R12.step,03_Sheet_metal_parts
 PT-01,Insulating plate,other made part,E,HOLD,PT-01_rev_E_insulating_plate.pdf,07_Drawings_and_DXF,PT-01_rev_E_insulating_plate.dxf,07_Drawings_and_DXF,PT-01_rev_E_insulating_plate.step,05_Other_made_parts
-QB-01,Breaker rail bracket,sheet metal,B,PRELIMINARY,QB-01_rev_B.pdf,07_Drawings_and_DXF,QB-01_rev_B.dxf,07_Drawings_and_DXF,QB-01_rev_B.step,03_Sheet_metal_parts
+QB-01,Breaker rail bracket,sheet metal,C,PRELIMINARY,QB-01_rev_C.pdf,07_Drawings_and_DXF,QB-01_rev_C.dxf,07_Drawings_and_DXF,QB-01_rev_C.step,03_Sheet_metal_parts
 RD-01,riser duct,printed,E,released,RD-01_rev_E_riser_duct.pdf,02_Printed_parts/Drawings,-,-,RD-01_rev_E_riser_duct.step,02_Printed_parts/STEP
 SNS-F01-A,front panel insert,printed,K,released,SNS-F01-A_rev_K_front_panel_insert_left.pdf,02_Printed_parts/Drawings,-,-,SNS-F01-A_rev_K_front_panel_insert_left.step,02_Printed_parts/STEP
 SNS-F01-B,front panel insert,printed,K,released,SNS-F01-B_rev_K_front_panel_insert_right.pdf,02_Printed_parts/Drawings,-,-,SNS-F01-B_rev_K_front_panel_insert_right.step,02_Printed_parts/STEP
@@ -65,12 +66,12 @@ UI-004-R,portrait jaw right,printed,C,released,UI-004-R_rev_C_portrait_jaw_right
 UPR-F01,chest cover,printed,H,released,UPR-F01_rev_H_chest_cover.pdf,02_Printed_parts/Drawings,-,-,UPR-F01_rev_H_chest_cover.step,02_Printed_parts/STEP
 UPR-J01-F,lift-top enclosure front module,printed,A,released,UPR-J01-F_rev_A_lift-top_enclosure_front_module.pdf,02_Printed_parts/Drawings,-,-,UPR-J01-F_rev_A_lift-top_enclosure_front_module.step,02_Printed_parts/STEP
 UPR-J01-LID-F,lift-top enclosure front lid,printed,A,released,UPR-J01-LID-F_rev_A_lift-top_enclosure_front_lid.pdf,02_Printed_parts/Drawings,-,-,UPR-J01-LID-F_rev_A_lift-top_enclosure_front_lid.step,02_Printed_parts/STEP
-UPR-J01-LID-R,lift-top enclosure rear lid,printed,A,released,UPR-J01-LID-R_rev_A_lift-top_enclosure_rear_lid.pdf,02_Printed_parts/Drawings,-,-,UPR-J01-LID-R_rev_A_lift-top_enclosure_rear_lid.step,02_Printed_parts/STEP
-UPR-J01-R,lift-top enclosure rear module,printed,A,released,UPR-J01-R_rev_A_lift-top_enclosure_rear_module.pdf,02_Printed_parts/Drawings,-,-,UPR-J01-R_rev_A_lift-top_enclosure_rear_module.step,02_Printed_parts/STEP
+UPR-J01-LID-R,lift-top enclosure rear lid,printed,B,PRELIMINARY,UPR-J01-LID-R_rev_B_lift-top_enclosure_rear_lid.pdf,02_Printed_parts/Drawings,-,-,UPR-J01-LID-R_rev_B_lift-top_enclosure_rear_lid.step,02_Printed_parts/STEP
+UPR-J01-R,lift-top enclosure rear module,printed,B,PRELIMINARY,UPR-J01-R_rev_B_lift-top_enclosure_rear_module.pdf,02_Printed_parts/Drawings,-,-,UPR-J01-R_rev_B_lift-top_enclosure_rear_module.step,02_Printed_parts/STEP
 UPR-J02,chain bracket with duct,printed,N,released,UPR-J02_rev_N_chain_bracket_with_duct.pdf,02_Printed_parts/Drawings,-,-,UPR-J02_rev_N_chain_bracket_with_duct.step,02_Printed_parts/STEP
 UPR-J03-2,duct cover,printed,F,released,UPR-J03-2_rev_F_duct_cover.pdf,02_Printed_parts/Drawings,-,-,UPR-J03-2_rev_F_duct_cover.step,02_Printed_parts/STEP
 UPR-J04-1,post duct upper,printed,B,released,UPR-J04-1_rev_B_post_duct_upper.pdf,02_Printed_parts/Drawings,-,-,UPR-J04-1_rev_B_post_duct_upper.step,02_Printed_parts/STEP
 UPR-J04-2,post duct lower,printed,B,released,UPR-J04-2_rev_B_post_duct_lower.pdf,02_Printed_parts/Drawings,-,-,UPR-J04-2_rev_B_post_duct_lower.step,02_Printed_parts/STEP
 UPR-J04-3,post duct cover,printed,B,released,UPR-J04-3_rev_B_post_duct_cover.pdf,02_Printed_parts/Drawings,-,-,UPR-J04-3_rev_B_post_duct_cover.step,02_Printed_parts/STEP
 XB-01,Distribution block bracket,sheet metal,D,PRELIMINARY,XB-01_rev_D.pdf,07_Drawings_and_DXF,XB-01_rev_D.dxf,07_Drawings_and_DXF,XB-01_rev_D.step,03_Sheet_metal_parts
-ZB-01,Drive bridge,sheet metal,K,released,ZB-01_rev_K.pdf,07_Drawings_and_DXF,ZB-01_rev_K.dxf,07_Drawings_and_DXF,ZB-01_rev_K.step,03_Sheet_metal_parts
+ZB-01,Drive bridge,sheet metal,L,HOLD,ZB-01_rev_L.pdf,07_Drawings_and_DXF,ZB-01_rev_L.dxf,07_Drawings_and_DXF,ZB-01_rev_L.step,03_Sheet_metal_parts

@@ -33,7 +33,7 @@ The full rows are in `Acceptance_tests_rev24.md`. They are listed here because t
 | QA-M-35 | Rivet nut pull and spin check on a sample | all | 5 nuts per size in coupons of the real sheet, set with the production tool; spin torque and pull load recorded | no spin below 1.5 times the joint torque (proposed); pull limit to be set from manufacturer data | sheet shop, before the series |
 | QA-M-36 | Tie slot deburr check | all | 16 slots 5 x 2 (8 pairs) in the ELB-01 deck, tie eyes of CAR-01, tunnels of CS-01; fingertip, cloth, and a tie pulled to and fro (3.6 x 200 at the deck, 2.5 x 100 at eyes and saddles) | no burr, no cut on the tie, coating intact | incoming inspection |
 | QA-H-02 | Every cable fixed, no free span over 150 mm | all | Follow every cable; measure the free length between fixing points and at each device end | every cable fixed; no span and no pigtail over 150 mm | before power |
-| QA-H-04 | Tie at T4 under the base of the RSD-300B-24 | B1 | With the supply bolted down (4 x M4 x 10, washers in place): look into the 1.4 mm gap under the base at X 200, Z -30 with a torch; pull the tie lightly from below the deck; measure the gap with a feeler gauge beside the tie | the tie moves freely and is not pinched or cut; the supply sits on all four washers and does not rock; gap 1.4 mm nominal | dry build, first B1 unit |
+| QA-H-04 | Tie at T4 under the base of the RSD-300B-24 | B1 | With the supply bolted down (4 x ISO 7380-1 M4 x 12, washers in place): look into the 1.4 mm gap under the base at X 200, Z -30 with a torch; pull the tie lightly from below the deck; measure the gap with a feeler gauge beside the tie | the tie moves freely and is not pinched or cut; the supply sits on all four washers and does not rock; gap 1.4 mm nominal | dry build, first B1 unit |
 | QA-H-03 | Edge protection (grommet strip) | all | Check the strip at both deck side slots, the deck cable opening, the U-cut window, the rear flange edge of ELB-01 where the spine passes, the bridge front legs, the top of the ZB-01 web and both passages of the cable window of TW-02 rev K (Panduit GEE55N-C) | strip present and seated at all eight places; no cable on bare sheet | before power |
 
 ## 1b. Rows added to the acceptance list in package rev 4.4
@@ -43,7 +43,7 @@ The full rows are in `Acceptance_tests_rev24.md`, section 6a. They are mechanica
 | ID | Check | Value and source | Open value, owner |
 |---|---|---|---|
 | QA-M-37 | Heat-set inserts M3 x 5.7 of the lift-top enclosure | 2 in UPR-J01-F; flush or up to 0.2 mm below, none proud (guide step 41) | none; 11 in UPR-J01-R, 13 in the enclosure (decision W1-24) |
-| QA-M-38 | Screws on printed PETG, first tightening | M3 0.2 Nm, M4 0.35 Nm, M5 0.75 Nm, assumed (decision W1-17); 17 of the 23 screws by torque driver, 4 by L hex key and spring balance, 2 seated without a torque reading (guide steps 42 and 49) | thread locker in MEC-004 (open points register OP-33); tool for the 6 screws the torque driver does not reach (OP-104); mechanical design owner |
+| QA-M-38 | Screws on printed PETG, first tightening | M3 0.2 Nm, M4 0.35 Nm, M5 0.75 Nm, assumed (decision W1-17); 17 of the 23 screws by torque driver, 4 by L hex key and spring balance, 2 seated without a torque reading (guide steps 42 and 49) | tool for the 6 screws the torque driver does not reach (OP-104); mechanical design owner |
 | QA-M-39 | Second tightening after the first warm run | checklist of the guide; when and how are proposals (decision W1-17) | who, record (open points register OP-33), allowed loss; mechanical design owner |
 | QA-M-40 | Joint line of the two modules, lid seam | no step (guide step 42); seam 0.10 to 0.80 mm (decision W1-20) | largest step; mechanical design owner |
 | QA-M-41 | Emergency stop in the front lid, mechanical check | head moves and latches, 39.5 mm above the lid (guide step 49); function by QA-ST-01 | collar torque; electrical lead |
@@ -52,14 +52,14 @@ The full rows are in `Acceptance_tests_rev24.md`, section 6a. They are mechanica
 | QA-M-44 | Edge strip on the TW-02 window | Panduit GEE55N-C, 75 mm and 86 mm, ends 0.5 to 1.5 mm short of rail R2 (guide step 23) | none |
 | QA-M-45 | Bare seat of HSB-01 | 69 x 51 mm, every edge +/-1 (decisions W2-20, W2-22) | none |
 | QA-M-46 | Regeneration resistor HS100, hold point | bracket only in guide step 27; resistor after the release (decision W2-23) | compound, film thickness, mounting torque, release (open points register OP-27, OP-96, OP-76); electrical lead |
-| QA-M-47 | USB hub on the hub plate HSP-01 | air gap plate to enclosure at least 3 mm all round (nominal smallest 3.35 mm); hub free of the enclosure (nominal 5.0 mm); 0.15 Nm (outside screws: not the general M3 value) and 0.4 Nm at most, assumed (decisions W1-24, W1-26) | hole pattern, thread and depth of the hub (HOLD); torque of the standoff from its data sheet; mechanical design owner |
+| QA-M-47 | USB hub on the hub plate HSP-01 (only for robots with the rear box UPR-J01-R rev A; robots with rev B have the hub EXSYS EX-1274HMV on the printed wall and no hub plate: row QA-M-53 of the acceptance tests) | air gap plate to enclosure at least 3 mm all round (nominal smallest 3.35 mm); hub free of the enclosure (nominal 5.0 mm); 0.15 Nm (outside screws: not the general M3 value) and 0.4 Nm at most, assumed (decisions W1-24, W1-26) | hole pattern, thread and depth of the hub (HOLD); torque of the standoff from its data sheet; mechanical design owner |
 | QA-M-48 | Screen supply in the front module | two floor rails, 2 cable ties (guide step 44) | strain relief length to confirm on the unit |
 | QA-M-49 to QA-M-52 | Service trials: upper module and cover, cartridge, lift-top enclosure, rear panel and HS100 | records of the real access, no pass limit | isolation method before any trial on a robot with a connected battery; riser connection before QA-M-49 on a wired upper module (open points register OP-89); electrical lead |
 | QA-M-53 | Temperature at the hub seat on the first unit | reference, calculated, at 9.5 W hub loss and 40 C ambient: pillar face 64 C, foot ring 62 C, plate 78 C, hub case 79 C, joint insert boss 69 C; limit of the print 68 C (decision W1-25) | expected values (open point OP-113) |
 
 Proposed, scope to confirm by the electrical lead: QA-ST-01 is repeated after any work that opened the front lid of the lift-top enclosure, moved cable C19 or separated the riser connection (replacement instructions, section 0.1). The riser connection is not defined; whether C19 has a plug at the riser or is one unbroken cable is open (open points register OP-89).
 
-QA-M-33: the riser connection is not defined (OPEN, owner: electrical lead; open points register OP-89). The service documents up to rev 4.3 named three riser connectors (R-PWR-L red, R-PWR-R blue, type SB50, and R-SIG); the model shows two envelopes, R-PWR and R-SIG, with the type open; number and type to confirm by the electrical lead.
+QA-M-33: the riser connection is not defined (OPEN, owner: electrical lead; open points register OP-89). The service documents up to rev 4.3 named three riser connectors (R-PWR-L red, R-PWR-R blue, type SB50, and R-SIG); the model shows two envelopes, R-PWR and R-SIG, with the type open; number and type to confirm by the electrical lead. HOLD: no SB50 plug is bought or fitted from this paper before one colour set is confirmed. The list of the electrical lead of 29 Dec 2026 uses another set (charging red, left arm blue, right arm grey). Housings of one colour mate: with mixed sets the charger plug fits an arm connector. This paper keeps the set of issue 7: charge inlet and charger lead grey, left arm red, right arm blue.
 
 QA-H-02 cannot pass with the harness as drawn: on paper 29 of 39 cables (A1) and 31 of 40 (B1) have a span over 150 mm (`Wiring_and_fixing_rev24_DRAFT.md`, section 4.2).
 
@@ -94,7 +94,7 @@ The template is not edited in package rev 4.4; the package build copies it uncha
 | Key | Source |
 |---|---|
 | DS-RSD300 | https://manuals.plus/mean-well/rsd-300-series-railway-single-output-dc-dc-converter-manual |
-| Review | `15_Role_reviews/electrical_review.md`, sections 2.4, 3.4, 3.5, finding E-17 |
+| Review | electrical review of model rev24 (project record), sections 2.4, 3.4, 3.5, finding E-17 |
 
 ## History (superseded, for reference only)
 - Withdrawn in package rev 4.1: the configurations A2 and B2 with two DDR-480B-24 arm supplies, because the supply may only stand upright on a rail and the bay is too low for that; the bay temperature test with arm load (former QA-T-02) and the purchase test for the converters go with them.

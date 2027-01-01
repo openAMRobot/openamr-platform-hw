@@ -5,16 +5,31 @@ All notable changes to this repository are documented here. Dates are ISO-8601.
 ## [Unreleased]
 
 ### Added
-- `mechanical/cad/OpenAMRobot_2.0_rev4.6/`: hardware release of OpenAMRobot 2.0, rev 4.6 issue 7
-  (model revision rev24, package of 28 Dec 2026): interim release, PRELIMINARY, not for build. Full assembly
+- `mechanical/cad/OpenAMRobot_2.0_rev4.6/`: hardware release of OpenAMRobot 2.0, rev 4.6 issue 8
+  (model revision rev24, package of 30 Dec 2026): interim release, PRELIMINARY, not for build. Full assembly
   STEP of configurations A1 and B1, STEP per made part, drawings and DXF, print files (STL, 3MF), plates set,
   BOM (no prices; xlsx, csv), fastener list, PRELIMINARY harness cable and route lists, assembly and
   printing guides, commissioning, battery specification, measurement sheets, fit check, rear cable passage
-  check, change lists, and new in issue 7 the electrical documents in
-  `12_Electrical_drafts/Electronics_and_wiring/`.
-  Start with `RELEASE.md` in that folder; the state of every file is in its `INDEX.csv`. CAD and documents
-  only: nothing was built, measured or powered by the design team.
+  check, change lists and electrical drafts. Start with `RELEASE.md` in that folder: its section "Read this
+  first" holds six warnings for anyone who works with a robot, also one built from issue 7. The state of every
+  file is in its `INDEX.csv`. CAD and documents only: nothing was built, measured or powered by the design team.
 - Hardware rev 4.6 by issue, from the change lists of the package:
+  - Issue 8 (30 Dec 2026, interim release, PRELIMINARY, not for build): corrections of issue 7 and owner
+    rulings of 29 and 30 Dec 2026. Wheel load 120 kg per pair of motor wheels, confirmed in writing by the maker
+    ZLTECH; payload limits A1 8.2 kg, B1 5.8 kg, B1 with the Thor option kit 4.3 kg, to be confirmed by weighing;
+    no weight is added before the electrical lead confirms the rating (OP-217). HOLD: drive bridge ZB-01 (six
+    holes of rev K do not fit; outline drawing V4.2 of the motor driver awaited), lift plug pins 1 and 8 (not
+    certain to be the motor contacts; no voltage on the plug before the electrical lead has measured and named
+    them), SB50 plug colours, PT-01, Thor option kit. Arms: no holding brakes; arms stay supported and without
+    power until the joint limits are confirmed and set. Breaker -Q20 is 5SY4110-7 (10 A) with cable C16 of
+    2 x 0.75 mm2; new cable C99 from fuse F0 to breaker -Q17 (live with -QS1 open); new cable C114; distribution
+    block -X1 WPD 230 on a 152 mm rail; chassis fan and cable C33 removed; BASE-01 cut-outs are air vents. USB hub
+    EXSYS EX-1274HMV on the rear box UPR-J01-R rev B (PRELIMINARY); hub plate HSP-01 leaves the assembly. Lift
+    box B for the DFR0060 (MEC-024-B rev T, MEC-024-C rev B), QB-01 rev C, new LFS-04 and LFS-05, all
+    PRELIMINARY. Compute Seeed reComputer Robotics J4011 with Orin NX 8 GB. 31 of 72 purchased parts drawn in
+    detail from maker data. The safety path is unchanged; three approved changes are applied by the electrical
+    lead. `12_Electrical_drafts/Electronics_and_wiring/` is kept as the record of issue 7. Sheet metal request
+    issue 18 (ZB-01 and HSP-01 not in it).
   - Issue 7 (28 Dec 2026, interim release, PRELIMINARY, not for build): owner rulings of 27 and 28 Dec 2026.
     MEC-004 rev L (six screws M8 x 35 into the lift top; a made rev K plate is reworked by two holes). The
     plate is released. Its joint to the lift is not confirmed until the maker of the lift has answered six

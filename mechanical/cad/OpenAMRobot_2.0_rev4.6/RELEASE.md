@@ -1,11 +1,11 @@
-# OpenAMRobot 2.0 hardware release rev 4.6 issue 7 (interim release, PRELIMINARY, not for build)
+# OpenAMRobot 2.0 hardware release rev 4.6 issue 8 (interim release, PRELIMINARY, not for build)
 
 | | |
 |---|---|
-| Package | rev 4.6 issue 7, model revision rev24 |
-| Date of the package | 28 December 2026 |
-| Kind of release | Interim release, PRELIMINARY, not for build. The final rev 4.6 round follows after the input of the electrical lead (cables, feed block, breaker layout, terminal schedule). |
-| Replaces | `mechanical/cad/OpenAMRobot_2.0_rev23/` (package rev 3.0 issue 2, 14 December 2026), removed from the tree in the same change. It stays in the git history. The extract of rev 4.6 issue 6 (26 December 2026) was never released and is replaced by this issue. |
+| Package | rev 4.6 issue 8, model revision rev24 |
+| Date of the package | 30 December 2026 |
+| Kind of release | Interim release, PRELIMINARY, not for build. It is issue 7 with the corrections of issue 7 and the decisions of the owner of the design of 29 and 30 December 2026 built in. |
+| Replaces | The extract of rev 4.6 issue 7 (28 December 2026) in this folder. Issue 7 stays in the git history and as the pre-release `hw-rev4.6-issue7`. |
 | Licence | Hardware design files CERN-OHL-P-2.0, documents CC-BY-4.0, scripts MIT, see `LICENSING.md` in the repository root. For the bodies of bought components inside the full assembly STEP files see `NOTICE.md` in the repository root. |
 
 ## Status
@@ -15,148 +15,189 @@ digital check of the CAD model and the documents. Tightening torques, fuse ratin
 values until a built robot confirms them. No part of the safety chain is described as tested or certified; the
 test of the hardwired stop chain is a signed human test that is still to be done.
 
-Do not build, wire or power a robot from these files before the open items below are closed in the final
-rev 4.6 round. Documents of the package carry the status line "Released for build, digital review only, not
-physically validated". That line is the state word of the package for its released parts. For this public
-release the status on this page rules: interim release, PRELIMINARY, not for build.
+Do not build, wire or power a robot from these files before the open items below are closed. Documents of the
+package carry the status line "Released for build, digital review only, not physically validated". That line is
+the state word of the package for its released parts. For this public release the status on this page rules:
+interim release, PRELIMINARY, not for build.
 
-Role names in these documents, for example quality engineer, independent safety reviewer, structural engineer, senior
-electronics engineer or senior mechanical design engineer, are roles of the AI-assisted design team (Claude). Where
-such a role checked, judged or signed something, no person did it. The owner of the design and the electrical lead are
-persons; their statements are named as theirs. No person has reviewed this issue yet.
+Role names in these documents, for example quality engineer, functional safety engineer, structural engineer or
+senior electronics engineer, are roles of the AI-assisted design team (Claude). Where such a role checked, judged or
+signed something, no person did it. The owner of the design and the electrical lead are persons; their statements are
+named as theirs. No person has reviewed this issue yet.
 
-## What changed against issue 6
+## Read this first if you work with a robot, also one built from issue 7
 
-| Item | State in issue 7 |
+1. **The arms have no holding brakes.** An arm falls when it has no power, and an emergency stop also takes the
+   supply of the arms off. Before the supply is taken off, support each arm in the position it is in. Put the support
+   in place from a safe side, with nobody under an arm or in the path of its fall. While an arm rests on a support,
+   the lift, the wheels and the robot are not moved. How the arms are held is confirmed by the electrical lead.
+2. **The arms can touch the body.** Both arms stay supported and without power, and nobody moves them by hand in any
+   direction, until the electrical lead has confirmed the limits of joint 1 and joint 2 in writing and they are set
+   for both arms: joint 2 between 1 and 167 degrees, joint 1 between -80 and 188 degrees (0 degrees with the arm
+   hanging). These limits are calculated in the model and not measured on a robot. They do not hold for a robot with
+   the Thor option kit (see below).
+3. **Lift plug, pins 1 and 8: HOLD.** The papers of issue 7 name the pins 1 and 8 of the lift plug as the motor
+   contacts. That is not certain: the maker papers contradict each other, and by one of them one of the two pins is a
+   sensor output that would get 24 V. No voltage is put on the lift plug before the electrical lead has found and
+   labelled the two motor wires with a meter on the delivered lift, named the positions in writing, and the paper is
+   printed again. Until then a robot with the lift connected is not powered, also one built from issue 7.
+4. **DIN rails R1 and R2 in the rear tower** carry the contactors and the safety relays. The guide of issue 7 allowed
+   them to be fixed through slots; such a rail can shift (calculation, not tested). If the rails sit on slots, or you
+   do not know for sure, do not power the robot before the electrical lead allows it in writing. Do not take covers off
+   to look: parts inside are live also with -QS1 open. Do not touch the rail with a hand or a tool, do not tighten the
+   screws and do not drill the rail in the robot. If it stands askew or has moved, do not power the robot and tell the
+   electrical lead (OP-533).
+5. **Six screws M8 x 35 under the arm post:** no source gives their tightening torque. New arms are not fitted before
+   DOLD, the maker of the lift column, has named the torque and the joint is recorded as finished in the assembly
+   record. If arms are fitted already: first support both arms, then take the supply off; the arms stay supported and
+   without power, and nobody moves them (OP-535).
+6. **Live parts with key switch -QS1 open.** Both battery packs, their leads and cable C99 up to breaker -Q17 stay
+   live; the charge inlet and -Q17 can be live too. Treat as live: the cables C00, C01, C02, C04a, C04b, C11, C13 and
+   C99 and the balance harness in U29. The order of a full switch-off is not written yet; the electrical lead gives it
+   (OP-98). The label at the charging socket carries the sentence "Switch QS1 off before charging" beside this warning;
+   no paper prints that sentence alone.
+
+## What changed against issue 7
+
+| Item | State in issue 8 |
 |---|---|
-| Adapter plate MEC-004 | rev L (rev K before). Two more countersunk holes; the plate is fixed to the lift top with six screws DIN 7500 form M M8 x 35. A plate made to rev K is reworked by drilling and countersinking the two holes and is never fitted again with four screws. The plate is released. Its joint to the lift is not confirmed until the maker of the lift has answered six questions (OP-503 to OP-508: torque, use of all six channels, free depth, pull-out strength, meaning of the thread depth, direction of the bending values). |
-| Control cartridge ELP-R | rev 10 (rev 9 before). Six screw holes opened to 4.0 mm and 5.7 mm, twelve bosses for three CAN board carriers. A part printed from the files of rev 9 or of an earlier revision is not used: it is printed again at rev 10. |
-| Lift box A MEC-024-A | rev T (rev S before). Four bosses for one CAN board carrier. A part printed from the files of rev S or of an earlier revision is not used: it is printed again at rev T. |
-| CAN board carrier CBC-01 | New printed part, rev A, PRELIMINARY. One design for the four places. It is not printed before the delivered CAN board is measured (OP-502). The two board holes in the files are nominal; after the measurement the design team confirms the files or issues a new revision. |
-| CAN boards | KAmod CAN TJA1051 on all four places, see [`CAN_board_change_2026-12-27.md`](12_Electrical_drafts/Electronics_and_wiring/CAN_board_change_2026-12-27.md). |
-| Charging | Manual only: a person plugs the charger into the SB50 inlet (PWR-019). Wireless charging was removed and is not planned for a later version. WARNING: both battery packs are live at all times. Treat as live, also with key switch -QS1 open, breaker -Q17 off and fuse F0 out: the charge inlet, breaker -Q17, the cables C00, C01, C02, C04a, C04b, C11, C13 and C99, and the balance harness in U29 (`10_Service/Replacement_instructions_rev24.md`, section 0.1, fact 3). No dead state is defined yet: the electrical lead names it in writing (OP-98). (The wording of the warning is PRELIMINARY until the electrical lead confirms it.) The base sheet BASE-01 rev R13 is unchanged. |
-| Host link | Ethernet. In A1: cable C106 from the Jetson to the NUCLEO-H723ZG. The serial lead C25 was removed. In B1 the landing port on the Thor is to confirm by the electrical lead. |
-| USB | The hub stays in the lift-top enclosure and both cameras plug into it. The camera leads C27 and C49 were removed. C40 is one certified USB 3 cable for energy chains, at most 3 m long, without a coupler; its type is to confirm by the electrical lead. |
-| Cut lengths | The wire list prints a cut length per cable. All of them are PRELIMINARY; no cable is released for cutting. |
-| Harness routes | Cable to fastener pairs under 5.0 mm: 15 in A1 and 15 in B1 (issue 6: 21 per build). The rest stay open rows; nothing was waived. |
-| Arm post MEC-003 | rev D unchanged. The calculation has an addendum, see below. |
-| Payload limits | B1 6.2 kg (issue 6: 6.3 kg), B1 with the Thor option kit 4.6 kg (issue 6: 4.8 kg), A1 unchanged. |
-| Thor option kit | The Wi-Fi antennas move to a new bracket ABB-01 rev A (proposal) on the left side of the lift column. The kit stays on HOLD for four reasons, see below. |
-| Sheet metal request set | Issue 17: the drawings, DXF and STEP files are those of issue 16, unchanged. The set PDF, the parts list and the README were made again. |
+| Wheel load | The maker ZLTECH confirmed 120 kg per pair of the motor wheels ZLLG80ASM250-L-B2 V1.01 in writing on 24 November 2026; the other figure on its drawing V1.00 is an error of that drawing. All payload limits use 120 kg per pair. The hold point of guide step 35 stays: no weight is added before the electrical lead has confirmed the rating (OP-217). |
+| Payload limits | A1 8.2 kg (unchanged), B1 5.8 kg (issue 7: 6.2 kg), B1 with the Thor option kit 4.3 kg (issue 7: 4.6 kg). The robot is 0.35 kg heavier by the mass budget, most of it the new USB hub, the longer rear box and the two new parts at the lift column. |
+| Drive bridge ZB-01 | HOLD. Issue 7 printed rev K as released, but six of its holes do not fit the devices. Rev L is drawn for review only. ZB-01 is not cut and is in no request set until ZLTECH sends the outline drawing V4.2 of the motor driver. A part of rev K or rev L is not made. |
+| Breaker -Q20 with cable C16 | -Q20 is the Siemens 5SY4110-7 (C10, 10 A) and C16 is two single wires of 0.75 mm2. The two change only together. A 16 A breaker is never fitted with the new C16. |
+| Cable C99 | New route from fuse F0 (robot side, same stud as C02) to breaker -Q17, 25 mm2, lug M6. It stays live with -QS1 open. Not cut before the electrical lead confirms it. |
+| Safety path | No logic or connection of an E-stop, brake, contactor, watchdog, motor-enable, lift-permit or charge-inhibit function was authored or changed. Three changes that the owner approved on 29 December 2026 (wiring of the wheel brakes, stop and reset buttons without plugs, removal of the charge relay) are applied by the electrical lead in his cable list, not in this package (OP-513). |
+| Distribution block -X1 | Weidmueller WPD 230 2X50/2X50 BN on a rail of 152 mm. New cable C114 from -X1 to -Q16, 25 mm2, PRELIMINARY. |
+| USB hub | EXSYS EX-1274HMV (7 to 48 V DC) in place of the StarTech ST7300USBME. It hangs on the right wall of the rear box UPR-J01-R rev B; the hub plate HSP-01 leaves the assembly. Cable C27 is now the lead from the hub to the head camera. |
+| Rear box UPR-J01-R and lid | rev B, PRELIMINARY: the right wall stands 45 mm further out. Printed, even for a trial, only after the delivered hub is measured and agrees with the drawing. Under the heads of the hub screws 2.4 mm of plastic remain where the project rule asks 4.0 mm (OP-120). |
+| Lift box B | New body MEC-024-B rev T and shield retainer MEC-024-C rev B for the screw shield DFRobot DFR0060 (in place of the DFR0131). PRELIMINARY until the delivered shield and lever connectors are measured. |
+| New printed parts | LFS-04 rev A (seat for the lift plugs in the lift base cover) and LFS-05 rev A (lead bar in front of the lift column), PRELIMINARY. LFS-04 is printed only after the two plugs of the lift lead are measured. |
+| Breaker brackets | QB-01 rev C (front stack rail upright, second rail of 50 mm), PRELIMINARY. XB-01 stays rev D with a rail of 152 mm, PRELIMINARY. |
+| Energy chain of the lift | The chain igus 2500.10.100.0 does not fit (loop 235 mm, 200 mm free). Candidate 2500.10.075.0 (loop 185 mm), not checked in the model. Proposed by the electrical lead, approved by the owner; until then MEC-013, UPR-J02 and UPR-J03-2 stay as in issue 7. |
+| SB50 plugs | HOLD. The package keeps the colour set of issue 7 (charge inlet and charger lead grey, left arm red, right arm blue); BOM v5.8 of the electrical lead uses another set (charging red, left arm blue, right arm grey). Housings of one colour mate, so with mixed sets the charger plug fits an arm connector. The owner decided that the next issue uses the colours of BOM v5.8 in every paper. Until the electrical lead has confirmed the set and the connectors of the arms, no SB50 plug is bought or fitted. |
+| Fan | The chassis fan and cable C33 are removed. The two cut-outs 36.7 x 222 mm in the base sheet BASE-01 are air vents and stay free. |
+| Compute | Seeed reComputer Robotics J4011 with Jetson Orin NX 8 GB in every paper and both BOMs. |
+| Arm post MEC-003 | rev D unchanged. The screws are calculated with the friction value of the maker of the thread locker LOXEAL 55-03 (about 0.10): 17 Nm, no usage limit. |
+| USB cable lengths | The length rule counts the link speed at which the device runs, not the highest speed of the port. |
+| Printed part drawings | The hole table and the STEP file differed at 15 places; the STEP file is right at all 15 and the drawings are corrected. Parts already made stay in use. |
+| Purchased parts | Of the 72 purchased parts that were envelopes in issue 7, 31 are drawn in detail from the models or drawings of their makers. 41 keep the body of issue 7; the reasons stand in OP-536. |
+| Thor option kit | HOLD. In the model the right gripper touches the rear panel RIO-01 inside the joint limits (joint 2 at 1 and 2 degrees, joint 1 from -46 to -32 degrees, lift from 0 to 100 mm). The antenna leads have no route, the kit cables run into ten other cables, and with the kit the breakers -Q16 to -Q20 cannot be reached by hand. |
+| Sheet metal request set | Issue 18. ZB-01 and HSP-01 are not in it; XB-01 and QB-01 are in it for the price only and are not made. |
 
-No logic of an E-stop, brake, contactor, watchdog, motor-enable, lift-permit or charge-inhibit function was
-authored or changed. The full list of changes is
-[`Change_list_rev4.6_issue6_to_rev4.6_issue7.csv`](Change_list_rev4.6_issue6_to_rev4.6_issue7.csv).
+The full list of changes is
+[`Change_list_rev4.6_issue7_to_rev4.6_issue8.csv`](Change_list_rev4.6_issue7_to_rev4.6_issue8.csv). A reader who holds
+issue 6 reads [`Change_list_rev4.6_issue6_to_rev4.6_issue7.csv`](Change_list_rev4.6_issue6_to_rev4.6_issue7.csv)
+first (taken over from the public extract of issue 7).
 
 ## What is released, preliminary or on hold
 
-The state of every file is in `INDEX.csv` (columns: file, revision, status, bytes, sha256, note).
-In `INDEX.csv` the word "interim" marks a document or list of this interim release that has no state of its own.
-Every made part that is new, changed or not released has a row in
-[`Revision_table_rev4.6.md`](Revision_table_rev4.6.md). Test T13 of the package reads one state for each of
-100 items, made parts and documents together: 86 released, 12 PRELIMINARY and 2 on HOLD.
-Made parts that are not released: CBC-01, MEC-024-B, MEC-024-C, MEC-024-D, QB-01 and XB-01 PRELIMINARY; HSP-01 and PT-01 on HOLD.
-"Released" is the state of a single part after the digital checks. It does not change the status of the whole
-release at the top of this page.
+The state of every file is in `INDEX.csv` (columns: file, revision, status, bytes, sha256, note). In `INDEX.csv` the
+word "interim" marks a document or list of this interim release that has no state of its own. Every made part that is
+new, changed or not released has a row in [`Revision_table_rev4.6.md`](Revision_table_rev4.6.md). Test T13 of the
+package reads one state for each of 102 parts of the change list: 77 released, 16 PRELIMINARY, 2 on HOLD and 7 removed.
+"Released" is the state of a single part after the digital checks. It does not change the status of the whole release
+at the top of this page.
 
 | State | Items | Why |
 |---|---|---|
-| Released | All made parts that are not named below, including MEC-003 rev D (arm post), MEC-004 rev L, ELP-R rev 10 and MEC-024-A rev T | Digital checks passed. MEC-003 (see below), ELP-R and MEC-024-A await physical validation. |
-| PRELIMINARY | CBC-01 rev A, CAN board carrier | Not printed before the delivered CAN board is measured and the design team has confirmed the files (OP-502). |
-| PRELIMINARY | XB-01 rev D, bracket of the DIN rail of the power distribution block | Termination of the 25 mm2 feed open. No hole tolerance was found in the documents of the maker of the rivet nut; the tolerance on the drawing is ours. |
-| PRELIMINARY | QB-01 rev B, angle of the breaker rail | Placement of the breaker block waits for the final input of the electrical lead. |
-| PRELIMINARY | Lift box B printed parts: MEC-024-B body rev S and lid rev N, MEC-024-C rev A, MEC-024-D rev A | Wait for measurement of the delivered items. |
-| PRELIMINARY | Harness as a whole: cable list, cable route list, wire list, harness drawings, every cut length | Many check rows of the harness are still open. |
+| Released to make | 17 of the 20 sheet metal parts (not ZB-01, XB-01 and QB-01), the plates MEC-004 rev L and MEC-019 rev G, the arm post MEC-003 rev D, and the printed parts that carry the word Released in the revision table | Digital checks passed. 21 drawings were drawn again with the same letter; no dimension, hole, bend or tolerance of them changed. |
+| HOLD | ZB-01, drive bridge with the motor driver | Six holes of rev K do not fit; the outline drawing V4.2 of ZLTECH is awaited. |
+| HOLD | PT-01 rev E, insulating plate in front of the contactors | The delivered negative bar and fuse block are measured first. |
+| HOLD | Lift plug, all of it | The pin assignment is measured on the delivered lift (warning 3). |
+| HOLD | SB50 plugs | Two colour sets in the papers; the colour set and the arm connectors are confirmed by the electrical lead first. |
+| HOLD | Thor option kit (rear panel RIO-01, antenna bracket ABB-01, shell), a proposal | The four reasons in the table above. |
+| PRELIMINARY | QB-01 rev C and XB-01 rev D, breaker brackets | Places of the breakers and of -X1 confirmed by the electrical lead. |
+| PRELIMINARY | MEC-024-B body rev T and lid rev N, MEC-024-C rev B, MEC-024-D rev A | The delivered DFR0060 and lever connectors are measured first. |
+| PRELIMINARY | CBC-01 rev A, CAN board carrier | The delivered CAN board is measured first (OP-502). |
+| PRELIMINARY | LFS-04 rev A and LFS-05 rev A | New parts; LFS-04 after the plugs of the lift lead are measured, LFS-05 after a trial print. |
+| PRELIMINARY | UPR-J01-R rev B and UPR-J01-LID-R rev B | Printed only after the delivered hub is measured; screw seat 2.4 mm against the rule of 4.0 mm. |
+| PRELIMINARY | The whole harness: cable list, cable route list, wire list, harness drawings, every cut length | 876 of 1048 rows of the harness check are open, 102 are worse than in issue 7. Nine cables are on HOLD for their cut length: C03, C61, C62, C64, C69, C70, C77, C78 and C86. |
 | PRELIMINARY | Everything in `12_Electrical_drafts`, including `Electronics_and_wiring` | Drafts for the electrical lead, not a basis for making, cutting or wiring. |
-| HOLD | HSP-01 rev B, hub plate | Hole pattern and thread of the delivered USB hub are confirmed on the delivered unit first. |
-| HOLD | PT-01 rev E, insulating plate | Mounting hole diameters of the delivered fuse block and negative stud bar are confirmed on the delivered parts first. |
-| HOLD | Thor option kit (rear I/O panel RIO-01, antenna bracket ABB-01 rev A, shell), a proposal | Four reasons: (1) the right arm touches the rear panel RIO-01 in the model (OP-497); (2) the antenna lead has no route and no lead that fits; (3) the kit cables do not fit the trunk, the lane and the riser that they share with the cables of the standard build, so the kit cannot be built as modelled; (4) the drawing of ABB-01 was not checked by a second person. |
-| HOLD | Hub motors and assembly guide step 35 (hub motor wheels) | The motors are held until they arrive and are measured. The maker document for the rating of 120 kg per pair of motor wheels is missing (OP-217). |
+| Waits | MEC-013, UPR-J02 and UPR-J03-2 | They hold the energy chain of the lift, whose type is not approved. |
+| Waits | Six screws DIN 7500 M8 x 35 under the arm post | Torque from DOLD; guide step 42 is not started (OP-535). |
+| Waits | Hub motors | Not fitted before they arrive and are measured. |
 
-Not confirmed: tightening torque and screw pattern of the joint between the lift-top plate and the lift column (OP-503 to OP-508); the plate itself is released. With the arms to one side the roll moment is 0.80 of the dynamic value of the data sheet; with the other reading of the directions the pitch moment with the arms forward is 1.18 of it.
+If a part is made or bought already: made again, but only after the written release of the new revision, are QB-01
+(rev B is no longer used), the body MEC-024-B and the retainer MEC-024-C. A drive bridge ZB-01 of rev K is not fitted.
+A rear box UPR-J01-R rev A with the plate HSP-01 stays while the robot has the old hub. Not bought any more: the hub
+StarTech ST7300USBME, the block WPD 100, the shield DFR0131, the breaker 5SY4116-7, the terminal 5ST3768 and the cover
+Blue Sea 2719. The sheet "Parts already bought" of the mechanical BOM says what to do with a piece that is bought
+already.
 
 ## Electronics and wiring
 
-The electrical documents of this issue are in
-[`12_Electrical_drafts/Electronics_and_wiring`](12_Electrical_drafts/Electronics_and_wiring/): device table, connector
-table, views, wiring diagrams, the note on the CAN boards and the generator scripts. The electronics layout book
-and the harness design proposal (PDF) are assets of the pre-release, see "Large files". All of it is PRELIMINARY.
+The electrical papers of this issue are in [`12_Electrical_drafts`](12_Electrical_drafts/): battery pack, BMS and
+charger specification, protection schedule, wire list, harness drawings and steps, terminal schedule and label lists.
+The BOM and the cable list follow BOM v5.8 and cable list draft 4 of the electrical lead. The folder
+[`12_Electrical_drafts/Electronics_and_wiring`](12_Electrical_drafts/Electronics_and_wiring/) is kept as the record of
+issue 7 and was not updated for issue 8; where it differs from the issue 8 papers, those papers hold (its README names
+the known differences). All of it is PRELIMINARY.
 
-## MEC-003 arm post
-
-MEC-003 rev D is released by calculation and awaits physical validation. The joint uses 4 screws
-ISO 10642 M8 x 30, class 10.9, tightened to 17 Nm, in the M8 end threads (24 mm deep) of the profile.
-Issue 7 adds an addendum for two load cases and for the friction of the thread locker. With the friction value
-that the maker of the thread locker prints (about 0.10) the joint does not open in the load case to the front
-(1.71) or about a diagonal (1.21), needed 1.0, and the least strength row is 1.78, needed 1.5. The torque stays
-17 Nm and no usage limit is written. The verdict rests on that one printed value: above a friction of 0.113
-(diagonal) or 0.139 (front) the joint can open at the load of the calculation. The check on the first build,
-recorded before an arm is fitted, stays; it cannot show the clamp force. Note 12 of drawing MEC-003 was written
-for issue 6: since issue 7 the plate is MEC-004 rev L with six screws M8 x 35, and for the plate its own drawing
-holds.
-
-Papers in `13_Calculations`:
-[`MEC-003_arm_post_fixing_check_issue6.md`](13_Calculations/MEC-003_arm_post_fixing_check_issue6.md),
-[`MEC-003_arm_post_fixing_addendum_issue7.md`](13_Calculations/MEC-003_arm_post_fixing_addendum_issue7.md) and
-[`Independent_check_of_the_calculations_issue7.md`](13_Calculations/Independent_check_of_the_calculations_issue7.md).
+Firmware values that are not merged: CAN pins PB8 and PB9 of the lift controller (draft PR #30 of the firmware
+repository) and the low battery stop of the base controller at 24.0 V (firmware PR #97). No connection row of this
+package changes before they are merged.
 
 ## Payload limits
 
 | Configuration | Limit for both arms together |
 |---|---|
 | A1 | 8.2 kg |
-| B1 | 6.2 kg |
-| B1 with the Thor option kit (kit on HOLD) | 4.6 kg |
+| B1 | 5.8 kg |
+| B1 with the Thor option kit (kit on HOLD) | 4.3 kg |
 
-The limits are figures of the mass budget, not of a weighed robot. They are to be confirmed by weighing the
-first built robot of each configuration. They are computed with 120 kg per pair of motor wheels, a statement of
-the owner of the design; the maker drawing on record prints a maximum load of 100 kg per 2 sets. The question is
-open (OP-217). With 100 kg in the least favourable case every payload limit would be 0 kg.
+The limits are figures of the mass budget, not of a weighed robot, calculated with 120 kg per pair of the motor wheels
+(written confirmation of the maker). They are confirmed by weighing the first built robot of each configuration; the
+limit with the kit only by weighing a robot with the kit fitted.
 
 ## Configurations
 
-- A1, the standard build: Jetson Orin on the J401 carrier (Seeed reComputer Robotics J4011 in the model; D-01
-  named the Orin NX 8 GB) under the electronics bridge; module and carrier SKU to be confirmed.
+- A1, the standard build: Seeed reComputer Robotics J4011 with Jetson Orin NX 8 GB under the electronics bridge.
 - B1, a reserved option: Jetson AGX Thor Developer Kit on the same carrier plate, with its own DC-DC converter.
-- Thor option kit, an option on B1 and a proposal on HOLD: rear I/O panel on the lift column with USB-C,
-  Ethernet and DisplayPort feed-throughs and a bracket for two external Wi-Fi antennas. It is not part of
-  the A1 and B1 models; its model and papers are in `17_Release_documents`.
+- Thor option kit, an option on B1 and a proposal on HOLD: rear I/O panel on the lift column with USB-C, Ethernet and
+  DisplayPort feed-throughs and a bracket for two external Wi-Fi antennas. Its model and papers are in
+  `17_Release_documents`.
+- Tablet set, Wi-Fi kit, head light and Thor are options per robot; which robot gets which option stands in the BOM of
+  the electrical lead.
 
-## Result of issue 7
-
-Package rev 4.6 issue 7 is released as an interim digital review package. It is issue 6 with the decisions of the owner of the design of 27 and 28 December 2026 built in.
+## Result of issue 8
 
 | Gate | Result |
 |---|---|
 | Release tests of the package | 11 of 11 passed (T01 and T04 to T13) |
-| One source for every value | Sheet metal documents: 2159 values, 0 fail. Zipped request set: 2199 values, 0 fail |
-| Audit against issue 6 | 0 new FAIL rows against issue 6, both audited with the same rules. The 467 FAIL rows of issue 6 are still there, see `Release_review_rev4.6.md` |
-| Interference A1 and B1, full model | FAIL 0 (3601 bodies in A1, 3604 in B1). 431 pairs of the PRELIMINARY harness are open and listed |
-| Interference of the Thor option kit | HOLD. The right arm touches the rear panel RIO-01 (OP-497), and the kit cables touch or cut parts of the standard build; every contact is listed in the kit papers |
-| Unfold and DXF | Flat area test: 21 of 21 sheet metal parts within the limit |
-| Print | Drawings of the printed parts: PASS 397, FAIL 0, OPEN 0. Wall table: 36 of 36 rows accepted by rule |
-| Fasteners | The fasteners of the BOM equal the bodies of the model: 1013 in A1, 1021 in B1 |
-| Old terms | The quality engineer judged every place that the search lists in the package: 0 places to correct |
-| Harness tool | 3 FAIL rows in A1 and 7 in B1, all known from issue 6, each with its owner and its reason. The harness is PRELIMINARY |
+| One source for every value | Sheet metal documents: 2139 values, 0 fail |
+| Interference A1 and B1, full model | FAIL 0. 378 rows are pairs of the PRELIMINARY harness, open and listed |
+| Overlaps inside the drawn harness | 130 open in A1 and 118 in B1; 110 and 98 of them are different cables that cross, among them the stop cables C18 and C19 and the reset cable C20. The electrical lead decides how C18, C19 and C20 are laid; the harness is not made before his answer (OP-530) |
+| Independent audit against issue 7 | 469 FAIL rows (issue 7: 467): 42 rows are new and 40 left. All 42 were read one by one: 25 are old remarks at a new place, 8 got another name, 8 were there before but are seen for the first time, 1 is a reading error of the audit. None is a new real error |
+| Old terms | 309 new places with words of earlier issues, all read: 308 are numbers, records of earlier issues or negations; 1 minor error in OP-321, fixed in the next issue |
+| Geometry | Only the named parts changed against issue 7 |
+| Unfold and DXF | 20 of 20 sheet metal parts within the limit |
+| Print | Drawings of the printed parts: 471 checks, 0 fail |
+| Fasteners | The fasteners of the BOM equal the bodies of the model: 1015 in A1, 1023 in B1 |
+| Fit check of the whole assembly | 677 rows, 88 flagged (issue 7: 659 and 80), see OAMR2-DOC-033 in `11_QA` |
+| Harness | 876 of 1048 rows open, each with its owner and its reason; 102 worse than in issue 7. Cables nearer than 5 mm to a fastener: 13 in A1 and 13 in B1 (issue 7: 16), 12 with the Thor option kit |
 
-The interface audit has two new rules in this issue. The quality engineer checked both, and the audit of issue 6 was run again with them. Rule 7: an inside corner of a frame, a concave arc of less than half a circle that does not hold the axis of the screw, is no hole of that screw. By the rule before, 4 rows on the lift frame next to the screws M8 x 35 of MEC-004 read FAIL; in the model the least distance from screw to frame in these rows is 2.500 mm at every stroke. Rule 8: a screw DIN 7500 form M forms its own thread, so the screw channel of the lift profile is no clearance hole when at least three ribs of the channel reach into the nominal diameter of the screw. By the rules before, 18 rows at these screws read FAIL.
+## Open items that block the build
 
-### Open items of issue 7
+| No | Question | Who decides | Until the answer |
+|---|---|---|---|
+| 1 | Limits of joint 1 and joint 2 of both arms (warning 2, OP-516) | Electrical lead, in writing | Arms supported and without power, nobody moves them |
+| 2 | Which wires of the lift plug go to the motor (warning 3, OP-510) | Electrical lead, measured on the delivered lift | The lift plug is not connected |
+| 3 | SB50 plugs: the colour set of BOM v5.8 (decided by the owner for the next issue) and the connectors of the arms (OP-511) | Electrical lead, in writing | No SB50 is bought or fitted |
+| 4 | Type of the energy chain of the lift (OP-517) | Proposed by the electrical lead, approved by the owner | Chain, separators, its cables and MEC-013, UPR-J02, UPR-J03-2 wait |
+| 5 | Outline drawing V4.2 of the motor driver for ZB-01 (OP-512) | ZLTECH | ZB-01 is not made |
+| 6 | DIN rails R1 and R2 on slots (warning 4, OP-533) | Electrical lead, in writing | Such a robot is not powered |
+| 7 | Torque of the six screws M8 x 35 under the arm post (OP-535) | DOLD | Arms are not fitted, guide step 42 is not started |
+| 8 | Distance of the other cables to the stop cables C18, C19 and the reset cable C20 | Electrical lead | The harness is not made |
+| 9 | How and in which switched-off state the breakers -Q16 to -Q20 are switched; in the model they cannot be reached by hand with the cables in place (OP-527) | Electrical lead | The wiring is not released |
+| 10 | Cut lengths of the nine cables on HOLD | Electrical lead, measured on the devices | These cables are not cut |
+| 11 | Driving with the charger connected: the hardware does not prevent it, there is a label only | Owner and electrical lead | With the charger connected the robot is not switched on or moved |
+| 12 | Cover of the charge inlet: the inlet can be live with -QS1 open and the maker calls the cover a dust cover only | Electrical lead | The inlet is treated as live; its contacts are not touched |
+| 13 | Heating of the USB hub in the rear box (OP-30), with the switch-off temperature of the test (OP-113) | Electrical lead and owner | The lid of the rear box is not screwed on |
 
-1. Final input of the electrical lead: cables, feed block, breaker layout, terminal schedule, XB-01, QB-01.
-2. CAN boards: board thickness, component height and hole positions of the delivered board (before CBC-01 is
-   printed, OP-502), supply, level of the SLNT input, fitting of the loose header, article of the mating bus plug.
-3. Physical validation of the MEC-003 arm post joint on the first build; answers of the maker of the lift on the
-   joint of the plate MEC-004 to the lift top (OP-503 to OP-508).
-4. Held parts: measurement after delivery.
-5. Rating of the pair of motor wheels: 120 kg (owner of the design) against 100 kg per 2 sets (maker drawing), OP-217.
-6. Cable C40: no maker was found that lists such a cable in one piece of 2.6 m to 3.0 m.
-7. Thor option kit: the four reasons of its HOLD in the table above.
-8. Arm sweep in the model: each arm touches the fixed profile of the lift column at two end positions of joint 2,
-   at -10 degrees with joint 1 from -45 to -10 degrees and at 190 degrees with joint 1 from 135 to 170 degrees
-   (OP-509). The robotics engineer decides before an arm is moved. No hardware change and no software limit is
-   made for it here.
-9. Harness: open rows of the harness tool, cable to fastener pairs under 5.0 mm, first article of every cut length.
+Also open: the rating of the motor wheels on record for the electrical lead (OP-217, warning for guide step 35); the
+screws of the arm bases J1_A into the MISUMI nuts (OP-524: the thread reserve at 6.0 Nm is not proven; on built robots
+these screws are not loosened, tightened or changed); the screw of the chain bracket UPR-J02 (OP-529: its temperature is
+measured at the first warm run).
 
 ## Contents
 
@@ -166,96 +207,70 @@ The interface audit has two new rules in this issue. The quality engineer checke
 | `01_Full_assembly` | STEP of the full robot in configurations A1 and B1 (zipped), body manifest, STEP contents |
 | `02_Printed_parts` | STL, 3MF and STEP of the printed parts, one drawing per part, 3D printing guide |
 | `03_Sheet_metal_parts`, `04_Aluminium_plates`, `05_Other_made_parts` | STEP per made part, machining notes of the plates |
-| `06_BOM` | Mechanical BOM rev 4.6 and electrical BOM v5.6 as public exports (xlsx and csv per sheet), with the fastener list and the cable list |
+| `06_BOM` | Mechanical BOM rev 4.6 and electrical BOM as public exports (xlsx and csv per sheet), with the fastener list, the cable list and the sheet "Parts already bought" |
 | `07_Drawings_and_DXF` | Drawing (PDF) and flat pattern (DXF) of every sheet metal part and plate, the sheet metal set as one PDF, the drawing and DXF index |
 | `08_Assembly_guide` | Assembly guide rev 4.6 and the 3D printing guide |
 | `09_Renders` | Pictures of the CAD model |
 | `10_Service` | Service notes, replacement instructions, spare parts list, packing list |
 | `11_QA` | First power-on and commissioning (DOC-030), measurement sheets of the held parts (DOC-032), fit check (DOC-033), bench gates, validation checklist, test results |
-| `12_Electrical_drafts` | Drafts: battery pack, BMS and charger specification (DOC-031), protection schedule, wire list, harness drawings and steps. PRELIMINARY. |
-| `12_Electrical_drafts/Electronics_and_wiring` | New in issue 7: device and connector tables, views, wiring diagrams, note on the CAN boards, generator scripts. PRELIMINARY. |
-| `13_Calculations` | Calculation notes, including the MEC-003 arm post check with its addendum and the independent check, mass and centre of gravity |
+| `12_Electrical_drafts` | Drafts: battery pack, BMS and charger specification (DOC-031), protection schedule, wire list, harness drawings and steps, terminal schedule. PRELIMINARY. |
+| `12_Electrical_drafts/Electronics_and_wiring` | Record of issue 7: device and connector tables, views, wiring diagrams, note on the CAN boards, generator scripts. PRELIMINARY. |
+| `13_Calculations` | Calculation notes, including the check at rated load and the support conditions of the wheel mounts, the MEC-003 arm post check with its addenda, mass and centre of gravity |
 | `14_Software_handoff`, `15_Role_reviews` | Frames for the software, reviews by role |
-| `17_Release_documents` | Cable route list (PRELIMINARY), rear cable passage check, change lists of the earlier issues, Thor option kit papers and model (HOLD) |
-| `18_Plates_set` | The set for the CNC shop: drawings, DXF and STEP of the three aluminium plates. The files are the same as in `04_Aluminium_plates` and `07_Drawings_and_DXF`. |
-| `Change_list_*`, `Change_note_*` | Change lists and change notes from rev 3.0 to rev 4.6 issue 7 |
+| `17_Release_documents` | Cable route list (PRELIMINARY), rear cable passage check, change lists of this and the earlier issues, Thor option kit papers and model (HOLD) |
+| `18_Plates_set` | The set for the CNC shop: drawings, DXF and STEP of the aluminium plates. The files are the same as in `04_Aluminium_plates` and `07_Drawings_and_DXF`. |
+| `Change_list_*`, `Change_note_*` | Change lists and change notes from rev 3.0 to rev 4.6 issue 8 |
 | `Release_review_rev4.6.md`, `Fact_sheet_rev24.md`, `Traceability_matrix_rev4.6.csv` | Release review, fact sheet, traceability matrix |
 | `README.md` | The README of the package itself |
-
-### Mapping to the planned folder structure
-
-The repository keeps its existing tree. When the planned structure is introduced, the files map as follows.
-
-| Planned place | Files of this release |
-|---|---|
-| `1-overview/release.md` | This file |
-| `2-base/design/mechanical` | `01_Full_assembly`, `03_Sheet_metal_parts`, `04_Aluminium_plates`, `05_Other_made_parts`, `13_Calculations` |
-| `2-base/design/electrical` | `12_Electrical_drafts` |
-| `2-base/design/wiring` | `12_Electrical_drafts/Electronics_and_wiring`, harness files of `12_Electrical_drafts`, cable route list in `17_Release_documents` |
-| `2-base/parts` | `06_BOM` |
-| `2-base/make` | `02_Printed_parts`, `07_Drawings_and_DXF`, `18_Plates_set` |
-| `2-base/build` | `08_Assembly_guide`, `10_Service` |
-| `2-base/test` | `11_QA` |
-| `3-upper` | Arm post and lift box parts are in the folders above; there is no separate tree yet |
-| `4-changes` | Change lists and change notes of this folder, `CHANGELOG.md` in the repository root |
 
 ## Public extract
 
 This folder is a public extract of the internal package. The differences are:
 
-- BOM: no prices. The exports have no columns on supplier, order or state of purchase. They keep part number, maker,
-  description, quantity and a link to the maker or distributor page. The two columns "Length for purchasing"
-  of the cable sheet give a length in mm. Lines of the electrical BOM that a decision of issue 7 touches keep the
-  cells of BOM 7.17-K v5.5.2 and carry a flag for the electrical lead in the column "Note of v5.6".
+- BOM: no prices. The exports have no columns on supplier, order, shop or state of purchase, and no sheet of open
+  order points. They keep part number, maker, description, quantity and a link to the maker or distributor page.
 - Names of persons and companies of the project are replaced by roles (for example "the design owner",
   "the electrical lead"). Files changed this way are marked in the note column of `INDEX.csv`.
-- Commercial supplier papers and order data are named neutrally; no technical value changes by it.
-- Left out, 9 files: the open points register (DOC-003: md, pdf, xlsx), the PDF of the release notes (DOC-002; the md is
-  here), three electrical drafts (DIN rail placement, loose parts, Y32 relay interface), and the second PDF copies of
-  DOC-030 and DOC-031 in `17_Release_documents` (the papers are in `11_QA` and `12_Electrical_drafts`). Numbers of the
-  form OP-123 in the documents refer to the open points register.
-- The result file of test T10 carries the result and the number of the search strings (143).
-- Corrections of wording. No value changes by them, except the PRELIMINARY cut length of C00, which follows the wire
-  list. The files are marked in `INDEX.csv`. These corrections are made in the public copies; the next issue of the
-  package takes them over.
-  - One line of the release notes (DOC-002) and of the change note from rev 4.5 to rev 4.6 is worded as in the
-    register of decisions: the RS-485 lead of the BMS is marked "not used in 2.0".
-  - The same two papers, the release review and the traceability matrix call the rear panel RIO-01 of the Thor option
-    kit released in the internal package. That is wrong: it is a proposed part of a kit on HOLD, and no drawing of it
-    is released for build. The copies here say "the panel RIO-01 (proposed, not released)".
-  - The replacement instructions name every cable that is treated as live with key switch -QS1 open and fuse F0 out;
-    the paper on wiring step by step points to that list. Step 28 of the assembly guide says that the battery packs are
-    always live.
-  - The README names the battery packs and the cables that are treated as live.
-  - The cut length of cable C00 in the battery specification and in the wiring and fixing draft follows the wire
-    list: PRELIMINARY 420 mm. That draft now says at its head that the wire list of issue 7 holds for every cut length.
-  - Two papers of `14_Software_handoff` now say that the readme of the removed wireless charger stated 28.4 V before
-    openamr-platform-hw#56, which removes this value.
-- Work packs, order papers and correspondence are not part of the extract.
-- The line ids, the allocation field and the overlay code of the Thor option kit start with TK from this issue on.
-  The change list of this issue carries the table of the old and the new codes; history entries keep the old codes.
+- Commercial supplier papers and order data are named neutrally; no technical value changes by it. A PDF whose md
+  source was edited this way is rendered again from the edited md and marked in `INDEX.csv`.
+- Left out: the open points register (DOC-003: md, pdf, xlsx), the PDF of the release notes (DOC-002; the md is here),
+  the DIN rail placement proposal, the work packs and the file checksums of the internal package. In
+  `17_Release_documents`: the PDF copies of DOC-030, DOC-031 and DOC-032 and of the change lists that are the same
+  files as papers of `11_QA`, `12_Electrical_drafts` and of this folder, and the PDF of the change list of issue 6 to
+  issue 7 (its csv is here). The PDF of the change list of issue 7 to issue 8 is not published; its csv is here.
+  Numbers of the form OP-123 and Q8-12 in the documents refer to the open points register and the question sheet,
+  which are internal.
+- The two copies of the 3D printing guide: the filter found two number sequences of a dimension table (a value +0.30
+  and the next value) that match the pattern of a phone number. They were read and are dimensions.
+- Work packs, order papers, question sheets and correspondence are not part of the extract.
+
+### Bodies of purchased components
+
+Purchased parts are shown by the detailed models of their makers where a model is on hand. Some maker files carry
+terms that restrict copying (battery switch, fuse and negative stud bar of Blue Sea Systems, breakers and pin busbars
+of Siemens, contactors of ABB, wrist cameras of Arducam). Their bodies are in the full assembly STEP files and the
+pictures as in issue 7. If a maker objects, the body of that file is replaced by a link to the maker's download, see
+`NOTICE.md` in the repository root. The replacement in the models and pictures is planned for the next issue.
 
 ## Large files
 
 The repository does not use Git LFS and no file here is above 50 MB. The complete sets are assets of the
-pre-release [`hw-rev4.6-issue7`](https://github.com/openAMRobot/openamr-platform-hw/releases/tag/hw-rev4.6-issue7).
+pre-release [`hw-rev4.6-issue8`](https://github.com/openAMRobot/openamr-platform-hw/releases/tag/hw-rev4.6-issue8).
 These links work after the owner publishes the pre-release, which happens after this change is merged.
 
 | Asset | Content |
 |---|---|
-| [OpenAMRobot_2.0_package_rev4.6_issue7_2026-12-28_public.zip](https://github.com/openAMRobot/openamr-platform-hw/releases/download/hw-rev4.6-issue7/OpenAMRobot_2.0_package_rev4.6_issue7_2026-12-28_public.zip) | This folder as one archive |
-| [OpenAMRobot_2.0_plates_set_rev4.6_issue7_2026-12-28_public.zip](https://github.com/openAMRobot/openamr-platform-hw/releases/download/hw-rev4.6-issue7/OpenAMRobot_2.0_plates_set_rev4.6_issue7_2026-12-28_public.zip) | Aluminium plates set |
-| [OpenAMRobot_2.0_RFQ_sheet_metal_rev24_issue17_2026-12-28_public.zip](https://github.com/openAMRobot/openamr-platform-hw/releases/download/hw-rev4.6-issue7/OpenAMRobot_2.0_RFQ_sheet_metal_rev24_issue17_2026-12-28_public.zip) | Sheet metal request set issue 17, without the cover letter |
-| [Electronics_layout_book_rev4.6_issue7_A1.pdf](https://github.com/openAMRobot/openamr-platform-hw/releases/download/hw-rev4.6-issue7/Electronics_layout_book_rev4.6_issue7_A1.pdf) | Electronics layout book, configuration A1, PRELIMINARY |
-| [Harness_design_proposal_rev4.6_issue7_A1.pdf](https://github.com/openAMRobot/openamr-platform-hw/releases/download/hw-rev4.6-issue7/Harness_design_proposal_rev4.6_issue7_A1.pdf) | Harness design proposal, configuration A1, PRELIMINARY |
+| [OpenAMRobot_2.0_package_rev4.6_issue8_2026-12-30_public.zip](https://github.com/openAMRobot/openamr-platform-hw/releases/download/hw-rev4.6-issue8/OpenAMRobot_2.0_package_rev4.6_issue8_2026-12-30_public.zip) | This folder as one archive |
+| [OpenAMRobot_2.0_plates_set_rev4.6_issue8_2026-12-30_public.zip](https://github.com/openAMRobot/openamr-platform-hw/releases/download/hw-rev4.6-issue8/OpenAMRobot_2.0_plates_set_rev4.6_issue8_2026-12-30_public.zip) | Aluminium plates set |
+| [OpenAMRobot_2.0_RFQ_sheet_metal_rev24_issue18_2026-12-30_public.zip](https://github.com/openAMRobot/openamr-platform-hw/releases/download/hw-rev4.6-issue8/OpenAMRobot_2.0_RFQ_sheet_metal_rev24_issue18_2026-12-30_public.zip) | Sheet metal request set issue 18, without the cover letter |
 
-The zip files are built from the filtered files of this extract; their sha256 values are in the release notes.
+The zip files are built from the filtered files of this extract; their sha256 values are in the release notes. The
+electronics layout book and the harness design proposal of issue 7 stay assets of the pre-release `hw-rev4.6-issue7`.
 
-## Update for the final rev 4.6 round
+## Update for the next issue
 
-1. Replace the changed files of this folder with those of the public extract of the final package and regenerate
+1. Replace the changed files of this folder with those of the public extract of the next package and regenerate
    `INDEX.csv`.
-2. Update the status at the top and the tables "What is released, preliminary or on hold", "Payload limits" and
-   "Result" above.
+2. Update the status at the top and the tables "What is released, preliminary or on hold", "Payload limits",
+   "Result" and "Open items" above.
 3. Add one entry to `CHANGELOG.md` in the repository root.
-4. Attach the new zip files to a new pre-release and update the links.

@@ -2,12 +2,12 @@
  "result": "PASS",
  "summary": {
   "model": {
-   "A1": 1013,
-   "B1": 1021
+   "A1": 1015,
+   "B1": 1023
   },
   "bom": {
-   "A1": 1013,
-   "B1": 1021
+   "A1": 1015,
+   "B1": 1023
   },
   "model_vs_bom_differences": 0
  },

@@ -5,8 +5,9 @@
  "old_revisions_of_rev45": "85 tokens read from the list of old names of this round (team file of the model author)",
  "old_revisions_of_rev46": "12 tokens read from rev46/model/old_names46.json (list of the model engineer)",
  "summary": {
-  "files_searched": 340,
+  "files_searched": 336,
   "strings_count": 143,
+  "strings_not_in_the_private_list": 0,
   "hits": {}
  },
  "hits": {}

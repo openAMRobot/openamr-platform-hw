@@ -2,13 +2,13 @@
  "result": "PASS",
  "summary": {
   "bodies": {
-   "A1": 3601,
-   "B1": 3604
+   "A1": 3618,
+   "B1": 3620
   },
   "classes": {
-   "common": 3421,
-   "B1 only": 183,
-   "A1 only": 180
+   "common": 3432,
+   "B1 only": 188,
+   "A1 only": 186
   },
   "units": {
    "A1": {

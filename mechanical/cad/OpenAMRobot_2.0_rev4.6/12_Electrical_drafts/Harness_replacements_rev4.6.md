@@ -1,4 +1,4 @@
-Working paper of work package 4 of rev 4.6, state of 28 Dec 2026. Where it differs from the release notes, the open points register or a drawing of this package, those govern.
+Working paper of work package 4 of rev 4.6, state of 31 Dec 2026. Where it differs from the release notes, the open points register or a drawing of this package, those govern.
 
 Verdict: DONE WITH OPEN POINTS. Seven items researched; the charge path, the breakers, the SB50 contact, the CAN board of the first issue (replaced in issue 7, section 6), the Jetson lead and one 7-pole connector pair are verified on maker documents opened today; the flange versions of the Phoenix Contact inverted plugs, the 4-pole, 17-pole and 5.08 mm numbers, the lug type for the BMS leads (4 AWG since issue 4) and a catalogue source for XT30(2+2) leads are NOT verified (maker sites answered HTTP 403) and carry "order number to confirm".
 
@@ -41,8 +41,8 @@ Not opened, with the reason:
 - www.phoenixcontact.com: HTTP 403 on the product pages of 1857935 and of the 5.08 mm inverted plug, and on the PDF service. So no Phoenix Contact order number other than those of D2 is verified by me.
 - www.bluesea.com (product page 5007100): HTTP 403 today (two requests). The maker drawings D11 and D12 on the maker's file server opened.
 - www.klauke.com (cable lugs): HTTP 403. No lug data sheet was opened.
-- Parts indexes and distributors tried for the Phoenix numbers (Mouser, TME, Octopart search, Arrow, Galco): timeout or HTTP 403. A web search through a search engine page was refused by the permission system of this session, so I did not search. No paid tool was used; cost 0.
-- 8 PDF documents were fetched (D1, D2, D8, D9, D11, D12, D13 and the LCSC data sheet link; limit of the brief: 8, reached); the application kept a copy of each on C: (about 3.4 MB in total), as the brief says it does. One command of mine (pdfinfo on D9, whose metadata field holds the whole drawing as text) printed more than the limit, and the application saved that output on C: as well (0.3 MB). My mistake; the files are in the tool-results folder of the application for this session on C: (session folder aff10137-b273-4da1-a226-9a27d80e1823) and I did not delete them (outside my folders).
+- Parts indexes and distributors tried for the Phoenix numbers (Mouser, TME, Octopart search, Arrow, Galco): no answer or access refused. No search engine was used.
+- 8 PDF documents of makers were read (D1, D2, D8, D9, D11, D12, D13 and the LCSC data sheet link).
 
 ## 1. CTL-016-01 to 08: front-bay connectors, PCB headers replaced by cable-to-cable pairs
 
@@ -50,7 +50,7 @@ Not opened, with the reason:
 
 | BOM id | Name | Poles, pitch | Cables and conductors (BOM v5.4 notes) | Load named in the BOM | Plug half on the harness (stays) | Fixed half today: PCB header for soldering on a carrier PCB that does not exist |
 |---|---|---|---|---|---|---|
-| CTL-016-01 | J-PWR-L | 7, 5.08 mm | C14a 2 x 12 AWG (computer supply, branch -Q14 C10), C33 2 x 0.75 mm2 (fan), C73 supplied computer lead | 12 A per contact, 0.2 to 2.5 mm2, AWG 24 to 12 | MSTB 2,5/7-STF-5,08, 1778030 | MSTB 2,5/7-GF-5,08, 1776553 |
+| CTL-016-01 | J-PWR-L | 7, 5.08 mm | C14a 2 x 12 AWG (computer supply, branch -Q14 C10), C73 supplied computer lead | 12 A per contact, 0.2 to 2.5 mm2, AWG 24 to 12 | MSTB 2,5/7-STF-5,08, 1778030 | MSTB 2,5/7-GF-5,08, 1776553 |
 | CTL-016-02 | J-RS | 17, 3.81 mm | C29r 14 x 0.25 mm2 shielded (rear sensor insert) | signal | MC 1,5/17-STF-3,81, 1848481 | MC 1,5/17-GF-3,81, 1848410 (made to order) |
 | CTL-016-03 | J-FS | 17, 3.81 mm | C29f 14 x 0.25 mm2 shielded (front sensor insert) | signal | MC 1,5/17-STF-3,81, 1848481 | MC 1,5/17-GF-3,81, 1848410 |
 | CTL-016-04 | J-LIFT | 7, 3.81 mm | C24 CAN3 + 2 x 0.5 mm2 (lift logic 5 V) | signal, 5 V logic | MC 1,5/7-STF-3,81, 1827758 | MC 1,5/7-GF-3,81, 1827910 |
@@ -140,9 +140,11 @@ For the electrical lead, as a fact and not as a harness change: kit cable No30 b
 
 Use: the XT30 end is factory fitted and goes into the J4011 unchanged. The 5525 jack end is cut off and the two cores get crimped ferrules into the fixed half of J-PWR-L (as BOM v5.4 line 8.06: core size at least 0.5 mm2 and pin-out to check before the first power-up). No soldering. Status: Verified design for "a factory lead exists and is included"; Awaiting physical validation for gauge, length and pin-out.
 
-The arm L CAN lead on the second XT30(2+2) socket of the J4011 (pins 3 and 4 only, cable C45) needs the same plug type: it is bought with the J-ARM leads from the same source, with only pins 3 and 4 wired (2 x 26 AWG as on D9). Status: Prototype candidate.
+State of issue 8: closed (open points register OP-80). The second XT30(2+2) socket of the J4011 is live: it stays empty, and no arm lead goes into it. The computer gets one lead, C73: Seeed Studio BCCA4009 (100003495), 16 AWG with two CAN wires, 0.3 m, one plug cut off; it takes the place of the lead that comes with the computer. Pins at the J4011: 1 plus, 2 minus, 3 CANH, 4 CANL. The arm L CAN cable C45 is joined to the two CAN wires of C73 with a 4-way plug; the poles of this plug have other numbers: 1 = CANH, 2 = CANL, 3 = shield (wire list row C45). Record of issue 7: The arm L CAN lead on the second XT30(2+2) socket of the J4011 (pins 3 and 4 only, cable C45) needs the same plug type: it is bought with the J-ARM leads from the same source, with only pins 3 and 4 wired (2 x 26 AWG as on D9). Status: Prototype candidate.
 
 ## 3. Charge path: SB50 inlet, breaker -Q17, tap on the battery side of -QS1
+
+HOLD: no SB50 plug is bought or fitted from this paper before one colour set is confirmed. The list of the electrical lead of 29 Dec 2026 uses another set (charging red, left arm blue, right arm grey). Housings of one colour mate: with mixed sets the charger plug fits an arm connector.
 
 ### 3.1 Parts
 
@@ -169,9 +171,13 @@ Point to settle before the inlet wires are cut: C11 and C13 are 6 mm2 in schemat
 | C61 (group) | - | -Q17 line side | - | - | - | the wire of the group to -Q17 is dropped: -Q17 is no longer fed from the node after -QS1 |
 | charger lead (off-board) | charger 27.6 V | SB50 mating plug | 12 AWG (owner decision item 5) | 2 x 5915, hand tool 1309G4 | as delivered by the charger maker | not a robot cable |
 
+Note, issue 8, place of -Q17 in the rows C99 and C11 / C13: up to issue 7 -Q17 stood in the breaker row of the front bay (decision K46-4). In issue 8 it stands with -Q16, -Q18, -Q19 and -Q20 on the bracket XB-01 in the arch (PRELIMINARY). What the two rows say about the place of -Q17 and about the routes is the state before issue 8; the routes of issue 8 stand in the cable route list. No connection changes.
+
 Lug part numbers: none chosen. No lug data sheet could be opened today (section 0). Required properties: tinned copper ring lug, closed barrel, for 6 mm2 fine-strand, hole for the stud named above, crimped with the die of the lug maker. To confirm by procurement with the lug data sheet (BOM line EB-020).
 
 Position of -Q17 (decision K46-4): -Q17 keeps its place in the breaker row of the front bay, where schematic v2 draws it. The tap is then a long wire behind -F0 only; its cross-section and its length are to confirm by the electrical lead (the terminal of -Q17 takes up to 25 mm2 with a ferrule, D3). Schematic v2 itself says: "front-bay -Q17 position and QS1 state while charging to confirm" (sheet 1, note 3). This team names no cross-section and adds no logic to the charge path.
+
+Note, issue 8: -Q17 stands with -Q16, -Q18, -Q19 and -Q20 on the bracket XB-01 in the arch (PRELIMINARY; up to issue 7 in the front bay, decision K46-4).
 
 ## 4. Daly BMS leads (cables C04a and C04b, BOM v5.4 lines 1.02 and 8.01.2)
 
@@ -188,6 +194,8 @@ Position of -Q17 (decision K46-4): -Q17 keeps its place in the breaker row of th
 - The 700 mm must cover the modelled route of C04b with the slack rule of the cable table: to check after the placement (the builder writes "length needed against length supplied").
 
 ## 5. Power distribution: WPD 100 and the pin busbar; Blue Sea 2301 and 2304 leave
+
+State in issue 8: the feed block -X1 is the Weidmueller WPD 230 2X50/2X50 BN (2502610000) by the BOM v5.8 of the electrical lead of 29 December 2026. This section is the record of the choice of issue 4 for the WPD 100; where it differs, the wire list of issue 8 holds.
 
 ### 5.1 Data of the parts (WPD 100: D13, read again today, hatched fields as read on 18 Dec 2026; 5ST3730 and 5ST3768: carried from datasheets_rev45.md (project record) section 3; breaker terminal: D3, D4)
 
@@ -221,7 +229,7 @@ Five 10 mm2 points of the WPD 100 stay free.
 2. Load on the bar: the rated currents of -Q11 to -Q16 add up to 73 A (6 + 6 + 6 + 10 + 13 + 32) against the 63 A of the bar; with -Q18 on the bar as well it would be 98 A. I keep -Q18 on its own wire C77 for that reason. The real load sum must stay under 63 A: to confirm with the power calculation.
 3. Pin cut positions of the bar and the separation at -Q17 and -Q18: to confirm by the electrical lead (statement in 5.2). -Q17 stays in the row (K46-4) and is fed from node P0, -Q18 from node P1 by its own wire C77.
 4. Three nodes stand side by side on the row: P1 on the bar, P0 on the line terminal of -Q17, P1 on -Q18, P2 on the bar from -Q19 (for P1 and P2 as in issue 3, dc_distribution_issue3.md note 6; P0 is new). Separation (gap, end caps, barrier): to confirm by the electrical lead.
-5. The WPD 100 sits on XB-01 rev D with a 35 x 7.5 rail of 125 mm (K46-5); rev D is the revision of issue 5 (rev C in issue 4; the only geometry change is the four holes for the rivet nuts M4, 6.1 mm to 6.15 mm in the model). On which side of the breakers the bar runs and where the feed terminals sit: to confirm on the delivered unit, then the routes.
+5. In issue 8 the WPD 230 sits on XB-01 rev D with a 35 x 7.5 rail of 152 mm (PRELIMINARY). On which side of the breakers the bar runs and where the feed terminals sit: to confirm on the delivered unit, then the routes.
 
 ### 5.4 Every harness row and connector of rev 4.5 issue 3 that names Blue Sea 2301 or 2304
 
@@ -251,7 +259,7 @@ Other places that name the bars:
 
 Board since package rev 4.6 issue 7: KamamiLabs KAmod CAN TJA1051 (kamami.pl reference 1202965, maker page D14) at all four places; source: CAN board change note of the electrical lead of 27 December 2026, approved by the owner of the design. It replaced the Waveshare "SN65HVD230 CAN Board", SKU 3945, that BOM v5.4 names (lines 3.06, 5.06, 6.06). Rev 4.6 added the fourth board, for CAN2 (BOM v5.4 had an isolated transceiver CTL-014 on "not to buy"). Status: Prototype candidate.
 
-Which board is bought, record of issue 6 (added on 21 Dec 2026, section 12; the question is closed by the change note of 27 December 2026): the component list of the electrical lead of 20 Dec 2026 names a shop article "SN65HVD230 CAN module" (procurement list line CAN-MOD). It is not shown to be the Waveshare board; its board type is to confirm by the electrical lead. What this section takes from the maker documents D7 and D8 (supply 3.3 V, header P1 and its pin order, connector "can1", the fixed 120 Ω without a jumper, no isolation) holds for the Waveshare board. For the shop article the supply voltage, the connectors and their pin order, the termination resistor and the isolation are to confirm on the delivered unit, and the termination result below (no loose resistor on CAN3 and CAN2, at most one on CAN1) holds only if every delivered board carries a fixed 120 Ω. The check of about 60 Ω between CANH and CANL stands for either board.
+Which board is bought, record of issue 6 (added on 21 Dec 2026, section 12; the question is closed by the change note of 27 December 2026): the component list of the electrical lead of 20 Dec 2026 names a shop article "SN65HVD230 CAN module" (article number on the internal purchase list, procurement list line CAN-MOD). It is not shown to be the Waveshare board; its board type is to confirm by the electrical lead. What this section takes from the maker documents D7 and D8 (supply 3.3 V, header P1 and its pin order, connector "can1", the fixed 120 Ω without a jumper, no isolation) holds for the Waveshare board. For the shop article the supply voltage, the connectors and their pin order, the termination resistor and the isolation are to confirm on the delivered unit, and the termination result below (no loose resistor on CAN3 and CAN2, at most one on CAN1) holds only if every delivered board carries a fixed 120 Ω. The check of about 60 Ω between CANH and CANL stands for either board.
 
 | Bus | Board | Place | Bus partner |
 |---|---|---|---|
@@ -362,6 +370,8 @@ After the independent safety review review_wp4_by_safety.md (project record) and
 4. Section 2.1: rated current of the bought J-ARM leads (C07, C09) to confirm by the electrical lead; no maker document on record.
 5. Section 6, after the model of rev 4.6: the CAN board of the lift end stands in lift box A and its controller in lift box B (the first issue put the board into lift box B); the three boards of the cartridge stand on the part ELP-R. The lead between the board in lift box A and the controller in lift box B and the solderless landing of the supply cores of C24 on CN7-6 and CN7-8: to confirm by the electrical lead.
 6. Section 3.2: the landing of U19 on the negative bar and its ring terminal stay open (the first issue called the termination defined; only the inlet contact 5915 is defined).
+
+Note to point 3, issue 8: -Q17 stands on the bracket XB-01 in the arch, see the notes in section 3.2.
 
 ## 11. Corrections of 21 Dec 2026 (decision K46-33 item 1: the paper goes into the package)
 

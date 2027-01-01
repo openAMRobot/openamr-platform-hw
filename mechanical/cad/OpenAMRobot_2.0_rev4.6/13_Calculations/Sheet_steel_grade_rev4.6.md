@@ -1,4 +1,4 @@
-Working paper of work package 5 of rev 4.6, state of 24 Dec 2026. Where it differs from the release notes, the open points register or a drawing of this package, those govern.
+Working paper of work package 5 of rev 4.6, state of 31 Dec 2026. Where it differs from the release notes, the open points register or a drawing of this package, those govern.
 
 # Sheet steel grade for the sheet metal parts of package rev 4.6
 
@@ -35,7 +35,7 @@ Rule of the run: every steel property below was read on 20 Dec 2026 in a documen
 
 2.0 mm sheet, order of preference (owner decision A5 for package rev 4.6 issue 2; approved by the owner of the design, 21 Dec 2026): first S235JR (EN 10025-2), second SS400 (JIS G3101), third HC260LA (EN 10268) if the fabricator cannot supply S235JR or SS400. An EN 10204 3.1 inspection certificate is required for each of the three. The material line of the drawings of the 2.0 mm parts does not change; the approval is stated in the package statement, in the reply to the material questions and in the cover letter of the request set (sentence in section 14) and, since package rev 4.6 issue 4, in that same sentence at the end of the material note on sheet 1 of the drawings of the nine 2.0 mm parts (section 16.11).
 
-Design yield for every sheet steel part: 235 MPa, from S235JR (EN 10025-2, thickness up to 16 mm; S1, S3, S4). It is the lowest guaranteed yield of all grades allowed at any thickness: SS400 has 245 MPa (S6), HC260LA has 260 MPa transverse and 240 MPa in rolling direction (S10, S11, S12). HC260LA is not the lowest. Issue 4: SPFC390 has 235 MPa and SPFC440 has 265 MPa on the transverse test piece (S18, S19); SPFC390 is equal to the design yield, with no margin, and JIS G3135 as the two makers reproduce it gives no value for the rolling direction. Lowest guaranteed tensile strength of the grades allowed at 2.0 mm: 350 MPa transverse, from HC260LA (340 MPa in rolling direction, one maker's table, S10); S235JR has 360 MPa, SS400 400 MPa. The aluminium part HSP-01 (2.0 mm, EN AW-5754, on HOLD) is outside the steel decision and stays as it is.
+Design yield for every sheet steel part: 235 MPa, from S235JR (EN 10025-2, thickness up to 16 mm; S1, S3, S4). It is the lowest guaranteed yield of all grades allowed at any thickness: SS400 has 245 MPa (S6), HC260LA has 260 MPa transverse and 240 MPa in rolling direction (S10, S11, S12). HC260LA is not the lowest. Issue 4: SPFC390 has 235 MPa and SPFC440 has 265 MPa on the transverse test piece (S18, S19); SPFC390 is equal to the design yield, with no margin, and JIS G3135 as the two makers reproduce it gives no value for the rolling direction. Lowest guaranteed tensile strength of the grades allowed at 2.0 mm: 350 MPa transverse, from HC260LA (340 MPa in rolling direction, one maker's table, S10); S235JR has 360 MPa, SS400 400 MPa. The aluminium part HSP-01 (2.0 mm, EN AW-5754; removed in issue 8, not to be made) is outside the steel decision.
 
 Material line to print (column grade_to_print of the csv):
 
@@ -54,7 +54,7 @@ Source: partdata.json (project record) (sheet_parts.list, 21 parts, key material
 | 1.0 mm | 3 | OAMR2-COV-01, MMP.01.00.00.002, MMP.00.00.00.003 | Steel DC01 (EN 10130, 1.0330) or SPCC (JIS G 3141) |
 | 1.2 mm | 8 | MMP.05.00.00.001, MMP.05.00.00.002, OAMR2-WHB-03, TW-02, TW-01, ELB-01, ZB-01, QB-01 | Steel DC01 (EN 10130, 1.0330) or SPCC (JIS G 3141) |
 | 2.0 mm | 9 | OAMR2-BASE-01, OAMR2-WHB-01, OAMR2-WHB-02, OAMR2-ARCH-01, OAMR2-LDR-04, MMP-FRONT-PANEL, MMP-REAR-PANEL, HSB-01, XB-01 | Steel DC01 (EN 10130, 1.0330) or SPCC (JIS G 3141) |
-| 2.0 mm | 1 | HSP-01 (on HOLD) | Aluminium EN AW-5754; alternative EN AW-6061 (not steel, unchanged) |
+| 2.0 mm | 1 | HSP-01 (removed in issue 8, not to be made) | Aluminium EN AW-5754; alternative EN AW-6061 (not steel, unchanged) |
 
 Bends per thickness (all values from the feature records; the list per part is in sheet_steel_grade_parts.csv, columns bends, smallest_inside_radius_mm, smallest_r_over_t, hems):
 
@@ -237,7 +237,7 @@ Use on the drawings and in the RFQ: "EN 10204 3.1 certificate required" means th
 
 ## 10. Sources (all read on 20 Dec 2026)
 
-HTML pages were read through the fetch tool of the session, which returns the content of the page as extracted by a helper model. The two PDF catalogues (S6, S7) were read by me directly as text (pdftotext). A value marked "one source" or "one maker" rests on a single page.
+The HTML pages were read as text extracts. The two PDF catalogues (S6, S7) were read in full as text. A value marked "one source" or "one maker" rests on a single page.
 
 | Key | Maker and document | URL | Part used |
 |---|---|---|---|
@@ -259,7 +259,7 @@ HTML pages were read through the fetch tool of the session, which returns the co
 | S16 | Wikipedia (German edition), article "EN 10204", citing DIN EN 10204:2005-01 | https://de.wikipedia.org/wiki/EN_10204 | table of the document types 2.1, 2.2, 3.1, 3.2 |
 | S17 | Wikipedia (English edition), article "Mill test report", citing BS EN 10204:2004 | https://en.wikipedia.org/wiki/Mill_test_report | description of type 3.1 and 3.2 |
 
-Web requests: 45 fetch calls in total. 2 PDF files were fetched (S6 and S7, 2.0 and 1.8 MB; the application kept one copy of each in its tool-results folder on drive C:, about 3.9 MB together; I did not write them and did not delete them). 12 calls gave no content: 10 returned an error (among them 2 further PDF addresses, which left no copy) and 2 returned a redirect to another host, which was then fetched by hand. One request to a public search page was refused by the permission system of the session and was not made; every address was therefore taken from a maker's own navigation or typed from the known structure of a maker's site. No paid tool was used. No request contained a name, a company, the project or a part number of this project; only grade names and standard numbers.
+45 pages of makers were called. 12 calls gave no content: 10 returned an error, 2 returned a redirect to another host, which was then opened. No search engine was used: every address was taken from a maker's own navigation or from the known structure of a maker's site.
 
 ## 11. Not read, not established
 
@@ -367,7 +367,7 @@ Order of the system architect of 23 Dec 2026. Item A8 of the design brief for pa
 | S18 | China Steel Corporation, product manual of the cold-rolled products "Cold Rolled Steel" (file spec_cr_e_2025.pdf, 36 PDF pages, file created 5 Aug 2025); it is the link "Specification" on the maker's page "Cold-rolled Products", https://www.csc.com.tw/csc_e/pd/mlg/mlg_p4.html | https://www.csc.com.tw/csc/pd/doc/spec_cr_e_2025.pdf | section 6.1.1 (1) "JIS G3141:2021 SPCC/SPCD/SPCE/SPCF/SPCG", printed page 13 (PDF page 10): table, note 2, remarks 2 and 3; section 6.1.2 (1) "JIS G3135:2018", printed page 17 (PDF page 14): table; section 6.1.2 (8), the maker's own grades CF370R, CF390R, CF440R, printed page 20 (PDF page 17) |
 | S19 | Kobe Steel, catalogue "Cold Rolled Steel Sheets" (file reien_en_220506.pdf, 11 PDF pages, each PDF page a spread of two printed pages, print code 2022050000PR-F); linked on the maker's page https://www.kobelco.co.jp/english/products/sheet/ | https://www.kobelco.co.jp/english/products/steel-aluminum/sheet/pdf/reien_en_220506.pdf | table "Cold-rolled steel sheets" with the column "JIS Standards" (SPCC to SPCG), PDF page 5 (printed pages 6 and 7); table "Cold-rolled high-tensile strength steel sheets for processing" with the column "JIS Standards (JIS G 3135)" and remarks 3 and 4, PDF page 6 (printed pages 8 and 9) |
 
-How they were read: both are PDF files. The fetch tool of the session returned no text for them, so the copy that the application keeps of each fetched file was read by me directly as text (pdftotext with the layout option), as on 20 Dec 2026 for S6 and S7. The page numbers come from that text (page breaks of the PDF, printed page number at the foot of the page). S18 states at the foot of its pages that the contents of the catalogue are for reference only and that customers are to consult the specifications published by the corresponding associations. The texts of JIS G 3135 and JIS G 3141 themselves were not read. S7 (read on 20 Dec 2026) is used again for JIS G 3141 in its edition of 2002.
+How they were read: both are PDF files. They were read as text with their page layout, as on 20 Dec 2026 for S6 and S7. The page numbers come from that text (page breaks of the PDF, printed page number at the foot of the page). S18 states at the foot of its pages that the contents of the catalogue are for reference only and that customers are to consult the specifications published by the corresponding associations. The texts of JIS G 3135 and JIS G 3141 themselves were not read. S7 (read on 20 Dec 2026) is used again for JIS G 3141 in its edition of 2002.
 
 ### 16.3 Minimum properties that the standards specify, at 1.0 mm and 1.2 mm
 

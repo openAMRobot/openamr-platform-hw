@@ -9,8 +9,8 @@ UPR-J04-1,B,1,black,PETG black matt,front face down,60 x 122 x 15,4,20,70.9,90,9
 UPR-J04-2,B,1,black,PETG black matt,front face down,60 x 158 x 15,4,20,63.6,81,81,-,UPR-J04-2_rev_B_post_duct_lower .stl .3mf,all,-
 UPR-J04-3,B,1,black,PETG black matt,front face down,60 x 158 x 4,4,20,37.3,47,47,-,UPR-J04-3_rev_B_post_duct_cover .stl .3mf,all,-
 MEC-024-A,L,1,black,PETG black matt,front face down,98 x 175 x 3,4,20,50.2,64,64,-,MEC-024-A_rev_L_lift_box_lid .stl .3mf,all,-
-MEC-024-B,S,1,black,PETG black matt,front face down,117 x 175 x 50,5,35,156.9,199,199,9 x M3 x 5.7,MEC-024-B_rev_S_lift_box_body .stl .3mf,all,"PRELIMINARY: do not print before the delivered shield DFR0131 is measured (bench gate 1). The landing on the pins CN7-6, CN7-8, CN10-12, CN10-14 of the NUCLEO-G491RE is not solved; the body may change."
-MEC-024-B,N,1,black,PETG black matt,front face down,114 x 175 x 17,4,20,66.7,85,85,-,MEC-024-B_rev_N_lift_box_lid .stl .3mf,all,"PRELIMINARY: do not print before the delivered shield DFR0131 is measured (bench gate 1). The landing on the pins CN7-6, CN7-8, CN10-12, CN10-14 of the NUCLEO-G491RE is not solved; the body may change."
+MEC-024-B,T,1,black,PETG black matt,front face down,120 x 175 x 50,5,35,165.9,211,211,10 x M3 x 5.7,MEC-024-B_rev_T_lift_box_body .stl .3mf,all,"PRELIMINARY: do not print before the delivered shield DFR0060 is measured (bench gate 1). The CAN pair on the pins PB8 and PB9 of the NUCLEO-G491RE is pending, per draft PR #30; the body may change."
+MEC-024-B,N,1,black,PETG black matt,front face down,114 x 175 x 17,4,20,66.7,85,85,-,MEC-024-B_rev_N_lift_box_lid .stl .3mf,all,"PRELIMINARY: do not print before the delivered shield DFR0060 is measured (bench gate 1). The CAN pair on the pins PB8 and PB9 of the NUCLEO-G491RE is pending, per draft PR #30; the body may change."
 UI-003-L,H,1,black,PETG black matt,front face down,141 x 132 x 32,4,20,114.1,145,145,-,UI-003-L_rev_H_screen_pocket_left .stl .3mf,all,-
 UI-003-R,H,1,black,PETG black matt,front face down,141 x 132 x 32,4,20,114.1,145,145,-,UI-003-R_rev_H_screen_pocket_right .stl .3mf,all,-
 UI-004-L,C,1,orange,PETG HF orange F75403,top face down,32 x 27 x 99,4,20,24.6,31,31,-,UI-004-L_rev_C_portrait_jaw_left .stl .3mf,all,-
@@ -27,13 +27,15 @@ UPR-J02,N,1,black,PETG black matt,rear face down,92 x 104 x 154,5,35,96.2,122,12
 UPR-J03-2,F,1,black,PETG black matt,top face down,149 x 83 x 34,4,20,46.2,59,59,-,UPR-J03-2_rev_F_duct_cover .stl .3mf,all,-
 MEC-013,K,1,black,PETG black matt,bottom face down (as fitted),160 x 90 x 98,5,35,290.8,369,369,-,MEC-013_rev_K_chain_fixed_end_bracket .stl .3mf,all,-
 UPR-F01,H,1,black,PETG black matt,top face down,52 x 124 x 218,4,20,208.8,265,265,-,UPR-F01_rev_H_chest_cover .stl .3mf,all,-
-UPR-J01-R,A,1,black,PETG black matt,bottom face down (as fitted),178 x 116 x 75,4,20,210.7,268,268,11 x M3 x 5.7,UPR-J01-R_rev_A_lift-top_enclosure_rear_module .stl .3mf,all,-
+UPR-J01-R,B,1,black,PETG black matt,bottom face down (as fitted),178 x 161 x 75,4,20,257.5,327,327,11 x M3 x 5.7,UPR-J01-R_rev_B_lift-top_enclosure_rear_module .stl .3mf,all,"PRELIMINARY: not printed before the delivered USB hub EX-1274HMV is measured (OP-17). The maker prints three sizes of this hub. The state stays until the part is printed and checked, the case temperature of the hub is known (OP-30) and the question on the plastic under the two countersunk heads is answered (OP-120)."
 UPR-J01-F,A,1,black,PETG black matt,bottom face down (as fitted),164 x 116 x 75,4,20,180.9,230,230,2 x M3 x 5.7,UPR-J01-F_rev_A_lift-top_enclosure_front_module .stl .3mf,all,-
-UPR-J01-LID-R,A,1,black,PETG black matt,top face down,157 x 116 x 5,6,100,85.7,109,109,-,UPR-J01-LID-R_rev_A_lift-top_enclosure_rear_lid .stl .3mf,all,-
+UPR-J01-LID-R,B,1,black,PETG black matt,top face down,157 x 161 x 5,6,100,120.9,154,154,-,UPR-J01-LID-R_rev_B_lift-top_enclosure_rear_lid .stl .3mf,all,"PRELIMINARY: printed with the rear box UPR-J01-R rev B, not before the delivered USB hub is measured (OP-17). The state stays until lid and box are printed and checked together."
 UPR-J01-LID-F,A,1,black,PETG black matt,top face down,161 x 116 x 19,6,100,109.4,139,139,-,UPR-J01-LID-F_rev_A_lift-top_enclosure_front_lid .stl .3mf,all,-
 CBC-01,A,4,black,PETG black matt,rear face down,19 x 50 x 3,6,100,2.6,3,12,-,CBC-01_rev_A_CAN_board_carrier .stl .3mf,all,PRELIMINARY: not printed before the delivered board KAmod CAN TJA1051 is measured (OP-502). The two board holes dia 2.6 of the files stand at nominal positions; after the measurement the design team confirms the files or issues a new revision.
-MEC-024-D,A,1,black,PETG black matt,front face down,80 x 34 x 3,6,100,4.6,6,6,-,MEC-024-D_rev_A_terminal_frame .stl .3mf,all,"PRELIMINARY: do not print before the delivered shield DFR0131 is measured (bench gate 1). The landing on the pins CN7-6, CN7-8, CN10-12, CN10-14 of the NUCLEO-G491RE is not solved; the body may change."
-MEC-024-C,A,1,black,PETG black matt,rear face down,54 x 106 x 6,6,100,4.8,6,6,-,MEC-024-C_rev_A_shield_retainer .stl .3mf,all,"PRELIMINARY: do not print before the delivered shield DFR0131 is measured (bench gate 1). The landing on the pins CN7-6, CN7-8, CN10-12, CN10-14 of the NUCLEO-G491RE is not solved; the body may change."
+LFS-04,A,1,black,PETG black matt,bottom face down (as fitted),98 x 78 x 38,6,100,21.5,27,27,-,LFS-04_rev_A_plug_seat .stl .3mf,all,PRELIMINARY: not printed before the sizes of the two plugs of the lift lead are known. They are to confirm by the plug makers Molex and DOLD or on the delivered lead. The state stays until the part is printed and checked.
+LFS-05,A,1,black,PETG black matt,front face down,96 x 38 x 6,6,100,17.8,23,23,-,LFS-05_rev_A_lead_bar .stl .3mf,all,"PRELIMINARY: new part, the first print is a trial print. The state stays until the part is printed and checked."
+MEC-024-D,A,1,black,PETG black matt,front face down,80 x 34 x 3,6,100,4.6,6,6,-,MEC-024-D_rev_A_terminal_frame .stl .3mf,all,"PRELIMINARY: do not print before the delivered shield DFR0060 is measured (bench gate 1). The CAN pair on the pins PB8 and PB9 of the NUCLEO-G491RE is pending, per draft PR #30; the body may change."
+MEC-024-C,B,1,black,PETG black matt,rear face down,64 x 106 x 18,6,100,14.7,19,19,-,MEC-024-C_rev_B_shield_retainer .stl .3mf,all,"PRELIMINARY: do not print before the delivered shield DFR0060 is measured (bench gate 1). The CAN pair on the pins PB8 and PB9 of the NUCLEO-G491RE is pending, per draft PR #30; the body may change."
 MEC-009,C,1,black,PETG black matt,right face down,18 x 24 x 143,4,20,13.6,17,17,"2 x M4 x 8.1, 2 x M3 x 5.7",MEC-009_rev_C_base_camera_bracket .stl .3mf,all,-
 SNS-F01-A,K,1,black,PETG black matt,front face down,205 x 140 x 34,4,20,261.7,332,332,1 x M4 x 8.1,SNS-F01-A_rev_K_front_panel_insert_left .stl .3mf,all,-
 SNS-F01-B,K,1,black,PETG black matt,front face down,131 x 140 x 34,4,20,154.2,196,196,1 x M4 x 8.1,SNS-F01-B_rev_K_front_panel_insert_right .stl .3mf,all,-
@@ -46,11 +48,11 @@ CS-01,C,2,orange,PETG orange,bottom face down (as fitted),12 x 22 x 11,6,100,2.5
 ELP-R,10,1,orange,PETG orange,rear face down,212 x 49 x 173,4,20,248.7,316,316,14 x M3 x 5.7,ELP-R_rev_10_control_cartridge .stl .3mf,all,-
 LS-01,D,3,orange,PETG orange,bottom face down (as fitted),14 x 161 x 28,5,35,14.5,18,54,4 x M5 x 5.8,LS-01_rev_D_lane_yoke_x-120 .stl .3mf,all,-
 RD-01,E,1,orange,PETG orange,rear face down,82 x 201 x 38,4,20,61.8,78,78,-,RD-01_rev_E_riser_duct .stl .3mf,all,-
-"Mass, kg (solid volume x 1.27 g/cm3, infill not considered), both configurations together",,,,,,,,,,,6.42,,,,
+"Mass, kg (solid volume x 1.27 g/cm3, infill not considered), both configurations together",,,,,,,,,,,6.6,,,,
 "Mass per configuration, kg (solid volume x 1.27 g/cm3, infill not considered). Not a slicer result",,,,,,,,,,,,,,,
 Configuration,PETG black matt,PETG orange,PETG HF orange F75403,ASA orange,"Total, kg",,,,,,,,,,
-A1 (standard),4.9,1.3,0.08,0,6.28,,,,,,,,,,
-B1 (reserved option),4.9,1.45,0.08,0,6.42,,,,,,,,,,
+A1 (standard),5.07,1.3,0.08,0,6.46,,,,,,,,,,
+B1 (reserved option),5.07,1.45,0.08,0,6.6,,,,,,,,,,
 "The mass is an upper bound of the printed mass: solid volume of the parts x 1.27 g/cm3. Supports, brim, purge, failed prints and trial prints are not included. It is not a slicer figure: no slicer was run. No spool count is given: it follows from the slicer figure and from the spool size of the make that is chosen.",,,,,,,,,,,,,,,
 "Filament lines with the statements for the order: sheet Purchased mechanical, one line per filament group.",,,,,,,,,,,,,,,
 "BMS-C02 rev B: quantity 2 = 2 pieces, each printed from the file of its row (one piece per print). In the model the 2 pieces are 1 body with 2 solids.",,,,,,,,,,,,,,,

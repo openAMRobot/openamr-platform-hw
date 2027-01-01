@@ -1,6 +1,6 @@
 # OpenAMRobot 2.0 rev24: packing list for one robot
 
-Package rev 4.6, model rev24, 28 December 2026. Replaces the packing list of package rev 4.5.
+Package rev 4.6, model rev24, 30 December 2026. Replaces the packing list of package rev 4.5.
 
 State in package rev 4.6 issue 3: this list was written for package rev 4.4. It was checked line by line against the mechanical BOM, the change list and the parts of package rev 4.6 (decision A12 of the owner of the design of 21 December 2026); section 5b names what the check changed and how the rows that it left open were closed in this issue. For part numbers, revisions and quantities the mechanical BOM and the drawings of package rev 4.6 hold.
 Status: document only. No robot of rev24 has been built or packed. Source of the facts: the model and the assembly guide of package rev 4.4, the BOM of package rev 4.4 and the replacement instructions rev24.
@@ -12,12 +12,12 @@ OPEN (open point OP-99): the delivery state of the main fuse F0. This list keeps
 | No. | Item | Qty | Configuration | Check |
 |---|---|---|---|---|
 | 1 | Platform, closed, on its wheels, key switch OFF, main fuse F0 packed separately (delivery state of F0: OPEN, see the head of this list) | 1 | all | |
-| 2 | Upper module (lift, chest, arms), separate, lift at the bottom, arms in rest pose and tied (this delivery state depends on the riser connection: section 4) | 1 | all | |
+| 2 | Upper module (lift, chest, arms), separate, lift at the bottom, both arms supported, hanging, and tied (this delivery state depends on the riser connection: section 4) | 1 | all | |
 | 3 | Lift foot cover: 4 shells LFS-01, 4 caps LFS-02, plug LFS-03 | 1 set | all | |
 | 4 | Screws ISO 4762 M8 x 25 with Nord-Lock NL8 pairs, in a bag | 4 | all | |
 | 5 | Hex key 6 mm, in the seats of the shells LFS-01-A | 2 | all | |
 | 6 | Main fuse F0 (Blue Sea Systems 5112), packed separately; it goes in only with the upper module and the cover off | 1 | all | |
-| 7 | Charger: Daly 500GB2420, smart charger 500 W, 8S, 27.6 V, 20 A (component list of the electrical lead, Daly data; electrical BOM v5.6 proposal, line PWR-005, item 1.08; the cell of v5.4 adds SKU G11-603-102546); AC lead 1.5 m; the DC lead (1.2 m, 12 AWG) is ordered with a bare end and is packed with a grey Anderson SB50 (line PWR-019; colour and key of the SB50 to confirm by the electrical lead) | 1 | all | |
+| 7 | Charger: Daly 500GB2420, smart charger 500 W, 8S, 27.6 V, 20 A (component list of the electrical lead, Daly data; electrical BOM v5.6 proposal, line PWR-005, item 1.08; the cell of v5.4 adds SKU G11-603-102546); AC lead 1.5 m; the DC lead (1.2 m, 12 AWG) is ordered with a bare end and is packed with a grey Anderson SB50 (line PWR-019). HOLD: no SB50 plug is bought or fitted from this paper before one colour set is confirmed. The list of the electrical lead of 29 Dec 2026 uses another set (charging red, left arm blue, right arm grey). Housings of one colour mate: with mixed sets the charger plug fits an arm connector. | 1 | all | |
 | 8 | Assembly guide of package rev 4.6, the steps for the cover (guide step 36) and for joining the upper module to the platform (guide steps 50 and 51), printed | 1 | all | |
 | 9 | Replacement instructions rev24 and spare parts list rev24 (package rev 4.6), printed | 1 each | all | |
 | 10 | Record sheet (section 2) | 1 | all | |
@@ -29,7 +29,7 @@ OPEN (open point OP-99): the delivery state of the main fuse F0. This list keeps
 1. Configuration: A1 or B1. A1 is the standard build. B1 is a reserved option until the electrical lead closes the blockers of the electrical review.
 2. Breaker block fitted per Architecture E and every breaker labelled; compute on the C10 breaker in both configurations (to confirm by the electrical lead, OP-147).
 3. Charge limit set on the charger: 27.6 V (the component list of the electrical lead names the charger with 8S, 27.6 V, 20 A; how the delivered unit is set, by the maker or in the app: to confirm on the delivered unit; OP-147). This value is the same in both configurations.
-4. SB50 housing colour checked: charge inlet grey. Riser connection made after the upper module is fitted, as the electrical lead defines it. It is not defined: OPEN (open points register OP-89; assembly guide step 50). The service documents up to rev 4.3 named three riser connectors (R-PWR-L red, R-PWR-R blue, type SB50, and R-SIG); the model shows two envelopes, R-PWR and R-SIG, with the type open; number and type to confirm by the electrical lead.
+4. SB50 housing colours: HOLD, no check before one colour set is confirmed (HOLD in row 7; open points register OP-511). In every case the plug of the charger lead goes into no arm connector. Riser connection made after the upper module is fitted, as the electrical lead defines it. It is not defined: OPEN (open points register OP-89; assembly guide step 50). The service documents up to rev 4.3 named three riser connectors (R-PWR-L red, R-PWR-R blue, type SB50, and R-SIG); the model shows two envelopes, R-PWR and R-SIG, with the type open; number and type to confirm by the electrical lead.
 5. Serial numbers: compute unit, arms, lift, battery packs, BMS (Daly DL-R10K-FTJ), LiDAR.
 6. Revision and issue of the package (rev 4.6) and of the harness documents the cables were made from. The harness documents of package rev 4.6 are PRELIMINARY and not a basis for cutting cables (open points register OP-42).
 7. Result of the screw penetration check of the reComputer (QA-M-34), for A1.
@@ -42,7 +42,7 @@ OPEN (open point OP-99): the delivery state of the main fuse F0. This list keeps
 3. Every under-deck cable run is tied to the deck at its slot pairs, and the grommet strip is in place at every sheet passage.
 4. BMS front cap BMS-C01 and both clips BMS-C02 fitted.
 5. LiDAR fitted on its plate and standoffs. A protection for the LiDAR in transport is not designed (open point OP-340).
-6. Regeneration resistor HS100: hold point. If it is not fitted when the robot is packed, it travels bagged and labelled with its 4 screws ISO 7380-1 M4 x 12 and 4 washers ISO 7089 - 4, and the record sheet says so. It is fitted when the electrical lead has named the heat sink compound and has released it. Its two leads are fitted by the supplier or a contract shop before it is delivered (decision A2 of the owner of the design of 21 December 2026); no lead joint is made at the site.
+6. Regeneration resistor HS100: hold point. If it is not fitted when the robot is packed, it travels bagged and labelled with its 4 screws ISO 7380-1 M4 x 12 and 4 washers ISO 7089 - 4, and the record sheet says so. It is fitted when the electrical lead has released the resistor. Heat sink compound: Fischer Elektronik WLPF 07 20, 10 ml (BOM v5.8 of the electrical lead, item A-24). Its two leads are fitted by the supplier or a contract shop before it is delivered (decision A2 of the owner of the design of 21 December 2026); no lead joint is made at the site.
 
 ## 4. Transport
 

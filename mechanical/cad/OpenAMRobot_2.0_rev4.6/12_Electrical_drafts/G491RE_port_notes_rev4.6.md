@@ -1,4 +1,4 @@
-Working paper of work package 6 of rev 4.6, state of 25 Dec 2026. Where it differs from the release notes, the open points register or a drawing of this package, those govern.
+Working paper of work package 6 of rev 4.6, state of 30 Dec 2026. Where it differs from the release notes, the open points register or a drawing of this package, those govern.
 
 # Notes on the port of the lift controller firmware to the NUCLEO-G491RE (rev 4.6, WP6)
 
@@ -9,6 +9,17 @@ NUCLEO-G474RE is not a board of this design (input of the electrical lead of 24 
 Analysis and non-safety items only. No E-stop, brake, contactor, watchdog, motor-enable, charge-inhibit or lift-permit logic is written or changed here. Where a point touches the bridge inputs it is a question for the electrical lead and the owner, never a change.
 
 Status of every proposal in this file: Prototype candidate. Nothing here is measured; this is a review of documents.
+
+## Package rev 4.6 issue 8: round of the electrical lead of 29 December 2026
+
+Printed as his statement, approved by the owner of the design. No connection row of this paper is changed by it. The drafts named here were not read for this paper.
+
+1. CAN of the lift controller on PB8 (receive) and PB9 (transmit): pending, per draft PR #30. The CAN block FDCAN1 and the lift permit messages stay the same. As he states it, the board files of Infineon show that the motor board leaves both pins free. Until the draft is merged, the rows of this paper that name PA11 and PA12 stay.
+2. What the change means for this paper once it is merged: PB9 is then an output of the CAN block and no longer a pin at high impedance (section 5 and row N9), and PB8 is then the CAN input (section 1.2, row D15). Two checks get more weight: solder bridge SB34 must be open, because closed it would put the CAN output on the current reading A4; and D14 to A4 and D15 to A5 must be open on the screw shield (gate 2).
+3. Question to the firmware owner: PB8 is the boot pin of the controller, and the CAN receive line rests at 3.3 V. If the option byte nSWBOOT0 leaves the boot choice to the pin, a reset with this line high can start the ST bootloader and not the lift firmware (UM Table 16 note 2; row 9 of the open list below). The electrical lead asks in his cable list draft 4 (cable U28): set the option bits nSWBOOT0 = 0 and nBOOT0 = 1 when the board is flashed, because PB8 is also the start pin (ST RM0440, section 2.6). Still open: is this step in draft PR #30 or in the flashing instruction, and is a cold start with the CAN bus connected part of the bench check?
+4. Debugger of the lift controller: the electrical lead asks that the lift firmware leaves it on, because it is needed to test the watchdog on the bench: pending, per draft PR #30.
+5. Screw shield: DFRobot DFR0060 in place of the DFR0131. The Hall wires go to D7 (PA8, Hall 1) and D8 (PA9, Hall 2). These are the pins of way B in section 1.2.
+6. Resistors RH1 and RH2 (10 kOhm to 3.3 V) are fitted on every lift from the start; section 2.3 and test V-09d are changed for it.
 
 ## 0. Result in short
 
@@ -31,7 +42,8 @@ Status of every proposal in this file: Prototype candidate. Nothing here is meas
 | AN | Application note AN4899 Rev 4, May 2026, STM32 GPIO hardware settings (named by DS491 section 5.3.14 as the reference for GPIO properties) | https://www.st.com/resource/en/application_note/an4899-stm32-microcontroller-gpio-hardware-settings-and-lowpower-consumption-stmicroelectronics.pdf |
 | IFXDS | Infineon IFX007T data sheet, Rev. 1.0, 2018-09-11 (address taken from memory, identity confirmed from the title page) | https://www.infineon.com/dgdl/Infineon-IFX007T-DS-v01_00-EN.pdf?fileId=5546d46265f064ff0166433484070b75 |
 | IFXLIB | Infineon Arduino library for the BLDC shield IFX007T, source file with the default pin assignment | https://raw.githubusercontent.com/Infineon/IFX007T-Motor-Control/master/src/IFX007T-Motor-Control.cpp |
-| DFR | DFRobot product page DFR0131 | https://www.dfrobot.com/product-468.html |
+| DFR | DFRobot product page DFR0131 (record of issue 7; the shield of issue 8 is the DFR0060) | https://www.dfrobot.com/product-468.html |
+| DFR60 | DFRobot wiki page DFR0060 (shield from package rev 4.6 issue 8 on) | https://wiki.dfrobot.com/dfr0060 |
 
 Method: the three small ST PDFs and AN4899 were opened with the fetch tool and read as text (pdftotext, pdfplumber). The pin definition tables and the alternate function tables of both data sheets were extracted with pdfplumber and compared pin by pin: script and output in evidence (project record)/` (af.py, af_cmp.txt; q.py; sb.py and sb.txt for the bold default states of the solder bridge table). RM0440 is larger than the fetch tool allows (10 MB limit), so it was read page by page in a remote sandbox tool (pages 75 to 78, 95, 150, 255, 348, 355, 356, 610, 1287, 1309 to 1311, 2091, 2092, 2108, 2113, 2114); the copy there was deleted. PDF fetches used: 6 of the 8 allowed (DS491, DS474, UM, RM refused for size, AN, IFXDS). The scripts in `evidence/` read the PDF copies that the fetch tool keeps; to run them again, open the PDFs again and set the paths at the top of each script. Not opened: the Infineon board manual and the schematic of the IFX007T shield (the Infineon product page gave no content to the fetch tool), the DFRobot schematic, any DOLD document.
 
@@ -58,7 +70,7 @@ RM Table 2 (section 1.6) says the same: general purpose timers "TIM2/3/4/5" for 
 
 TIM2 is the only 32-bit timer of the G491 (DS491 section 3.24.2: 32-bit counter with autoreload, up and down counting, four channels, quadrature encoder support). Its pins on the LQFP64 package (DS491 Table 12 and Table 13, extracted in evidence/af_cmp.txt and q.py):
 
-| TIM2 signal | Pin (AF) | Where on MB1367 (UM Table 15, 16) | I/O structure | Free with DFR0131 and IFX007T stacked |
+| TIM2 signal | Pin (AF) | Where on MB1367 (UM Table 15, 16) | I/O structure | Free with DFR0131 (record of issue 7) and IFX007T stacked |
 |---|---|---|---|---|
 | CH1 / ETR | PA0 (AF1 / AF14) | A0 | TT_a | no, shield analog input (A0) |
 | CH1 / ETR | PA5 (AF1 / AF2) | D13 | TT_a | not used by the bridge shield, but loaded: LD2 driver on the Nucleo (SB6 on) and the D13 LED of the DFR0131 (DFR) |
@@ -72,7 +84,7 @@ TIM2 is the only 32-bit timer of the G491 (DS491 section 3.24.2: 32-bit counter 
 | CH4 | PA3 (AF1) | ST-LINK virtual COM port (SB23 on) | TT_a | no |
 | CH4 | PB11 (AF1) | morpho CN10-18 only | TT_a | free, not on the Arduino headers |
 
-"Free" rests on the Infineon library default assignment (IFXLIB): IN U/V/W = 11/10/9, INH U/V/W = 6/5/3, A0 to A5 all used, pin 12 only in a debug build. Whether the shield boards connect anything else to D2, D4, D7, D8, D12, D13 on the copper is not checked by me (Infineon board manual and DFRobot schematic not opened): to confirm on the delivered unit at bench gate 2 (continuity).
+"Free" rests on the Infineon library default assignment (IFXLIB): IN U/V/W = 11/10/9, INH U/V/W = 6/5/3, A0 to A5 all used, pin 12 only in a debug build. Whether the shield boards connect anything else to D2, D4, D7, D8, D12, D13 on the copper is not checked by me (Infineon board manual and DFRobot schematic not opened): to confirm on the delivered unit at bench gate 2 (continuity). From package rev 4.6 issue 8 on the shield is the DFR0060; the same check is done on it. Whether the DFR0060 has an LED on D13 is to confirm on the delivered unit.
 
 Consequence:
 - Hardware quadrature counting with TIM2 (encoder mode needs CH1 and CH2) is not possible on free Arduino pins: both CH2 pins are taken (A1 and D3), and the only CH1 pin on the header (D13) is loaded by two LED circuits and is not 5 V tolerant.
@@ -86,7 +98,7 @@ Three ways out, in my order of preference. The choice needs the Hall data of the
 | B | TIM1 in encoder mode on TIM1_CH1 and TIM1_CH2, 16-bit counter extended to 32 bits in the overflow interrupt | D7 = PA8 (AF6), D8 = PA9 (AF6) | 16-bit hardware, 32-bit in software | Both pins FT, on the screw terminals. TIM1 is not named for any other use in schematic v2 (PWM is on TIM3 and TIM4). Only valid if the two Hall signals are in quadrature (to confirm on the delivered unit). Encoder mode of TIM1: the advanced timer chapter of RM0440 was not opened; DS491 section 3.24.1 says only that the advanced timers can also work as complete general purpose timers, so the developer confirms it there |
 | C | TIM2 hardware counter, Hall 1 on TIM2_CH1 or TIM2_ETR at PA15, Hall 2 as plain input | morpho CN7-17 (PA15), second pin free choice | 32-bit hardware | Needs a morpho connection (the design already uses CN7-6, CN7-8, CN10-12, CN10-14). PA15 would then carry a Hall signal; if SB37 were ever closed, that signal would lie on A5 (section 5). Not preferred |
 
-Statement of the electrical lead (his input of 24 Dec 2026, printed here as his statement, not as a result of this paper): the Hall inputs move from PB2 to 5 V tolerant pins; the pin is to be set by the electrical lead (open point register OP-445). Until he names it, the two Hall lines carry the text "pin to be set by electrical lead". The ways A, B and C above stay options of this paper; no pin is chosen here. Section 2.1 does not list PB2, and the I/O structure of PB2 was not read for this paper.
+Statement of the electrical lead (his input of 24 Dec 2026, printed here as his statement, not as a result of this paper): the Hall inputs move from PB2 to 5 V tolerant pins; the pin is to be set by the electrical lead (open point register OP-445). Until he names it, the two Hall lines carry the text "pin to be set by electrical lead". His cable list draft 4 of 29 Dec 2026 names them: Hall 1 on D7 (PA8), Hall 2 on D8 (PA9). The ways A, B and C above stay options of this paper; no pin is chosen here. Section 2.1 does not list PB2, and the I/O structure of PB2 was not read for this paper.
 
 What the G474 firmware did with TIM5 is unknown without the source. On the G474 the TIM5 channel pins of the 64-pin package are PA0, PA1, PA2, PA3, PB2, PC12 and ETR on PB12 (DS474 Table 13): none of them is a free Arduino pin either, so the Hall inputs were never fixed for the earlier firmware (BOM v5.4 Notes row 78, as read when this paper was written, about the earlier board: "Actual G474 timer/Hall routing ... remain open"; history only). If the old code used TIM5 only as a 32-bit time base, TIM2 replaces it one to one, unless TIM2 is already in use there (open point 11).
 
@@ -149,13 +161,15 @@ Legend (DS491 Table 11): FT means 5 V tolerant, TT means 3.6 V tolerant, the suf
 
 ### 2.3 With open collector outputs and 10 kOhm to 3.3 V
 
+From package rev 4.6 issue 8 on the two resistors RH1 and RH2 are fitted on every lift from the start, on the 3.3 V block (electrical lead, 29 Dec 2026). Reason that he gives: the catalogue of the lift maker of August 2022, page 73, calls the two sensor outputs open collector for the round plug; for the Molex plug the same page has the same wire colours without these words, so for this plug it is his reading.
+
 If the Hall outputs are open collector and the two 10 kOhm pull-ups go to the 3.3 V of the Nucleo (PTFIX RD 3002765), the pin sees 0 V or 3.3 V. No 5 V reaches the pin, and with the Nucleo unpowered the pull-up rail is at 0 V too. Then even a TT pin would be inside its limits; FT pins are still the right choice because the output type is "to confirm on the delivered unit".
 
-What must be measured on the delivered unit (V-09d of the validation plan, before the Hall wires go to the controller):
-1. Output type: Hall supply 5 V on pin 4, no pull-up, 10 MOhm meter or scope on pins 2 and 7 while the column runs on the current-limited lab supply of the lift test: an open collector output shows no defined high level; a push-pull output shows 0 V and about 5 V.
+What must be measured on the delivered unit (V-09d of the validation plan), as the electrical lead changed it on 29 Dec 2026. The resistors are in from the start, and the sensors share the 5 V feed of the controller board. Stop rule in his words: "If a sensor line shows more than 3.6 V, we stop and I look for the cause before the lift is used." The rule "never 5 V into a controller without power" stays.
+1. Taken out: the measurement of the outputs without pull-up.
 2. With 10 kOhm to 3.3 V: high level and low level at the controller end of the cable. Required by DS491 Table 53: low level at most 0.3 x VDD = 0.99 V, high level at least 0.7 x VDD = 2.31 V (VDD 3.3 V); hysteresis 200 mV typical. The Hall output must sink 0.33 mA at that low level.
-3. Highest voltage on the two lines in every state: Hall supply on with Nucleo off, Nucleo on with Hall supply off, both on, during motor PWM. Limits: 3.6 V with the Nucleo unpowered; 5.5 V and no internal pull-up or pull-down enabled with the Nucleo powered.
-4. Where the Hall 5 V comes from (schematic v2 sheet 6: "Hall +5 V 4, GND 3 (50 mA)"): if it is not the 5 V of the Nucleo, the two supplies can be present one without the other, and case 3 decides whether a level shifter is needed.
+3. Highest voltage on the two lines with controller and sensors on, at rest and during motor PWM: not above 3.6 V (stop rule above). Taken out: the state "Hall supply on with Nucleo off", because both share one feed.
+4. The Hall 5 V comes from the screw 5V of the shield, the same net as the feed of the controller board (cable list draft 4, cables C24 and C76). Check it by continuity before the first power-on.
 5. Leakage of the Hall output when off, edge time with the real cable, pulses per mm and the highest pulse frequency (for the input filter and the capture prescaler), and whether the two channels are in quadrature.
 If the outputs are push-pull at 5 V: FT pins accept it only while the MCU is supplied; a divider or a level shifter is then a hardware change for the senior electronics engineer, not a firmware matter.
 
@@ -289,10 +303,10 @@ UM Table 15: A4 is PC1 or PB9 (ADC12_IN7 or I2C1_SDA), A5 is PC0 or PA15 (ADC12_
 Why PB9 and PA15 must still be high impedance:
 - Through SB34 and SB37 they are the alternative MCU pins of the same two Arduino pins: PB9 shares A4 with PC1, PA15 shares A5 with PC0. If a board ever arrives with SB34 or SB37 closed (rework, another board revision, a solder splash), PB9 lies directly on the current sense node A4 and PA15 on the filtered current sense A5. An output there, or a pull resistor, falsifies the two current readings.
 - PA15 is not harmless by default: after reset it is JTDI with the internal pull-up active (RM section 9.3.1, 25 to 55 kOhm to VDD). With SB37 closed this pull-up would lie on A5.
-- PB9 is also D14 (UM Table 15, CN5 pin 9, the SDA position). Shields in the Uno R3 format can join the SDA and SCL positions to A4 and A5 on their own copper. Whether the DFR0131 or the IFX007T shield does so is not known to me: bench gate 2 should show D14 to A4 and D15 to A5 open. D15 is PB8 and has the same question.
+- PB9 is also D14 (UM Table 15, CN5 pin 9, the SDA position). Shields in the Uno R3 format can join the SDA and SCL positions to A4 and A5 on their own copper. Whether the DFR0060 or the IFX007T shield does so is not known to me: bench gate 2 should show D14 to A4 and D15 to A5 open. D15 is PB8 and has the same question.
 
 How to configure (GPIO registers, RM sections 9.4.1 and 9.4.4):
-- PB9: GPIOB_MODER bits 19:18 = 11 (analog, the reset state), GPIOB_PUPDR bits 19:18 = 00. Never select I2C1_SDA (AF4), FDCAN1_TX (AF9) or a timer output on it.
+- PB9: GPIOB_MODER bits 19:18 = 11 (analog, the reset state), GPIOB_PUPDR bits 19:18 = 00. Never select I2C1_SDA (AF4), FDCAN1_TX (AF9) or a timer output on it. This line is the state before the change of the CAN pins; FDCAN1_TX on PB9 is pending, per draft PR #30.
 - PA15: GPIOA_MODER bits 31:30 = 11 (analog) and GPIOA_PUPDR bits 31:30 = 00. This releases JTDI and removes its pull-up; serial wire debug keeps working on PA13 and PA14 (RM Table 446, the row with JTAG off and serial wire on). Never select I2C1_SCL (AF4) on it.
 - PB8 (D15): GPIOB_PUPDR bits 17:16 = 00; DS491 Table 12 note 7 recommends a mode other than analog for PB8 after start-up if the pin is left unconnected (input without pull, MODER 00), to limit consumption.
 - Analog mode keeps the pin at high impedance: output buffer off, Schmitt trigger input off, pull resistors switched off by the hardware (AN section 4.3.4, Analog configuration).
@@ -367,7 +381,7 @@ File-independent. "Safety-related: yes" means: a question for the electrical lea
 | N7 | ADC sampling time | A0 to A3: SMP = 110 (247.5 cycles, at least 4.1 us). A4, A5: at least SMP = 101 (92.5 cycles, 1.54 us), SMP = 110 if the loop timing allows. Check the ADC clock against 60 MHz (52 MHz with all ADCs on) | no | V-09a; the reading does not change by more than 2 counts between SMP = 110 and SMP = 111. Gate 4 for A4 / A5 with the motor running |
 | N8 | ADC scale constants | Reference 3.25 V nominal (JP8 [1-2]) or measured with VREFINT (calibration word at 0x1FFF 75AA, taken at 3.0 V); divider ratio from the fitted parts (12.94 with 47 k and 10 k parallel 6.49 k, to confirm); one named constant each | no (the limits that use these values are not changed by this item) | V-09a; bus voltage shown over CAN against the meter within 1 % |
 | N9 | PB9 and PA15 high impedance | PB9 analog, no pull. PA15 analog, no pull (releases JTDI). PB8 input without pull. Never I2C1 on these pins | no | Gate 6: bridges as shipped. Gate 2: A4 to D14 open, A5 to CN7-17 open, A5 to D15 open. A4 / A5 readings equal with and without this setting |
-| N10 | CAN | FDCAN1 on PA11 / PA12, AF9: unchanged. No FDCAN3 on this MCU | no | CAN3 at 500 kbit/s, no error frames, with the lift end transceiver |
+| N10 | CAN | FDCAN1 on PA11 / PA12, AF9: unchanged. No FDCAN3 on this MCU. FDCAN1 on PB8 / PB9 (AF9): pending, per draft PR #30 | no | CAN3 at 500 kbit/s, no error frames, with the lift end transceiver |
 | N11 | Clock tree | Unchanged: 24 MHz crystal, same PLL result. Review only | no | Timer period and CAN bit time measured on the scope |
 | S1 | PB3 (INH W) and serial wire output | After reset PB3 is JTDO / TRACESWO. When does the firmware take the pin, and is it agreed that SWO, ITM and JTAG mode are never used on this board and that the Nucleo is power cycled after each debug session? | yes | Gate 3 with the probe connected, trace off and (for information) trace on, and after a system reset following a trace session |
 | S2 | PB4 (INH V) pull-up | NJTRST pull-up of 25 to 55 kOhm against 4.7 kOhm gives 0.26 to 0.52 V (0.57 V at VDD 3.6 V) until the firmware takes the pin; the IFX007T reads low up to 1.1 V at 25 degC (IFXDS Table 11). Is this margin accepted over temperature, and is there any part on the shield between D5 and the INH pin? | yes | Gate 3: level of D5 on the scope from power-up to the first firmware write |
@@ -383,14 +397,14 @@ Count: 11 items that are not safety-related (N1 to N11), 6 safety-related items 
 | No | Open point | Blocked by | Proposed owner |
 |---|---|---|---|
 | 1 | No patch, no draft pull request | No lift firmware source in the project files of the design team; GitHub command line tool not installed | the owner (access to the repository), then the firmware developer |
-| 2 | Hall pins and the way (A, B or C) | Hall pins are HOLD in schematic v2; output type, pulses per mm and phase relation of the DOLD Hall signals are "to confirm on the delivered unit" (V-09d) | the electrical lead measures and sets the pins (his input of 24 Dec 2026, open point register OP-445) |
-| 3 | D2, D4, D7, D8, D12, D13, D14, D15 free on the copper of both shields; pin of the "general" button of the DFR0131 | Infineon board manual and DFRobot schematic not opened by me (the Infineon page returned no content, the DFRobot wiki address returned 404) | senior electronics engineer (WP2 wiring table); bench gate 2 |
+| 2 | Hall pins and the way (A, B or C) | Hall pins are HOLD in schematic v2; output type, pulses per mm and phase relation of the DOLD Hall signals are "to confirm on the delivered unit" (V-09d) | the electrical lead measures and sets the pins (his input of 24 Dec 2026, open point register OP-445). His cable list draft 4 of 29 Dec 2026 names PA8 and PA9; open: pulses per mm and phase relation |
+| 3 | D2, D4, D7, D8, D12, D13, D14, D15 free on the copper of both shields (from issue 8 on: DFR0060 and IFX007T) | Infineon board manual and DFRobot schematic not opened by me (the Infineon page returned no content, the DFRobot wiki address returned 404) | senior electronics engineer (WP2 wiring table); bench gate 2 |
 | 4 | INH V level of 0.26 to 0.57 V against the IFX007T low level of 1.1 V minimum: margin over temperature, and parts on the shield between the header and the IN / INH pins | IFXDS gives the thresholds at 25 degC only; shield schematic not opened by me | senior electronics engineer; the electrical lead at bench gate 3 |
 | 5 | Resistor and capacitor values of the shield at A0 to A5 (divider ratio 12.94 and source resistance 3.63 kOhm are computed with 47 k and 10 k from BOM v5.4 Notes row 80) | shield schematic not opened by me | senior electronics engineer (WP2) |
 | 6 | Level that the on-board ST-LINK puts on D3 through SB15 | not stated in UM2505 | the electrical lead, bench gate 3 |
 | 7 | Timer and watchdog behaviour during debug halt | RM section 47.16 freeze registers not opened; behaviour is safety-related | firmware developer with the electrical lead |
 | 8 | VREF+ is 3.25 V on the board: operating limit of the analog pins 3.55 V (section 4.5); position of JP8 and state of SB14 on the delivered boards | WP2 calculation is another author's file; boards not delivered | author of the WP2 ADC calculation; the electrical lead adds JP8 [1-2] and SB14 off to the gate 6 check |
-| 9 | State of option byte nSWBOOT0 on the delivered boards (PB8 as BOOT0) | boards not delivered | firmware developer; until then D15 stays unused |
+| 9 | State of option byte nSWBOOT0 on the delivered boards (PB8 as BOOT0) | boards not delivered | firmware developer; until then D15 stays unused. This point must be answered before the CAN pair moves to PB8 and PB9 (pending, per draft PR #30); value asked for by the electrical lead: nSWBOOT0 = 0 and nBOOT0 = 1 |
 | 10 | UM Table 12 names D14 as the header pin of PB8 (SB2), UM Table 15 gives D15 = PB8 | contradiction inside the ST manual | the electrical lead, continuity at gate 2 |
 | 11 | Whether TIM2 is already used by the G474 firmware, and what TIM5 did there | no source | firmware developer |
 | 12 | Memory map addresses and the device ID of the G491 for the build | RM section 2.2.2 not opened; they come with the ST device files | firmware developer |

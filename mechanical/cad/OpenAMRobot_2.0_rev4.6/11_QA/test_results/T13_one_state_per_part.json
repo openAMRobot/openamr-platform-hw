@@ -2,15 +2,17 @@
  "result": "PASS",
  "note": "One state per part: reference is the column State of the change list; compared with the revision table, the title block of every drawing, the request set (drawings, parts list, cover letter, README), README, release review, release notes, change note, fact sheet, open points register and, when given, the answers and the e-mail draft. Text sources are read statement by statement: a state word is tied to the part number next to it. A source that is missing or too short is a failure.",
  "summary": {
-  "parts": 100,
+  "parts": 102,
   "states": {
-   "released": 86,
+   "released": 77,
    "HOLD": 2,
-   "PRELIMINARY": 12
+   "PRELIMINARY": 16,
+   "removed, not to be made": 7
   },
   "not_released": [
    "CBC-01: PRELIMINARY",
-   "HSP-01: HOLD",
+   "LFS-04: PRELIMINARY",
+   "LFS-05: PRELIMINARY",
    "MEC-024-B: PRELIMINARY",
    "MEC-024-C: PRELIMINARY",
    "MEC-024-D: PRELIMINARY",
@@ -22,34 +24,41 @@
    "OAMR2-WP-07: PRELIMINARY",
    "PT-01: HOLD",
    "QB-01: PRELIMINARY",
-   "XB-01: PRELIMINARY"
+   "UPR-J01-LID-R: PRELIMINARY",
+   "UPR-J01-R: PRELIMINARY",
+   "XB-01: PRELIMINARY",
+   "ZB-01: HOLD"
   ],
   "made_parts_not_released": [
    "CBC-01: PRELIMINARY",
-   "HSP-01: HOLD",
+   "LFS-04: PRELIMINARY",
+   "LFS-05: PRELIMINARY",
    "MEC-024-B: PRELIMINARY",
    "MEC-024-C: PRELIMINARY",
    "MEC-024-D: PRELIMINARY",
    "PT-01: HOLD",
    "QB-01: PRELIMINARY",
-   "XB-01: PRELIMINARY"
+   "UPR-J01-LID-R: PRELIMINARY",
+   "UPR-J01-R: PRELIMINARY",
+   "XB-01: PRELIMINARY",
+   "ZB-01: HOLD"
   ],
   "statements_read": {
-   "change list": 100,
-   "revision table": 39,
-   "drawing title block": 190,
-   "request set drawing": 105,
-   "request set parts list": 21,
+   "change list": 102,
+   "revision table": 43,
+   "drawing title block": 186,
+   "request set drawing": 95,
+   "request set parts list": 19,
    "answers rows": 44,
-   "README": 22,
-   "release review": 40,
-   "release notes": 157,
-   "change note": 135,
-   "fact sheet": 29,
-   "open points register": 99,
-   "request set cover letter": 65,
-   "request set README": 13,
-   "answers": 23
+   "README": 42,
+   "release review": 51,
+   "release notes": 206,
+   "change note": 122,
+   "fact sheet": 43,
+   "open points register": 126,
+   "request set cover letter": 56,
+   "request set README": 18,
+   "answers": 36
   },
   "lower_limits": {
    "change list": 75,
@@ -57,10 +66,10 @@
    "request set drawing": 84,
    "request set parts list": 16,
    "answers rows": 40,
-   "revision table": 37
+   "revision table": 42
   },
   "failures": 0,
-  "request_set": "OpenAMRobot_2.0_RFQ_sheet_metal_rev24_issue17_2026-12-28",
+  "request_set": "OpenAMRobot_2.0_RFQ_sheet_metal_rev24_issue18_2026-12-30",
   "answers": "reply_answers.csv",
   "email": "not given"
  },
@@ -82,16 +91,35 @@
    "README": "PRELIMINARY",
    "release review": "PRELIMINARY"
   },
+  "ELP-L": {
+   "change list": "removed, not to be made"
+  },
   "HSP-01": {
-   "change list": "HOLD",
-   "revision table": "HOLD",
-   "drawing title block": "HOLD",
-   "request set drawing": "HOLD",
-   "request set parts list": "HOLD",
-   "README": "HOLD",
-   "release review": "HOLD",
-   "request set cover letter": "HOLD",
-   "request set README": "HOLD"
+   "change list": "removed, not to be made",
+   "revision table": "removed, not to be made"
+  },
+  "LFS-04": {
+   "change list": "PRELIMINARY",
+   "revision table": "PRELIMINARY",
+   "drawing title block": "PRELIMINARY",
+   "README": "PRELIMINARY",
+   "release review": "PRELIMINARY"
+  },
+  "LFS-05": {
+   "change list": "PRELIMINARY",
+   "revision table": "PRELIMINARY",
+   "drawing title block": "PRELIMINARY",
+   "README": "PRELIMINARY",
+   "release review": "PRELIMINARY"
+  },
+  "LWP-01-L": {
+   "change list": "removed, not to be made"
+  },
+  "LWP-01-R": {
+   "change list": "removed, not to be made"
+  },
+  "LWP-02": {
+   "change list": "removed, not to be made"
   },
   "MEC-024-B": {
    "change list": "PRELIMINARY",
@@ -132,6 +160,26 @@
    "request set cover letter": "PRELIMINARY",
    "request set README": "PRELIMINARY"
   },
+  "UPR-J01": {
+   "change list": "removed, not to be made"
+  },
+  "UPR-J01-LID": {
+   "change list": "removed, not to be made"
+  },
+  "UPR-J01-LID-R": {
+   "change list": "PRELIMINARY",
+   "revision table": "PRELIMINARY",
+   "drawing title block": "PRELIMINARY",
+   "README": "PRELIMINARY",
+   "release review": "PRELIMINARY"
+  },
+  "UPR-J01-R": {
+   "change list": "PRELIMINARY",
+   "revision table": "PRELIMINARY",
+   "drawing title block": "PRELIMINARY",
+   "README": "PRELIMINARY",
+   "release review": "PRELIMINARY"
+  },
   "XB-01": {
    "change list": "PRELIMINARY",
    "revision table": "PRELIMINARY",
@@ -142,6 +190,13 @@
    "release review": "PRELIMINARY",
    "request set cover letter": "PRELIMINARY",
    "request set README": "PRELIMINARY"
+  },
+  "ZB-01": {
+   "change list": "HOLD",
+   "revision table": "HOLD",
+   "drawing title block": "HOLD",
+   "README": "HOLD",
+   "release review": "HOLD"
   },
   "OAMR2-DOC-020": {
    "change list": "PRELIMINARY"

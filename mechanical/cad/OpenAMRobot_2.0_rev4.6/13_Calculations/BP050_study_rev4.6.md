@@ -1,4 +1,4 @@
-Working paper of work package 1 of rev 4.6, state of 28 Dec 2026. Where it differs from the release notes, the open points register or a drawing of this package, those govern.
+Working paper of work package 1 of rev 4.6, state of 30 Dec 2026. Where it differs from the release notes, the open points register or a drawing of this package, those govern.
 
 # BP050 study: the lift column on H9 to H12 of the lift base plate MEC-019 (study made on revision F of the plate; the plate of this package is rev G)
 
@@ -59,7 +59,7 @@ Every other body that stays (rigid) is more than 25 mm away from the moved set a
 
 Interferences at BP050: three, all foot cover parts (LFS-03, LFS-01-A left rear, LFS-01-B right rear). Gaps under 5 mm at BP050: ARCH-01 0.75, MEC-022 2.75, the two front quarter shells 1.0 (all three the same as at BP000), and the contact of the column on the plate. No new gap under 5 mm appears.
 
-Other facts of the move (boxes): the foremost point of the upper body (camera light housing ARM-012-1) goes from X 365.4 to X 415.4; the front panel module ends at X 424. The centre of gravity of everything on the column moves 50 mm to the front: tipping and wheel loads are not part of this study (robotics engineer).
+Other facts of the move (boxes): the foremost point of the upper body (camera light housing ARM-012-1) goes from X 365.4 to X 415.4; the front panel module ends at X 430 (emergency stop in the front panel, X 429.5 by the maker model of issue 8). The centre of gravity of everything on the column moves 50 mm to the front: tipping and wheel loads are not part of this study (robotics engineer).
 
 ## 4. Head clearance of the four countersunk screws at H9 to H12
 
@@ -77,7 +77,7 @@ Model evidence (`bp050_extra.txt`): the harness bodies whose box overlaps a move
 |---|---|---|---|
 | C07 | K2 terminal 4 | J-ARM-L in UPR-J01-F | 17 of 19 |
 | C09 | Q19 breaker 13 A | J-ARM-R in UPR-J01-F | 16 of 34 |
-| C16 | Q20 breaker 16 A | lift driver in lift box B | 3 of 18 |
+| C16 (2 x 0.75 mm2, single wires) | Q20 breaker 5SY4110-7, 10 A | lift driver in lift box B | 3 of 18 |
 | C19 | J-STOP-R | lid stop on the lift-top enclosure (safety circuit cable: route and length only) | 8 of 10 |
 | C24 | J-LIFT on the control cartridge | lift controller in lift box B | 3 of 9 |
 | C31 | Q13 breaker 6 A | screen switch in lift box A | 12 of 33 |
@@ -106,10 +106,10 @@ Net section table, weakest planes and the support facts: model_M1_notes.md (proj
 - Planes along the plate through a row of four countersunk holes (Y 50 and Y 90 from B): area 3283.88 -> 3067.75 mm2, W lower 5389.8 -> 4945.5 mm3.
 - Support: clamped by H1, H2, H7, H8 (model X -60 and 60); arch top sheet under the plate from X -90 to X 116.4 only; plate end X 260. Column foot 240 x 60: X -60..180 at BP000, X -10..230 at BP050, so 113.6 mm of the foot stand in front of the arch top edge at BP050 (63.6 mm at BP000) and the front screw pair is 162 mm in front of the front clamp pair (112 mm at BP000).
 
-Signed: SENIOR MECHANICAL DESIGN ENGINEER (model engineer), 2026-12-20 18:20
+Written by the role senior mechanical design engineer of the AI-assisted design team, 2026-12-20 18:20. No person has reviewed or signed this study.
 
 Changed 2026-12-21 (words only, no value of the study measured again): state paragraph at the head; verdict, count of the cables to check (ten and two, as section 5 lists them; it read eleven); section 1, run line without paths; section 2, name of the controller board; section 3, arch and cover named without a revision; section 4, last item, head diameter of the screw body (14.5; it read 16.0).
-Signed: SENIOR MECHANICAL DESIGN ENGINEER (model engineer), 2026-12-21 04:07
+Written by the role senior mechanical design engineer of the AI-assisted design team, 2026-12-21 04:07.
 
 Changed 2026-12-22 (words only, no value of the study measured again; one look added): title, first paragraph, state paragraph and the plate row of the table in section 3 name the plate of the study as revision F and say what the plate and the cover are in package rev 4.6 issue 3 (rev G and R9); the state paragraph gives the look of 22 Dec 2026 at BP050 with the two changed bodies (boxes of the model, not solids)
-Signed: SENIOR MECHANICAL DESIGN ENGINEER (model engineer), 2026-12-22 03:46
+Written by the role senior mechanical design engineer of the AI-assisted design team, 2026-12-22 03:46.
